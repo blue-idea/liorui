@@ -1,0 +1,36 @@
+LiorUI End User License Agreement (EULA)
+
+Copyright (c) 2026 blue-idea. All rights reserved.
+
+This End User License Agreement ("Agreement") is a legal agreement between you ("User", either an individual or a single entity) and blue-idea ("Licensor") for the LiorUI software application, including any official pre-compiled binaries, installers, updates, and accompanying documentation distributed through official channels (collectively, the "Software").
+
+By downloading, installing, copying, or otherwise using the Software, you agree to be bound by the terms of this Agreement. If you do not agree to the terms of this Agreement, do not download, install, or use the Software.
+
+1. GRANT OF LICENSE
+Subject to your compliance with this Agreement, Licensor grants you a revocable, non-exclusive, non-transferable, non-sublicensable, limited license to download, install, and run official distributions of the Software for personal or internal evaluation and productivity use.
+
+2. RESTRICTIONS
+Except as expressly permitted by applicable mandatory law, you may NOT:
+(a) Reverse engineer, decompile, disassemble, or otherwise attempt to derive the source code, underlying ideas, algorithms, prompts, or architecture of the Software;
+(b) Copy, modify, adapt, translate, or create derivative works based on the Software;
+(c) Redistribute, sell, rent, lease, lend, sublicense, publish, mirror, or host the Software (in whole or in part) to third parties without prior written permission from Licensor;
+(d) Use the Software, its bundled assets, or extracted components to build, train, or operate a competing commercial product or service;
+(e) Remove, alter, or obscure any copyright, trademark, or proprietary notices contained in or displayed by the Software.
+
+3. INTELLECTUAL PROPERTY AND TRADEMARKS
+The Software is licensed, not sold. Licensor retains all right, title, and interest in and to the Software, including all copyrights, patents, trade secrets, and trademarks (including the "LiorUI" name and logos). No rights are granted to use Licensor's trademarks or branding except as strictly necessary to refer to official distributions of the Software.
+
+4. USER CONTENT AND OUTPUT
+You retain ownership of the project files and applications you create locally using the Software. You are solely responsible for ensuring your generated projects comply with applicable third-party licenses and laws.
+
+5. THIRD-PARTY SERVICES AND COMPONENTS
+The Software may allow you to connect to third-party AI model providers or tools configured by you. Use of any third-party service is governed by that provider's own terms and privacy policy.
+
+6. DISCLAIMER OF WARRANTIES
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT.
+
+7. LIMITATION OF LIABILITY
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL LICENSOR BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES, OR ANY LOSS OF PROFITS, DATA, OR BUSINESS INTERRUPTION ARISING OUT OF OR IN CONNECTION WITH THE USE OR INABILITY TO USE THE SOFTWARE.
+
+8. TERMINATION
+This Agreement is effective until terminated. Your rights under this Agreement will terminate automatically without notice if you fail to comply with any term herein. Upon termination, you must cease all use of the Software and destroy all copies in your possession.

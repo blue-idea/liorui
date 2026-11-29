@@ -1,0 +1,19 @@
+name: Feature Request
+description: Suggest an improvement or new capability for LiorUI
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: Clearly describe the feature or workflow you would like to see.
+    validations:
+      required: true
+  - type: textarea
+    id: use_case
+    attributes:
+      label: Use Case
+      description: How would this help your prototyping or development workflow?
+    validations:
+      required: false
