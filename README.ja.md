@@ -4,7 +4,7 @@
 
 [English](README.md) · [中文](README.zh-CN.md) · [Español](README.es.md) · [Português](README.pt-BR.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [Deutsch](README.de.md) · [한국어](README.ko.md) · [العربية](README.ar.md) · [Bahasa Indonesia](README.id.md)
 
-> 🌟 **オープンソース計画**: LiorUI はオープンソースソフトウェアです。ゼロから立ち上げたプロジェクトの権利を保護するため、現在は一時的にソースコードを非公開としています。GitHub Star 数が **2k** を超えた時点で、すべてのソースコードとオープンソースライセンスを公開します。現在は無料のクロスプラットフォーム・デスクトップソフトウェアとして提供されています。
+> 🌟 **オープンソースの状況**: LiorUI は現在**無料ですがクローズドソース**です（[EULA](LICENSE)、全著作権所有）——オープンソースプロジェクトでは**ありません**。GitHub Star が **2k** に達した時点で、ソースコード全体とオープンソースライセンスを公開します。それまでは、無料ダウンロード、機能制限なし、アプリ内課金なし、プロジェクトとデータはローカルに保存、AI はご自身の API キーを使用します。
 
 ## インストール
 
@@ -167,4 +167,4 @@ LiorUI はモデルキーを同梱していません。自分の認証情報を�
 
 ## ライセンス
 
-LiorUI はオープンソースソフトウェアです。しかし、ゼロから立ち上げたプロジェクトの権利を保護するため、現時点では一時的にソースコードを非公開としています。GitHub Star 数が 2k を超えた時点で、すべてのソースコードを公開いたします。ご理解のほどよろしくお願いいたします。現在は無料のクロスプラットフォーム・デスクトップソフトウェアとして提供されています。公式ビルドの具体的な利用許諾条件および制限事項については、[LICENSE](https://github.com/blue-idea/lior-ui/blob/main/LICENSE) をご覧ください。Copyright (c) 2026 blue-idea. All rights reserved.
+LiorUI は [LiorUI End User License Agreement](LICENSE) に基づいて配布されます。無料で利用できますが、ソースコードは非公開で、**オープンソースではありません**。GitHub Star が 2k に達した時点で、全ソースコードをオープンソースライセンスで公開します。公式ビルドの利用条件は [LICENSE](LICENSE) をご覧ください。Copyright (c) 2026 blue-idea. All rights reserved.

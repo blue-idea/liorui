@@ -4,7 +4,15 @@
 
 [English](README.md) · [中文](README.zh-CN.md) · [Español](README.es.md) · [Português](README.pt-BR.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [Deutsch](README.de.md) · [한국어](README.ko.md) · [العربية](README.ar.md) · [Bahasa Indonesia](README.id.md)
 
-> 🌟 **Open Source Plan**: LiorUI is open-source software. To protect this from-scratch project in its early stages, source code is temporarily withheld. When GitHub stars reach **2k**, we will fully open-source all code and licensing. Currently available as free cross-platform desktop software.
+<p align="center">
+  <a href="https://github.com/blue-idea/liorui/releases"><img src="https://img.shields.io/github/v/release/blue-idea/liorui?style=flat-square&color=blue" alt="GitHub release"></a>
+  <img src="https://img.shields.io/badge/platform-macOS%20%7C%20Windows%20%7C%20Linux-blue?style=flat-square" alt="Platform">
+  <img src="https://img.shields.io/badge/pricing-free-brightgreen?style=flat-square" alt="Pricing">
+  <img src="https://img.shields.io/badge/data-local--first-green?style=flat-square" alt="Local-first">
+  <img src="https://img.shields.io/badge/AI-bring%20your%20own%20key-purple?style=flat-square" alt="Bring your own key">
+</p>
+
+> 🌟 **Open-source status**: LiorUI is currently **free but closed source** (see the [EULA](LICENSE), all rights reserved) — it is *not* an open-source project yet, so please don't expect open-source terms. If GitHub stars reach **2k**, we will release the full source and an open-source license. Until then: free download, no feature gates, no in-app purchases, projects and data stay on your machine, and you use your own API key.
 
 ## Install
 
@@ -31,6 +39,8 @@ brew uninstall --cask liorui
 ```
 
 If Homebrew is not installed yet, follow the [official Homebrew installation guide](https://brew.sh/) first, then run the commands above. Homebrew installs `LiorUI.app` into `/Applications` so you can launch it directly.
+
+> ⚠️ **First launch**: the current macOS build is not notarized by Apple (ad-hoc signed), so a double-click may be blocked by Gatekeeper with an "unidentified developer" warning. Homebrew installs normally launch fine; if the .dmg install refuses to open, run the `xattr -dr com.apple.quarantine /Applications/LiorUI.app` command above. Managed corporate Macs may forbid non-notarized apps — in that case use the Windows or Linux build.
 
 ### macOS — Direct Release Download
 
@@ -59,6 +69,17 @@ LiorUI is **not a replacement for Claude Code, Cursor, or other coding agents**.
 ![LiorUI Home: platform picker, style presets, and model selector](assets/readme/main.png)
 
 *Start a Web, Desktop, or Mobile App prototype in one focused workspace with natural language prompts, style presets, and your own AI model providers.*
+
+## Coming from Linkit?
+
+If your Linkit library is already full of product ideas, competitors, and reference screenshots, LiorUI is the step that turns that material into something runnable:
+
+1. Pick a Linkit theme space (say "product ideas") and choose a few links — their titles, AI summaries, and your own notes are ready-made brief material.
+2. In LiorUI, choose Web / Mobile / Desktop, paste that material as your brief, and add one sentence about the outcome you want.
+3. Go through clarify → approve blueprint → local build, and you get a prototype you can run, click through, edit, and export as code.
+
+Same maker behind both: **Linkit stores and finds, LiorUI builds**. Both are local-first, both use your own model key, neither needs a subscription.
+(One-click export from Linkit into LiorUI is in progress; for now, copy the material by hand.)
 
 ## Features & Visual Tour
 
@@ -188,4 +209,8 @@ Have a bug report or feature request? Please open an issue on [GitHub Issues](ht
 
 ## License
 
-LiorUI is open-source software. However, to protect the rights of a project built from scratch, we have chosen not to open-source the code temporarily. When GitHub stars exceed 2k, we will open all source code. Thank you for your understanding. It is currently available as free cross-platform desktop software. For specific terms and restrictions of official pre-compiled releases, please refer to [LICENSE](https://github.com/blue-idea/lior-ui/blob/main/LICENSE). Copyright (c) 2026 blue-idea. All rights reserved.
+LiorUI is distributed under the [LiorUI End User License Agreement](LICENSE): free to download and use, source code withheld, **not open source**. Once the project reaches 2k GitHub stars, we will publish the full source under an open-source license. Terms and restrictions for official pre-compiled releases are in [LICENSE](LICENSE). Copyright (c) 2026 blue-idea. All rights reserved.
+
+## About this repository
+
+This repository hosts official installers, documentation, and issue tracking for LiorUI. The application source lives in a private repository, so you will not find implementation code here — that is intentional, not a placeholder repo.

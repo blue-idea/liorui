@@ -4,7 +4,15 @@
 
 [English](README.md) · [中文](README.zh-CN.md) · [Español](README.es.md) · [Português](README.pt-BR.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [Deutsch](README.de.md) · [한국어](README.ko.md) · [العربية](README.ar.md) · [Bahasa Indonesia](README.id.md)
 
-> 🌟 **开源计划**：LiorUI 是一款开源软件。为保护初创项目权益暂时未开源，当 GitHub Star 达到 **2k** 时，我们将开放全部源码与开源协议。目前为免费的跨平台桌面软件。
+<p align="center">
+  <a href="https://github.com/blue-idea/liorui/releases"><img src="https://img.shields.io/github/v/release/blue-idea/liorui?style=flat-square&color=blue" alt="GitHub release"></a>
+  <img src="https://img.shields.io/badge/platform-macOS%20%7C%20Windows%20%7C%20Linux-blue?style=flat-square" alt="Platform">
+  <img src="https://img.shields.io/badge/价格-免费-brightgreen?style=flat-square" alt="Pricing">
+  <img src="https://img.shields.io/badge/数据-本地优先-green?style=flat-square" alt="Local-first">
+  <img src="https://img.shields.io/badge/AI-自带%20API%20Key-purple?style=flat-square" alt="Bring your own key">
+</p>
+
+> 🌟 **关于开源**：LiorUI 目前是**免费但闭源**的桌面软件（[EULA](LICENSE)，保留所有权利）——不是开源项目，请勿按开源软件预期它。当 GitHub Star 达到 **2k** 时，我们会把源码与开源协议一并放出。在此之前：下载免费、无功能限制、无内购、无付费墙，项目文件与数据都留在本机，AI 用你自己的 API Key。
 
 ## 安装
 
@@ -31,6 +39,8 @@ brew uninstall --cask liorui
 ```
 
 如果尚未安装 Homebrew，请先按照 [Homebrew 官方安装指南](https://brew.sh/) 操作，再执行上面的命令。Homebrew 会将 `LiorUI.app` 安装到应用程序目录，之后即可正常启动。
+
+> ⚠️ **首次启动提示**：当前 macOS 构建尚未做 Apple 公证（未签名），直接双击可能被 Gatekeeper 拦截并提示“无法验证开发者”。Homebrew 安装通常可正常启动；若用 dmg 安装后打不开，在终端执行上面的 `xattr -dr com.apple.quarantine /Applications/LiorUI.app` 即可。公司受管设备可能禁止运行未公证应用，这种情况建议改用 Windows / Linux 版本。
 
 ### macOS — 下载发行版
 
@@ -59,6 +69,17 @@ LiorUI **不是 Claude Code、Cursor 或其他编码 Agent 的替代品**。它�
 ![LiorUI 首页：平台选择、风格预设与模型选择](assets/readme/main.png)
 
 *在一个聚焦的工作区中开始 Web、Desktop 或 App 原型，支持输入自然语言需求、选择风格预设与模型服务商。*
+
+## 从 Linkit 过来的？
+
+如果 Linkit 里已经存了一堆点子、竞品和参考截图，LiorUI 就是把这些素材变成可运行原型的那一步：
+
+1. 在 Linkit 里选一个主题空间（比如「产品灵感」），挑几条链接——标题、AI 摘要和你的备注就是现成的需求素材。
+2. 在 LiorUI 里选 Web / Mobile / Desktop，把素材贴进需求描述，再补一句你想要的效果。
+3. 走完「澄清 → 批准蓝图 → 本地构建」，得到一个能跑、能点、能改、能导出代码的原型。
+
+两个工具是同一个人做的：**Linkit 负责存和找，LiorUI 负责做出来**。都本地优先，都用自己的模型 Key，都不需要订阅。
+（Linkit 里一键导出到 LiorUI 正在开发，暂时先手工复制。）
 
 ## 核心功能与界面导览
 
@@ -184,4 +205,8 @@ LiorUI **不是 Claude Code、Cursor 或其他编码 Agent 的替代品**。它�
 
 ## 许可证
 
-LiorUI 是一款开源软件。但是为了保护一个从零开始项目的权益，我们选择了暂时没有开源，当github star数超过2k时，我们将开放全部源码，感谢您的理解。目前为免费的跨平台桌面软件。官方预编译发行版的具体使用许可与限制条款请见 [LICENSE](https://github.com/blue-idea/lior-ui/blob/main/LICENSE)。Copyright (c) 2026 blue-idea. All rights reserved.
+LiorUI 使用 [LiorUI End User License Agreement](LICENSE)：免费下载与使用，源码暂不公开，**不是开源软件**。当初创项目达到 GitHub Star 2k 后，我们会把全部源码以开源协议发布。官方预编译发行版的具体使用许可与限制条款见 [LICENSE](LICENSE)。Copyright (c) 2026 blue-idea. All rights reserved.
+
+## 关于本站
+
+这个仓库用于分发 LiorUI 的官方安装包、文档与问题反馈。真实源码位于私有仓库，因此这里看不到实现代码——这是刻意的，不是搬运空壳仓库。

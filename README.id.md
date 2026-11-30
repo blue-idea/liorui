@@ -4,7 +4,7 @@
 
 [English](README.md) · [中文](README.zh-CN.md) · [Español](README.es.md) · [Português](README.pt-BR.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [Deutsch](README.de.md) · [한국어](README.ko.md) · [العربية](README.ar.md) · [Bahasa Indonesia](README.id.md)
 
-> 🌟 **Rencana Sumber Terbuka**: LiorUI adalah perangkat lunak sumber terbuka (open source). Namun untuk melindungi hak proyek yang dibangun dari nol, kami memilih untuk sementara belum membuka kode sumbernya. Ketika bintang GitHub mencapai **2k**, kami akan merilis seluruh kode sumber dan lisensi terbuka. Saat ini tersedia sebagai perangkat lunak desktop lintas platform gratis.
+> 🌟 **Status sumber terbuka**: LiorUI saat ini **gratis tetapi closed source** (lihat [EULA](LICENSE), semua hak dilindungi) — ini *bukan* proyek open source. Jika bintang GitHub mencapai **2k**, kami akan merilis seluruh kode sumber beserta lisensi open source. Sampai saat itu: unduhan gratis, tanpa fitur terkunci, tanpa pembelian dalam aplikasi, proyek dan data tetap lokal, memakai API key Anda sendiri.
 
 ## Instalasi
 
@@ -184,4 +184,4 @@ Dokumentasi default tersedia dalam bahasa Inggris. Gunakan tautan bahasa di bagi
 
 ## Lisensi
 
-LiorUI adalah perangkat lunak open source. Namun, untuk melindungi hak cipta dan jerih payah proyek yang dibangun dari nol, kami memilih untuk sementara belum membuka kode sumbernya. Ketika bintang GitHub melampaui 2k, kami akan membuka seluruh kode sumbernya, terima kasih atas pengertian Anda. Saat ini tersedia sebagai perangkat lunak desktop lintas platform gratis. Untuk syarat penggunaan dan pembatasan khusus pada rilis resmi yang dikompilasi, silakan lihat [LICENSE](https://github.com/blue-idea/lior-ui/blob/main/LICENSE). Copyright (c) 2026 blue-idea. All rights reserved.
+LiorUI didistribusikan di bawah [LiorUI End User License Agreement](LICENSE): gratis digunakan, kode sumber tidak dipublikasikan, **bukan open source**. Saat proyek mencapai 2k bintang GitHub, kami akan merilis seluruh kode sumber dengan lisensi open source. Ketentuan rilis resmi yang sudah dikompilasi: lihat [LICENSE](LICENSE). Copyright (c) 2026 blue-idea. All rights reserved.
