@@ -56,6 +56,18 @@ LiorUI dirancang untuk bagian pembuatan perangkat lunak yang paling membutuhkan 
 
 LiorUI **bukan pengganti Claude Code, Cursor, atau agen pengodean lainnya**. Ini adalah lapisan pembuatan prototipe pelengkap bagi tim dan individu yang menginginkan proyek lokal, pratinjau langsung, dan jalur singkat dari niat visual ke kode yang dapat diedit.
 
+### Framework yang Didukung
+
+LiorUI secara bawaan mendukung pembuatan, pratinjau langsung, dan iterasi proyek dengan:
+
+- **React** — Prototipe Web dan Desktop modern berbasis Vite, React, TypeScript, dan Tailwind CSS.
+- **Next.js** — Aplikasi Web lengkap menggunakan Next.js App Router, React, TypeScript, dan Tailwind CSS.
+- **React Native** — Prototipe aplikasi seluler lintas platform berbasis Expo, React Native, NativeWind, dan Expo Router.
+
+### Video Demo
+
+🎬 [Tonton Video Demo Bahasa Inggris (`liorui-en.mp4`)](https://github.com/blue-idea/liorui/raw/main/assets/readme/liorui-en.mp4)
+
 ![Halaman Beranda LiorUI: Pemilihan Platform, Preset Gaya, dan Model](assets/readme/main.png)
 
 *Mulai prototipe Web, Desktop, atau App dari satu ruang kerja terfokus dengan masukan prompt, preset gaya, dan pilihan model.*

@@ -56,6 +56,18 @@ LiorUI はソフトウェア作成の中でも、視覚的なフィードバッ�
 
 LiorUI は **Claude Code、Cursor、その他のコーディングエージェントの代替ではありません**。ローカルプロジェクト、ライブプレビュー、視覚的な意図から編集可能なコードまでの短い経路を提供する、補完的なプロトタイピングレイヤーです。
 
+### 対応フレームワーク
+
+LiorUI は以下のフレームワークでの生成、ライブプレビュー、反復開発をネイティブにサポートします：
+
+- **React** — Vite、React、TypeScript、Tailwind CSS を用いたモダンな Web・Desktop プロトタイプ。
+- **Next.js** — Next.js App Router、React、TypeScript、Tailwind CSS による本格的な Web アプリケーション。
+- **React Native** — Expo、React Native、NativeWind、Expo Router を用いたクロスプラットフォームのモバイルアプリプロトタイプ。
+
+### デモ動画
+
+🎬 [LiorUI 英語デモ動画を視聴する（`liorui-en.mp4`）](https://github.com/blue-idea/liorui/raw/main/assets/readme/liorui-en.mp4)
+
 ## スクリーンショットと機能ツアー
 
 ### 1. 初期ワークスペース

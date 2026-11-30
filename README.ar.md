@@ -58,6 +58,18 @@ xattr -dr com.apple.quarantine /Applications/LiorUI.app
 
 LiorUI **ليس بديلاً عن Claude Code أو Cursor أو وكلاء البرمجة الآخرين**. بل هو طبقة نمذجة تكميلية للفرق والأفراد الذين يريدون مشروعًا محليًا ومعاينة حية ومسارًا قصيرًا يربط بين الرؤية المرئية والكود القابل للتحرير.
 
+### أطر العمل المدعومة
+
+يدعم LiorUI بشكل أصلي توليد ومعاينة وتطوير المشاريع المبنية باستخدام:
+
+- **React** — نماذج أولية حديثة للويب وسطح المكتب باستخدام Vite وReact وTypeScript وTailwind CSS.
+- **Next.js** — تطبيقات ويب متكاملة باستخدام Next.js App Router وReact وTypeScript وTailwind CSS.
+- **React Native** — نماذج أولية لتطبيقات الجوال متعددة المنصات باستخدام Expo وReact Native وNativeWind وExpo Router.
+
+### فيديو توضيحي
+
+🎬 [مشاهدة الفيديو التوضيحي باللغة الإنجليزية (`liorui-en.mp4`)](https://github.com/blue-idea/liorui/raw/main/assets/readme/liorui-en.mp4)
+
 ![شاشة LiorUI الرئيسية: اختيار المنصة وقوالب الأنماط والنماذج](assets/readme/main.png)
 
 *ابدأ نموذجًا أوليًا للويب أو سطح المكتب أو التطبيقات من مساحة عمل واحدة تدعم إدخال الأوامر واختيار الأنماط والنماذج.*

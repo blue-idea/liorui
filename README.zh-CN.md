@@ -56,6 +56,18 @@ LiorUI 面向软件创建中最需要快速反馈的阶段：描述想法、确�
 
 LiorUI **不是 Claude Code、Cursor 或其他编码 Agent 的替代品**。它更像一个互补的原型构建层，适合需要本地项目、实时预览，以及从视觉意图快速落到可编辑代码的个人和团队。
 
+### 支持的技术框架
+
+LiorUI 原生支持生成、实时预览与持续迭代以下主流框架项目：
+
+- **React** — 基于 Vite + React + TypeScript + Tailwind CSS 的现代 Web 与 Desktop 桌面端原型。
+- **Next.js** — 基于 Next.js App Router + React + TypeScript + Tailwind CSS 的全功能 Web 应用。
+- **React Native** — 基于 Expo + React Native + NativeWind + Expo Router 的跨平台移动端 App 原型。
+
+### 演示视频
+
+🎬 [观看 LiorUI 英文演示视频（`liorui-en.mp4`）](https://github.com/blue-idea/liorui/raw/main/assets/readme/liorui-en.mp4)
+
 ![LiorUI 首页：平台选择、风格预设与模型选择](assets/readme/main.png)
 
 *在一个聚焦的工作区中开始 Web、Desktop 或 App 原型，支持输入自然语言需求、选择风格预设与模型服务商。*
@@ -145,6 +157,7 @@ LiorUI **不是 Claude Code、Cursor 或其他编码 Agent 的替代品**。它�
 
 | 能力 | 说明 |
 | --- | --- |
+| **多框架原生支持** | 原生支持 **React**、**Next.js**（App Router）与 **React Native**（Expo）项目的构建、实时预览与持续迭代，覆盖 Web、Desktop 与移动端 App。 |
 | **本地优先工作流** | 项目文件、SQLite 应用数据、对话历史、预览和版本快照都保存在本地桌面工作区。只有配置的模型服务商会接收远程模型请求。 |
 | **本地化** | 提供英文与简体中文界面及模型回复约束；README 文档提供英文、中文、西班牙语、葡萄牙语、法语和日语版本。 |
 | **自定义模型与服务商** | 内置 OpenAI、DeepSeek、本地 Ollama，也支持任意 OpenAI-compatible 接口，并可分别配置 Base URL、API Key 和模型名称。 |

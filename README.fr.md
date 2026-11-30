@@ -56,6 +56,18 @@ LiorUI s’adresse à la partie visuelle et rapide de la création logicielle : 
 
 LiorUI **ne remplace pas Claude Code, Cursor ni les autres agents de programmation**. C’est une couche complémentaire de prototypage pour celles et ceux qui veulent un projet local, une prévisualisation en direct et un chemin court de l’intention visuelle au code éditable.
 
+### Frameworks pris en charge
+
+LiorUI prend en charge nativement la génération, l’aperçu en direct et l’itération de projets avec :
+
+- **React** — Prototypes Web et Desktop modernes propulsés par Vite, React, TypeScript et Tailwind CSS.
+- **Next.js** — Applications Web complètes basées sur Next.js App Router, React, TypeScript et Tailwind CSS.
+- **React Native** — Prototypes d’applications mobiles multiplateformes avec Expo, React Native, NativeWind et Expo Router.
+
+### Vidéo de démonstration
+
+🎬 [Regarder la vidéo de démonstration en anglais (`liorui-en.mp4`)](https://github.com/blue-idea/liorui/raw/main/assets/readme/liorui-en.mp4)
+
 ## Captures d’écran et visite guidée
 
 ### 1. Espace de travail initial

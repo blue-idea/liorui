@@ -56,6 +56,18 @@ LiorUI targets the stage of software creation where fast feedback matters most: 
 
 LiorUI is **not a replacement for Claude Code, Cursor, or other coding agents**. It works as a complementary prototyping workspace for individuals and teams who want local project ownership, instant live preview, and a fast path from visual intent to editable code.
 
+### Supported Frameworks
+
+LiorUI natively supports generating, previewing, and iterating on projects built with:
+
+- **React** — Modern Web and Desktop prototypes powered by Vite, React, TypeScript, and Tailwind CSS.
+- **Next.js** — Full-featured Web applications using Next.js App Router, React, TypeScript, and Tailwind CSS.
+- **React Native** — Cross-platform Mobile App prototypes powered by Expo, React Native, NativeWind, and Expo Router.
+
+### Demo Video
+
+🎬 [Watch the LiorUI English Demo Video (`liorui-en.mp4`)](https://github.com/blue-idea/liorui/raw/main/assets/readme/liorui-en.mp4)
+
 ![LiorUI Home: platform picker, style presets, and model selector](assets/readme/main.png)
 
 *Start a Web, Desktop, or Mobile App prototype in one focused workspace with natural language prompts, style presets, and your own AI model providers.*
@@ -145,6 +157,7 @@ Real prototype output generated with LiorUI, featuring cohesive typography, visu
 
 | Capability | Description |
 | --- | --- |
+| **Multi-Framework Support** | Natively builds and previews **React**, **Next.js** (App Router), and **React Native** (Expo) projects across Web, Desktop, and Mobile Apps. |
 | **Local-First Workspace** | Project files, SQLite app state, chat history, previews, and version snapshots stay on your local machine. Remote requests are sent only to your configured model providers. |
 | **Localization** | Built-in multilingual UI and response localization, plus translated README documentation across 10 languages. |
 | **Custom Models & Providers** | Supports OpenAI, DeepSeek, local Ollama, and any OpenAI-compatible endpoint with independent Base URL, API Key, and model configuration. |

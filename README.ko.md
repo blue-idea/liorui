@@ -56,6 +56,18 @@ LiorUI는 소프트웨어 제작 과정 중 가장 빠른 시각적 피드백이
 
 LiorUI는 **Claude Code, Cursor 또는 기타 코딩 에이전트를 대체하는 것이 아닙니다**. 로컬 프로젝트, 실시간 렌더링, 시각적 의도에서 편집 가능한 코드로 이어지는 가장 빠른 경로를 제공하는 상호보완적 프로토타이핑 레이어입니다.
 
+### 지원 프레임워크
+
+LiorUI는 다음 프레임워크 기반 프로젝트의 생성, 실시간 미리보기 및 반복 개발을 기본 지원합니다:
+
+- **React** — Vite, React, TypeScript, Tailwind CSS 기반의 모던 Web 및 Desktop 프로토타입.
+- **Next.js** — Next.js App Router, React, TypeScript, Tailwind CSS 기반의 풀기능 Web 애플리케이션.
+- **React Native** — Expo, React Native, NativeWind, Expo Router 기반의 크로스 플랫폼 모바일 앱 프로토타입.
+
+### 데모 영상
+
+🎬 [LiorUI 영어 데모 영상 보기 (`liorui-en.mp4`)](https://github.com/blue-idea/liorui/raw/main/assets/readme/liorui-en.mp4)
+
 ![LiorUI 홈 화면: 플랫폼 선택, 스타일 프리셋 및 모델 선택](assets/readme/main.png)
 
 *프롬프트 입력, 스타일 프리셋, 모델 선택을 지원하는 집중된 단일 작업 공간에서 Web, Desktop, App 프로토타입 생성을 시작하세요.*
