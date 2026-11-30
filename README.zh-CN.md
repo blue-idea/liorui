@@ -1,18 +1,10 @@
 # LiorUI
 
-> **一句话，一个界面。** LiorUI 是一个本地、免费、快速的 UI 设计工具：描述你想要的界面，它直接生成可编辑的页面并实时预览，改一处不必重写整页。
+> **代码构建一切。** LiorUI 是一个本地优先的桌面工作区，用于把想法、参考设计和多轮对话快速变成可运行的项目原型。
 
 [English](README.md) · [中文](README.zh-CN.md) · [Español](README.es.md) · [Português](README.pt-BR.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [Deutsch](README.de.md) · [한국어](README.ko.md) · [العربية](README.ar.md) · [Bahasa Indonesia](README.id.md)
 
-<p align="center">
-  <a href="https://github.com/blue-idea/liorui/releases"><img src="https://img.shields.io/github/v/release/blue-idea/liorui?style=flat-square&color=blue" alt="GitHub release"></a>
-  <img src="https://img.shields.io/badge/platform-macOS%20%7C%20Windows%20%7C%20Linux-blue?style=flat-square" alt="Platform">
-  <img src="https://img.shields.io/badge/价格-免费-brightgreen?style=flat-square" alt="Pricing">
-  <img src="https://img.shields.io/badge/数据-本地优先-green?style=flat-square" alt="Local-first">
-  <img src="https://img.shields.io/badge/AI-自带%20API%20Key-purple?style=flat-square" alt="Bring your own key">
-</p>
-
-> 🌟 **关于开源**：LiorUI 目前是**免费但闭源**的桌面软件（[EULA](LICENSE)，保留所有权利）——不是开源项目，请勿按开源软件预期它。当 GitHub Star 达到 **2k** 时，我们会把源码与开源协议一并放出。在此之前：下载免费、无功能限制、无内购、无付费墙，项目文件与数据都留在本机，AI 用你自己的 API Key。
+> 🌟 **开源计划**：LiorUI 是一款开源软件。为保护初创项目权益暂时未开源，当 GitHub Star 达到 **2k** 时，我们将开放全部源码与开源协议。目前为免费的跨平台桌面软件。
 
 ## 安装
 
@@ -40,8 +32,6 @@ brew uninstall --cask liorui
 
 如果尚未安装 Homebrew，请先按照 [Homebrew 官方安装指南](https://brew.sh/) 操作，再执行上面的命令。Homebrew 会将 `LiorUI.app` 安装到应用程序目录，之后即可正常启动。
 
-> ⚠️ **首次启动提示**：当前 macOS 构建尚未做 Apple 公证（未签名），直接双击可能被 Gatekeeper 拦截并提示“无法验证开发者”。Homebrew 安装通常可正常启动；若用 dmg 安装后打不开，在终端执行上面的 `xattr -dr com.apple.quarantine /Applications/LiorUI.app` 即可。公司受管设备可能禁止运行未公证应用，这种情况建议改用 Windows / Linux 版本。
-
 ### macOS — 下载发行版
 
 从 [GitHub Releases](https://github.com/blue-idea/liorui/releases) 下载最新的 [`LiorUI.dmg`](https://github.com/blue-idea/liorui/releases)，将 `LiorUI.app` 拖入 `/Applications`。如果 macOS 因下载隔离属性阻止首次启动，可执行：
@@ -62,23 +52,13 @@ xattr -dr com.apple.quarantine /Applications/LiorUI.app
 
 ## 为什么是 LiorUI
 
-做界面最烦的不是写代码，是**来回等**：等设计稿、等改稿、等一个“看起来对”的版本。LiorUI 把这一步压到本地——你说要什么界面，它当场生成一个能看、能点、能改的页面，不满意就指哪儿改哪儿，不用重开一轮。
+LiorUI 面向软件创建中最需要快速反馈的阶段：描述想法、确定产品方向、生成可运行原型，再通过代码和实时预览持续迭代。它与 Google Stitch、Bolt.new、v0 处在相同的快速原型方向，但项目工作区和开发流程优先保留在本地。
 
-免费，不注册，不吃额度，界面里所有像素都在你自己机器上渲染。它更接近一个**随叫随到的设计工具**，而不是又一个要你先学一套工作流的软件。
-
-LiorUI **不是 Claude Code、Cursor 这类编码 Agent 的替代品**，也不要求你会前端：要的结果是一个像样的界面，代码只是它顺带产出的东西。
+LiorUI **不是 Claude Code、Cursor 或其他编码 Agent 的替代品**。它更像一个互补的原型构建层，适合需要本地项目、实时预览，以及从视觉意图快速落到可编辑代码的个人和团队。
 
 ![LiorUI 首页：平台选择、风格预设与模型选择](assets/readme/main.png)
 
-*输入自然语言需求、选择风格预设与模型服务商，直接开始设计 Web、Mobile 或 Desktop 界面。*
-
-## 从 Linkit 过来的？
-
-Linkit 存东西，LiorUI 做界面，都是同一个人做的：本地优先、免费、用你自己的模型 Key。
-
-最顺的用法是拿 Linkit 当素材库：在主题空间里挑几条链接（竞品界面、喜欢的配色、参考截图），把它们的标题和备注整理成一句需求，比如「照这个思路做一个深色风格的订阅页，价格卡片放三档」。贴进 LiorUI，选 Web / Mobile / Desktop，它当场把界面生成出来，然后指哪儿改哪儿。
-
-（Linkit 里一键导出到 LiorUI 正在做，暂时先手工把链接复制过去。）
+*在一个聚焦的工作区中开始 Web、Desktop 或 App 原型，支持输入自然语言需求、选择风格预设与模型服务商。*
 
 ## 核心功能与界面导览
 
@@ -204,8 +184,4 @@ Linkit 存东西，LiorUI 做界面，都是同一个人做的：本地优先、
 
 ## 许可证
 
-LiorUI 使用 [LiorUI End User License Agreement](LICENSE)：免费下载与使用，源码暂不公开，**不是开源软件**。当初创项目达到 GitHub Star 2k 后，我们会把全部源码以开源协议发布。官方预编译发行版的具体使用许可与限制条款见 [LICENSE](LICENSE)。Copyright (c) 2026 blue-idea. All rights reserved.
-
-## 关于本站
-
-这个仓库用于分发 LiorUI 的官方安装包、文档与问题反馈。真实源码位于私有仓库，因此这里看不到实现代码——这是刻意的，不是搬运空壳仓库。
+LiorUI 是一款开源软件。但是为了保护一个从零开始项目的权益，我们选择了暂时没有开源，当github star数超过2k时，我们将开放全部源码，感谢您的理解。目前为免费的跨平台桌面软件。官方预编译发行版的具体使用许可与限制条款请见 [LICENSE](https://github.com/blue-idea/lior-ui/blob/main/LICENSE)。Copyright (c) 2026 blue-idea. All rights reserved.

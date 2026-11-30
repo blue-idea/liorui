@@ -4,7 +4,7 @@
 
 [English](README.md) · [中文](README.zh-CN.md) · [Español](README.es.md) · [Português](README.pt-BR.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [Deutsch](README.de.md) · [한국어](README.ko.md) · [العربية](README.ar.md) · [Bahasa Indonesia](README.id.md)
 
-> 🌟 **Open-Source-Status**: LiorUI ist derzeit **kostenlos, aber closed source** (siehe [EULA](LICENSE), alle Rechte vorbehalten) — es ist *kein* Open-Source-Projekt. Bei **2k** GitHub Stars veröffentlichen wir den vollständigen Quellcode samt Open-Source-Lizenz. Bis dahin: kostenloser Download, keine Funktionssperren, keine In-App-Käufe, Projekte und Daten bleiben lokal, eigener API-Key.
+> 🌟 **Open-Source-Plan**: LiorUI ist eine Open-Source-Software. Um die Rechte dieses von Grund auf neu entwickelten Projekts zu schützen, haben wir den Quellcode vorübergehend nicht offengelegt. Sobald das Repository **2k** GitHub Stars erreicht, werden wir den gesamten Quellcode und die Lizenz vollständig öffnen. Derzeit als kostenlose plattformübergreifende Desktop-Software verfügbar.
 
 ## Installation
 
@@ -184,4 +184,4 @@ Die Standarddokumentation ist in englischer Sprache verfügbar. Über die Sprach
 
 ## Lizenz
 
-LiorUI wird unter der [LiorUI End User License Agreement](LICENSE) vertrieben: kostenlos nutzbar, Quellcode nicht veröffentlicht, **kein Open-Source-Projekt**. Bei 2k GitHub Stars veröffentlichen wir den vollständigen Quellcode unter einer Open-Source-Lizenz. Bedingungen für offizielle vorkompilierte Releases: siehe [LICENSE](LICENSE). Copyright (c) 2026 blue-idea. All rights reserved.
+LiorUI ist eine Open-Source-Software. Um jedoch die Rechte eines von Grund auf neu erstellten Projekts zu schützen, haben wir uns entschieden, den Quellcode vorübergehend nicht offengelegt zu lassen. Sobald die GitHub Stars 2k überschreiten, werden wir den gesamten Quellcode öffnen. Vielen Dank für Ihr Verständnis. Derzeit ist es eine kostenlose plattformübergreifende Desktop-Software. Die spezifischen Lizenz- und Nutzungsbedingungen für offizielle vorkompilierte Releases finden Sie unter [LICENSE](https://github.com/blue-idea/lior-ui/blob/main/LICENSE). Copyright (c) 2026 blue-idea. All rights reserved.
