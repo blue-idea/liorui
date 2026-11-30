@@ -68,7 +68,7 @@ LiorUI **ليس بديلاً عن Claude Code أو Cursor أو وكلاء الب
 
 ### فيديو توضيحي
 
-https://github.com/user-attachments/assets/f28c8a34-e6ed-41fa-910c-90e25652f45b
+https://github.com/user-attachments/assets/4066043f-35e4-4ec4-8117-682908a25bfd
 
 ![شاشة LiorUI الرئيسية: اختيار المنصة وقوالب الأنماط والنماذج](assets/readme/main.png)
 

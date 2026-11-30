@@ -66,7 +66,7 @@ LiorUI natively supports generating, previewing, and iterating on projects built
 
 ### Demo Video
 
-https://github.com/user-attachments/assets/f28c8a34-e6ed-41fa-910c-90e25652f45b
+https://github.com/user-attachments/assets/4066043f-35e4-4ec4-8117-682908a25bfd
 
 ![LiorUI Home: platform picker, style presets, and model selector](assets/readme/main.png)
 

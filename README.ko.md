@@ -66,7 +66,7 @@ LiorUI는 다음 프레임워크 기반 프로젝트의 생성, 실시간 미리
 
 ### 데모 영상
 
-https://github.com/user-attachments/assets/f28c8a34-e6ed-41fa-910c-90e25652f45b
+https://github.com/user-attachments/assets/4066043f-35e4-4ec4-8117-682908a25bfd
 
 ![LiorUI 홈 화면: 플랫폼 선택, 스타일 프리셋 및 모델 선택](assets/readme/main.png)
 
