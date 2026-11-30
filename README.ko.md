@@ -4,6 +4,8 @@
 
 [English](README.md) · [中文](README.zh-CN.md) · [Español](README.es.md) · [Português](README.pt-BR.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [Deutsch](README.de.md) · [한국어](README.ko.md) · [العربية](README.ar.md) · [Bahasa Indonesia](README.id.md)
 
+> 🌟 **오픈 소스 계획**: LiorUI는 오픈 소스 소프트웨어입니다. 기초부터 시작된 프로젝트의 권익을 보호하기 위해 일시적으로 소스코드를 비공개로 유지하고 있습니다. GitHub Star 수가 **2k**를 초과하면 모든 소스코드와 오픈 소스 라이선스를 공개할 예정입니다. 현재는 무료 크로스 플랫폼 데스크톱 소프트웨어로 제공됩니다.
+
 ## 설치
 
 ### macOS — Homebrew (권장)
@@ -182,4 +184,4 @@ OpenAI, DeepSeek, 로컬 Ollama 및 모든 OpenAI 호환 게이트웨이 엔드�
 
 ## 라이선스
 
-LiorUI는 무료로 배포되는 독점 데스크톱 소프트웨어입니다. 공식 빌드 사용 조건은 [LICENSE](LICENSE)를 참조하세요. Copyright (c) 2026 blue-idea. All rights reserved.
+LiorUI는 오픈 소스 소프트웨어입니다. 그러나 처음부터 시작된 프로젝트의 권익을 보호하기 위해 일시적으로 오픈 소스로 공개하지 않는 방식을 선택했습니다. GitHub Star 수가 2k를 초과하면 모든 소스코드를 공개할 예정입니다. 여러분의 너른 양해를 부탁드립니다. 현재는 무료 크로스 플랫폼 데스크톱 소프트웨어입니다. 공식 사전 컴파일 릴리스의 구체적인 사용 허가 및 제한 조건은 [LICENSE](https://github.com/blue-idea/lior-ui/blob/main/LICENSE)를 참조하십시오. Copyright (c) 2026 blue-idea. All rights reserved.

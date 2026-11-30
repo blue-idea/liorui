@@ -4,6 +4,8 @@
 
 [English](README.md) · [中文](README.zh-CN.md) · [Español](README.es.md) · [Português](README.pt-BR.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [Deutsch](README.de.md) · [한국어](README.ko.md) · [العربية](README.ar.md) · [Bahasa Indonesia](README.id.md)
 
+> 🌟 **Plano de código aberto**: LiorUI é um software de código aberto. Para proteger os direitos deste projeto criado do zero, o código-fonte foi temporariamente mantido fechado. Quando as estrelas do GitHub atingirem **2k**, abriremos todo o código-fonte e a licença de código aberto. Atualmente disponível como software desktop multiplataforma gratuito.
+
 ## Instalação
 
 ### macOS — Homebrew (recomendado)
@@ -165,4 +167,4 @@ A documentação padrão está em inglês. Use os links no topo para alternar:
 
 ## Licença
 
-LiorUI é um software desktop proprietário distribuído gratuitamente. As versões oficiais pré-compiladas seguem os termos do arquivo [LICENSE](LICENSE). Copyright (c) 2026 blue-idea. All rights reserved.
+LiorUI é um software de código aberto. No entanto, para proteger os direitos de um projeto criado do zero, optamos por não abrir o código-fonte temporariamente. Quando as estrelas do GitHub ultrapassarem 2k, abriremos todo o código-fonte. Obrigado pela sua compreensão. Atualmente, é um software desktop multiplataforma gratuito. Para termos de uso e restrições específicas das versões oficiais pré-compiladas, consulte [LICENSE](https://github.com/blue-idea/lior-ui/blob/main/LICENSE). Copyright (c) 2026 blue-idea. All rights reserved.

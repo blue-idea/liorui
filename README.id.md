@@ -4,6 +4,8 @@
 
 [English](README.md) · [中文](README.zh-CN.md) · [Español](README.es.md) · [Português](README.pt-BR.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [Deutsch](README.de.md) · [한국어](README.ko.md) · [العربية](README.ar.md) · [Bahasa Indonesia](README.id.md)
 
+> 🌟 **Rencana Sumber Terbuka**: LiorUI adalah perangkat lunak sumber terbuka (open source). Namun untuk melindungi hak proyek yang dibangun dari nol, kami memilih untuk sementara belum membuka kode sumbernya. Ketika bintang GitHub mencapai **2k**, kami akan merilis seluruh kode sumber dan lisensi terbuka. Saat ini tersedia sebagai perangkat lunak desktop lintas platform gratis.
+
 ## Instalasi
 
 ### macOS — Homebrew (direkomendasikan)
@@ -182,4 +184,4 @@ Dokumentasi default tersedia dalam bahasa Inggris. Gunakan tautan bahasa di bagi
 
 ## Lisensi
 
-LiorUI adalah perangkat lunak desktop proprietary yang didistribusikan secara gratis. Rilis resmi yang telah dikompilasi tunduk pada ketentuan [LICENSE](LICENSE). Copyright (c) 2026 blue-idea. All rights reserved.
+LiorUI adalah perangkat lunak open source. Namun, untuk melindungi hak cipta dan jerih payah proyek yang dibangun dari nol, kami memilih untuk sementara belum membuka kode sumbernya. Ketika bintang GitHub melampaui 2k, kami akan membuka seluruh kode sumbernya, terima kasih atas pengertian Anda. Saat ini tersedia sebagai perangkat lunak desktop lintas platform gratis. Untuk syarat penggunaan dan pembatasan khusus pada rilis resmi yang dikompilasi, silakan lihat [LICENSE](https://github.com/blue-idea/lior-ui/blob/main/LICENSE). Copyright (c) 2026 blue-idea. All rights reserved.

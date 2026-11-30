@@ -6,6 +6,8 @@
 
 [English](README.md) · [中文](README.zh-CN.md) · [Español](README.es.md) · [Português](README.pt-BR.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [Deutsch](README.de.md) · [한국어](README.ko.md) · [العربية](README.ar.md) · [Bahasa Indonesia](README.id.md)
 
+> 🌟 **خطة المصدر المفتوح**: LiorUI هو برنامج مفتوح المصدر. لحماية حقوق المشروع الذي بدأ من الصفر، اخترنا عدم فتح المصدر مؤقتًا. عندما يتجاوز عدد نجوم GitHub حاجز **2k**، سنفتح كامل الكود المصدري ورخصة المصدر المفتوح. يتوفر حاليًا كبرنامج سطح مكتب مجاني متعدد المنصات.
+
 ## التثبيت
 
 ### macOS — عبر Homebrew (موصى به)
@@ -184,6 +186,6 @@ LiorUI **ليس بديلاً عن Claude Code أو Cursor أو وكلاء الب
 
 ## الترخيص
 
-LiorUI برنامج سطح مكتب مجاني ومغلق المصدر. تخضع الإصدارات الرسمية المجمّعة مسبقًا لشروط اتفاقية ترخيص المستخدم النهائي في [LICENSE](LICENSE). Copyright (c) 2026 blue-idea. All rights reserved.
+LiorUI هو برنامج مفتوح المصدر. ومع ذلك، من أجل حماية حقوق مشروع بدأ من الصفر، اخترنا عدم فتح المصدر مؤقتًا. عندما يتجاوز عدد نجوم GitHub حاجز 2k، سنفتح كامل الكود المصدري، ونشكر تفهمكم. يتوفر حاليًا كبرنامج سطح مكتب مجاني متعدد المنصات. للاطلاع على شروط الاستخدام والقيود المحددة للإصدارات الرسمية المجمعة مسبقًا، يرجى مراجعة [LICENSE](https://github.com/blue-idea/lior-ui/blob/main/LICENSE). Copyright (c) 2026 blue-idea. All rights reserved.
 
 </div>

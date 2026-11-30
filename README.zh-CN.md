@@ -4,6 +4,8 @@
 
 [English](README.md) · [中文](README.zh-CN.md) · [Español](README.es.md) · [Português](README.pt-BR.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [Deutsch](README.de.md) · [한국어](README.ko.md) · [العربية](README.ar.md) · [Bahasa Indonesia](README.id.md)
 
+> 🌟 **开源计划**：LiorUI 是一款开源软件。为保护初创项目权益暂时未开源，当 GitHub Star 达到 **2k** 时，我们将开放全部源码与开源协议。目前为免费的跨平台桌面软件。
+
 ## 安装
 
 ### macOS — 使用 Homebrew（推荐）
@@ -182,4 +184,4 @@ LiorUI **不是 Claude Code、Cursor 或其他编码 Agent 的替代品**。它�
 
 ## 许可证
 
-LiorUI 为免费分发的闭源桌面软件。官方预编译发行版的具体使用许可与限制条款请见 [LICENSE](LICENSE)。Copyright (c) 2026 blue-idea. All rights reserved.
+LiorUI 是一款开源软件。但是为了保护一个从零开始项目的权益，我们选择了暂时没有开源，当github star数超过2k时，我们将开放全部源码，感谢您的理解。目前为免费的跨平台桌面软件。官方预编译发行版的具体使用许可与限制条款请见 [LICENSE](https://github.com/blue-idea/lior-ui/blob/main/LICENSE)。Copyright (c) 2026 blue-idea. All rights reserved.

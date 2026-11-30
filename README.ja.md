@@ -4,6 +4,8 @@
 
 [English](README.md) · [中文](README.zh-CN.md) · [Español](README.es.md) · [Português](README.pt-BR.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [Deutsch](README.de.md) · [한국어](README.ko.md) · [العربية](README.ar.md) · [Bahasa Indonesia](README.id.md)
 
+> 🌟 **オープンソース計画**: LiorUI はオープンソースソフトウェアです。ゼロから立ち上げたプロジェクトの権利を保護するため、現在は一時的にソースコードを非公開としています。GitHub Star 数が **2k** を超えた時点で、すべてのソースコードとオープンソースライセンスを公開します。現在は無料のクロスプラットフォーム・デスクトップソフトウェアとして提供されています。
+
 ## インストール
 
 ### macOS — Homebrew（推奨）
@@ -165,4 +167,4 @@ LiorUI はモデルキーを同梱していません。自分の認証情報を�
 
 ## ライセンス
 
-LiorUI は無償配布されるプロプライエタリなデスクトップソフトウェアです。公式ビルドの利用条件は [LICENSE](LICENSE) をご確認ください。Copyright (c) 2026 blue-idea. All rights reserved.
+LiorUI はオープンソースソフトウェアです。しかし、ゼロから立ち上げたプロジェクトの権利を保護するため、現時点では一時的にソースコードを非公開としています。GitHub Star 数が 2k を超えた時点で、すべてのソースコードを公開いたします。ご理解のほどよろしくお願いいたします。現在は無料のクロスプラットフォーム・デスクトップソフトウェアとして提供されています。公式ビルドの具体的な利用許諾条件および制限事項については、[LICENSE](https://github.com/blue-idea/lior-ui/blob/main/LICENSE) をご覧ください。Copyright (c) 2026 blue-idea. All rights reserved.
