@@ -1,6 +1,6 @@
 # LiorUI
 
-> **Code builds everything.** LiorUI is a local-first desktop workspace for turning product ideas, design references, and multi-turn conversations into runnable prototypes.
+> **One sentence, one interface.** LiorUI is a local, free, fast UI design tool: describe the interface you want and it generates an editable page with live preview — tweak one element without regenerating the whole screen.
 
 [English](README.md) · [中文](README.zh-CN.md) · [Español](README.es.md) · [Português](README.pt-BR.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [Deutsch](README.de.md) · [한국어](README.ko.md) · [العربية](README.ar.md) · [Bahasa Indonesia](README.id.md)
 
@@ -62,24 +62,23 @@ Download the official Windows executable or Linux packages (`.deb`, `.rpm`, or b
 
 ## Why LiorUI
 
-LiorUI targets the stage of software creation where fast feedback matters most: describing an idea, aligning on product direction, generating a runnable prototype, and iterating continuously with code and live preview. It sits alongside rapid prototyping workflows like Google Stitch, Bolt.new, and v0, while keeping your project workspace and workflow local-first.
+The slowest part of building an interface is not the code — it is the **waiting**: for a mockup, for a revision, for a version that finally looks right. LiorUI collapses that loop onto your own machine. Describe the interface, get a page you can look at, click, and edit right away; point at the part you dislike and change just that, instead of starting another round.
 
-LiorUI is **not a replacement for Claude Code, Cursor, or other coding agents**. It works as a complementary prototyping workspace for individuals and teams who want local project ownership, instant live preview, and a fast path from visual intent to editable code.
+It is free, needs no sign-up, burns no credits, and every pixel renders locally. Think of it as a **design tool that is always ready**, rather than one more workflow you have to learn first. It sits next to Google Stitch, Bolt.new, and v0 in spirit, but keeps the whole loop local.
+
+LiorUI is **not a replacement for Claude Code, Cursor, or other coding agents**, and it does not require you to write frontend code — the thing you are after is an interface that looks right; code is a by-product.
 
 ![LiorUI Home: platform picker, style presets, and model selector](assets/readme/main.png)
 
-*Start a Web, Desktop, or Mobile App prototype in one focused workspace with natural language prompts, style presets, and your own AI model providers.*
+*Start designing a Web, Mobile, or Desktop interface with natural language, style presets, and your own AI model providers.*
 
 ## Coming from Linkit?
 
-If your Linkit library is already full of product ideas, competitors, and reference screenshots, LiorUI is the step that turns that material into something runnable:
+Linkit stores, LiorUI designs — same maker, both local-first, both free, both on your own model key.
 
-1. Pick a Linkit theme space (say "product ideas") and choose a few links — their titles, AI summaries, and your own notes are ready-made brief material.
-2. In LiorUI, choose Web / Mobile / Desktop, paste that material as your brief, and add one sentence about the outcome you want.
-3. Go through clarify → approve blueprint → local build, and you get a prototype you can run, click through, edit, and export as code.
+The smoothest combo is to treat Linkit as your reference shelf: pick a few links in a theme space (competitor UIs, palettes you like, screenshots), turn their titles and your notes into one sentence of intent — for example, "a dark-themed pricing page in this spirit, three tiers in the cards". Paste that into LiorUI, pick Web / Mobile / Desktop, and it renders the interface right away. Then point at whatever looks off and change just that.
 
-Same maker behind both: **Linkit stores and finds, LiorUI builds**. Both are local-first, both use your own model key, neither needs a subscription.
-(One-click export from Linkit into LiorUI is in progress; for now, copy the material by hand.)
+(One-click export from Linkit into LiorUI is in progress; for now, copy the links across by hand.)
 
 ## Features & Visual Tour
 
