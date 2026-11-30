@@ -66,7 +66,7 @@ LiorUI prend en charge nativement la génération, l’aperçu en direct et l’
 
 ### Vidéo de démonstration
 
-🎬 [Regarder la vidéo de démonstration en anglais (`liorui-en.mp4`)](https://github.com/blue-idea/liorui/raw/main/assets/readme/liorui-en.mp4)
+https://github.com/user-attachments/assets/f28c8a34-e6ed-41fa-910c-90e25652f45b
 
 ## Captures d’écran et visite guidée
 

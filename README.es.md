@@ -66,7 +66,7 @@ LiorUI admite de forma nativa la generación, vista previa en vivo e iteración 
 
 ### Video de demostración
 
-🎬 [Ver video de demostración en inglés (`liorui-en.mp4`)](https://github.com/blue-idea/liorui/raw/main/assets/readme/liorui-en.mp4)
+https://github.com/user-attachments/assets/f28c8a34-e6ed-41fa-910c-90e25652f45b
 
 ## Capturas y recorrido visual
 

@@ -66,7 +66,7 @@ LiorUI unterstützt nativ das Generieren, die Live-Vorschau und das Iterieren vo
 
 ### Demo-Video
 
-🎬 [Englisches Demo-Video ansehen (`liorui-en.mp4`)](https://github.com/blue-idea/liorui/raw/main/assets/readme/liorui-en.mp4)
+https://github.com/user-attachments/assets/f28c8a34-e6ed-41fa-910c-90e25652f45b
 
 ![LiorUI Startbildschirm mit Plattform-, Stil- und Modellauswahl](assets/readme/main.png)
 

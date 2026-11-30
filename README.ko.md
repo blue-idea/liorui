@@ -66,7 +66,7 @@ LiorUI는 다음 프레임워크 기반 프로젝트의 생성, 실시간 미리
 
 ### 데모 영상
 
-🎬 [LiorUI 영어 데모 영상 보기 (`liorui-en.mp4`)](https://github.com/blue-idea/liorui/raw/main/assets/readme/liorui-en.mp4)
+https://github.com/user-attachments/assets/f28c8a34-e6ed-41fa-910c-90e25652f45b
 
 ![LiorUI 홈 화면: 플랫폼 선택, 스타일 프리셋 및 모델 선택](assets/readme/main.png)
 

@@ -66,7 +66,7 @@ LiorUI 原生支持生成、实时预览与持续迭代以下主流框架项目�
 
 ### 演示视频
 
-🎬 [观看 LiorUI 英文演示视频（`liorui-en.mp4`）](https://github.com/blue-idea/liorui/raw/main/assets/readme/liorui-en.mp4)
+https://github.com/user-attachments/assets/f28c8a34-e6ed-41fa-910c-90e25652f45b
 
 ![LiorUI 首页：平台选择、风格预设与模型选择](assets/readme/main.png)
 

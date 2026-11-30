@@ -66,7 +66,7 @@ LiorUI secara bawaan mendukung pembuatan, pratinjau langsung, dan iterasi proyek
 
 ### Video Demo
 
-🎬 [Tonton Video Demo Bahasa Inggris (`liorui-en.mp4`)](https://github.com/blue-idea/liorui/raw/main/assets/readme/liorui-en.mp4)
+https://github.com/user-attachments/assets/f28c8a34-e6ed-41fa-910c-90e25652f45b
 
 ![Halaman Beranda LiorUI: Pemilihan Platform, Preset Gaya, dan Model](assets/readme/main.png)
 

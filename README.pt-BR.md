@@ -66,7 +66,7 @@ O LiorUI oferece suporte nativo para gerar, visualizar ao vivo e iterar projetos
 
 ### Vídeo de demonstração
 
-🎬 [Assistir ao vídeo de demonstração em inglês (`liorui-en.mp4`)](https://github.com/blue-idea/liorui/raw/main/assets/readme/liorui-en.mp4)
+https://github.com/user-attachments/assets/f28c8a34-e6ed-41fa-910c-90e25652f45b
 
 ## Capturas de tela e visão geral
 
