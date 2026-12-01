@@ -179,4 +179,4 @@ A documentação padrão está em inglês. Use os links no topo para alternar:
 
 ## Licença
 
-LiorUI é um software de código aberto. No entanto, para proteger os direitos de um projeto criado do zero, optamos por não abrir o código-fonte temporariamente. Quando as estrelas do GitHub ultrapassarem 2k, abriremos todo o código-fonte. Obrigado pela sua compreensão. Atualmente, é um software desktop multiplataforma gratuito. Para termos de uso e restrições específicas das versões oficiais pré-compiladas, consulte [LICENSE](https://github.com/blue-idea/lior-ui/blob/main/LICENSE). Copyright (c) 2026 blue-idea. All rights reserved.
+LiorUI é um software de código aberto. No entanto, para proteger os direitos de um projeto criado do zero, optamos por não abrir o código-fonte temporariamente. Quando as estrelas do GitHub ultrapassarem 2k, abriremos todo o código-fonte. Obrigado pela sua compreensão. Atualmente, é um software desktop multiplataforma gratuito. Para termos de uso e restrições específicas das versões oficiais pré-compiladas, consulte [LICENSE](https://github.com/blue-idea/liorui/blob/main/LICENSE). Copyright (c) 2026 blue-idea. All rights reserved.

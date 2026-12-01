@@ -201,4 +201,4 @@ Have a bug report or feature request? Please open an issue on [GitHub Issues](ht
 
 ## License
 
-LiorUI is open-source software. However, to protect the rights of a project built from scratch, we have chosen not to open-source the code temporarily. When GitHub stars exceed 2k, we will open all source code. Thank you for your understanding. It is currently available as free cross-platform desktop software. For specific terms and restrictions of official pre-compiled releases, please refer to [LICENSE](https://github.com/blue-idea/lior-ui/blob/main/LICENSE). Copyright (c) 2026 blue-idea. All rights reserved.
+LiorUI is open-source software. However, to protect the rights of a project built from scratch, we have chosen not to open-source the code temporarily. When GitHub stars exceed 2k, we will open all source code. Thank you for your understanding. It is currently available as free cross-platform desktop software. For specific terms and restrictions of official pre-compiled releases, please refer to [LICENSE](https://github.com/blue-idea/liorui/blob/main/LICENSE). Copyright (c) 2026 blue-idea. All rights reserved.
