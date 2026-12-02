@@ -1,10 +1,10 @@
-# LiorUI
+# LiorUI — AI UI generator for local-first prototyping
 
-> **Code builds everything.** LiorUI is a local-first desktop workspace for turning product ideas, design references, and multi-turn conversations into runnable prototypes.
+> **Code builds everything.** LiorUI is a local-first **AI UI generator** that turns a prompt, a screenshot or a design reference into a **runnable, editable React / Next.js / Expo project** — on your own machine, with your own model key. It is a free desktop **v0 alternative**, **Google Stitch alternative** and **Figma Make alternative**, and a local-first option if you are looking for a **Lovable, Bolt or Replit alternative** that keeps the project in your own folder.
 
 [English](README.md) · [中文](README.zh-CN.md) · [Español](README.es.md) · [Português](README.pt-BR.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [Deutsch](README.de.md) · [한국어](README.ko.md) · [العربية](README.ar.md) · [Bahasa Indonesia](README.id.md)
 
-> 🌟 **Open Source Plan**: LiorUI is open-source software. To protect this from-scratch project in its early stages, source code is temporarily withheld. When GitHub stars reach **2k**, we will fully open-source all code and licensing. Currently available as free cross-platform desktop software.
+> 🌟 **Open-source roadmap**: LiorUI is free, cross-platform desktop software today, and the source is not public yet. The plan is to release the full source and licence once the project reaches **2k GitHub stars**.
 
 ## Install
 
@@ -55,6 +55,20 @@ Download the official Windows executable or Linux packages (`.deb`, `.rpm`, or b
 LiorUI targets the stage of software creation where fast feedback matters most: describing an idea, aligning on product direction, generating a runnable prototype, and iterating continuously with code and live preview. It sits alongside rapid prototyping workflows like Google Stitch, Bolt.new, and v0, while keeping your project workspace and workflow local-first.
 
 LiorUI is **not a replacement for Claude Code, Cursor, or other coding agents**. It works as a complementary prototyping workspace for individuals and teams who want local project ownership, instant live preview, and a fast path from visual intent to editable code.
+
+### How LiorUI compares
+
+| | v0 | Google Stitch | Figma Make | Lovable / Bolt | LiorUI |
+|---|---|---|---|---|---|
+| **Runs in** | Browser | Browser | Browser (inside Figma) | Browser (cloud sandbox) | Desktop app |
+| **Who pays for the model** | Your v0 plan | Google account | Your Figma plan | Platform subscription | Your own API key (or local Ollama) |
+| **What you get out** | Cloud project + code export | UI designs + code export | Code / design inside Figma | Hosted project, GitHub sync | A normal React / Next.js / Expo folder on disk |
+| **Project ownership** | Platform account | Platform account | Figma file | Their servers (sync optional) | Your filesystem, from the first line |
+| **Editing after generation** | Prompt again, or edit the code | Prompt again | Prompt again, edit in Figma | Prompt again, or edit the repo | Click an element in the preview → jump to its component file and line, edit only that scope |
+
+The last row is the design difference: LiorUI treats a follow-up change as a **scoped edit**, not a full regeneration, so the third iteration does not quietly undo the first two.
+
+*Qualitative comparison as of 2026-12; check each vendor's own documentation for current plans and limits.*
 
 ### Supported Frameworks
 
