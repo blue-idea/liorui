@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="4" viewBox="0 0 1200 4" fill="none">
+  <defs>
+    <linearGradient id="liorui-divider" x1="0" y1="2" x2="1200" y2="2" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF6B4A" stop-opacity="0" />
+      <stop offset="18%" stop-color="#FF6B4A" stop-opacity="0.9" />
+      <stop offset="42%" stop-color="#EE2E7C" stop-opacity="0.95" />
+      <stop offset="68%" stop-color="#3B82F6" stop-opacity="0.9" />
+      <stop offset="85%" stop-color="#10B981" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="1" width="1200" height="2" rx="1" fill="url(#liorui-divider)" />
+</svg>
