@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="build/appicon.png" width="96" height="96" alt="LiorUI Logo" />
+<img src="assets/appicon.png" width="96" height="96" alt="LiorUI Logo" />
 
 <h1>✨ LiorUI</h1>
 
