@@ -69,22 +69,6 @@ Para desinstalar:
 brew uninstall --cask liorui
 ```
 
-Se o Homebrew ainda não estiver instalado, siga o [guia oficial de instalação do Homebrew](https://brew.sh/) e depois execute os comandos acima.
-
-### 📦 macOS — download de uma versão
-
-Baixe o [`LiorUI.dmg`](https://github.com/blue-idea/liorui/releases) mais recente, arraste `LiorUI.app` para `/Applications` e abra o aplicativo. Se o macOS bloquear a primeira abertura por causa da quarentena, execute:
-
-```bash
-xattr -dr com.apple.quarantine /Applications/LiorUI.app
-```
-
-Também é possível usar o instalador do repositório:
-
-```bash
-/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/blue-idea/liorui/main/scripts/install-mac.sh)"
-```
-
 ### 🪟 Windows e 🐧 Linux
 
 Baixe os instaladores oficiais para Windows e Linux diretamente em [GitHub Releases](https://github.com/blue-idea/liorui/releases) e envie sugestões ou relatos de bugs pelo [GitHub Issues](https://github.com/blue-idea/liorui/issues).

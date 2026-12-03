@@ -69,22 +69,6 @@ Menghapus instalasi:
 brew uninstall --cask liorui
 ```
 
-Jika Homebrew belum terinstal, ikuti [panduan resmi instalasi Homebrew](https://brew.sh/), lalu jalankan perintah di atas.
-
-### 📦 macOS — Unduhan Rilis
-
-Unduh [`LiorUI.dmg`](https://github.com/blue-idea/liorui/releases) terbaru dan seret `LiorUI.app` ke dalam folder `/Applications`. Jika macOS memblokir pembukaan pertama kali karena karantina unduhan, jalankan:
-
-```bash
-xattr -dr com.apple.quarantine /Applications/LiorUI.app
-```
-
-Atau gunakan skrip instalasi yang disediakan repositori:
-
-```bash
-/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/blue-idea/liorui/main/scripts/install-mac.sh)"
-```
-
 ### 🪟 Windows & 🐧 Linux
 
 Unduh installer resmi Windows dan paket Linux langsung dari [GitHub Releases](https://github.com/blue-idea/liorui/releases), serta laporkan kendala melalui [GitHub Issues](https://github.com/blue-idea/liorui/issues).

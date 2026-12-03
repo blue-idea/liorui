@@ -69,22 +69,6 @@ brew upgrade --cask liorui
 brew uninstall --cask liorui
 ```
 
-아직 Homebrew가 설치되지 않았다면 [Homebrew 공식 설치 가이드](https://brew.sh/)를 참조하여 먼저 설치한 후 위 명령을 실행하세요.
-
-### 📦 macOS — 릴리스 다운로드
-
-최신 [`LiorUI.dmg`](https://github.com/blue-idea/liorui/releases)를 다운로드하여 `LiorUI.app`을 `/Applications` 폴더로 드래그하세요. macOS 보안 격리로 인해 첫 실행이 차단되는 경우 다음을 실행합니다:
-
-```bash
-xattr -dr com.apple.quarantine /Applications/LiorUI.app
-```
-
-또는 저장소에서 제공하는 원클릭 설치 스크립트를 사용할 수 있습니다:
-
-```bash
-/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/blue-idea/liorui/main/scripts/install-mac.sh)"
-```
-
 ### 🪟 Windows 및 🐧 Linux
 
 Windows 및 Linux용 공식 설치 패키지는 [GitHub Releases](https://github.com/blue-idea/liorui/releases)에서 직접 다운로드할 수 있으며, 문의 및 버그 제보는 [GitHub Issues](https://github.com/blue-idea/liorui/issues)를 이용해 주세요.
