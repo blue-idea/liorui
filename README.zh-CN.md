@@ -43,7 +43,7 @@
 <p align="center"><img src="assets/readme/divider.svg" width="100%" alt="" /></p>
 
 > [!IMPORTANT]
-> 🌟 **开源计划**：LiorUI 是免费跨平台桌面软件，暂未开放源代码。为了在早期阶段保护从零构建的项目，源码暂时不开源。当 GitHub Stars 达到 **2k** 时，我们将全面开源全部代码与授权。
+> 🌟 **开源计划**：LiorUI 是免费跨平台桌面软件，暂未开放源代码。为了在早期阶段保护从零构建的项目，源码暂时不开源。当 GitHub Stars 达到 2k 时，我们将全面开源全部代码与授权。
 
 ## 🚀 安装
 
@@ -249,7 +249,7 @@ https://github.com/user-attachments/assets/4066043f-35e4-4ec4-8117-682908a25bfd
 ## 📄 许可证
 
 > [!NOTE]
-> LiorUI 是免费跨平台桌面软件，暂未开放源代码。为了在早期阶段保护从零构建的项目，源码暂时不开源。当 GitHub Stars 达到 **2k** 时，我们将全面开源全部代码与授权。官方预编译发行版的具体使用许可与限制条款请见 [LICENSE](https://github.com/blue-idea/liorui/blob/main/LICENSE)。
+> LiorUI 是免费跨平台桌面软件，暂未开放源代码。为了在早期阶段保护从零构建的项目，源码暂时不开源。当 GitHub Stars 达到 2k 时，我们将全面开源全部代码与授权。官方预编译发行版的具体使用许可与限制条款请见 [LICENSE](https://github.com/blue-idea/liorui/blob/main/LICENSE)。
 
 <p align="center"><img src="assets/readme/divider.svg" width="100%" alt="" /></p>
 
