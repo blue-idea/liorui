@@ -11,8 +11,8 @@ body:
     id: version
     attributes:
       label: LiorUI Version
-      description: Which version of LiorUI are you running? (e.g. v0.1.5)
-      placeholder: v0.1.5
+      description: Which version of LiorUI are you running? (e.g. v0.1.6)
+      placeholder: v0.1.6
     validations:
       required: true
   - type: dropdown
