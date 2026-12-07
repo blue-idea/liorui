@@ -43,7 +43,7 @@
 <p align="center"><img src="assets/readme/divider.svg" width="100%" alt="" /></p>
 
 > [!IMPORTANT]
-> 🌟 **오픈 소스 계획**: LiorUI는 오픈 소스 소프트웨어입니다. 기초부터 시작된 프로젝트의 권익을 보호하기 위해 일시적으로 소스코드를 비공개로 유지하고 있습니다. GitHub Star 수가 **2k**를 초과하면 모든 소스코드와 오픈 소스 라이선스를 공개할 예정입니다. 현재는 무료 크로스 플랫폼 데스크톱 소프트웨어로 제공됩니다.
+> 🌟 **오픈 소스 계획**: LiorUI는 무료 크로스 플랫폼 데스크톱 소프트웨어이며 아직 소스 코드가 공개되지 않았습니다. 처음부터 구축한 프로젝트를 초기 단계에서 보호하기 위해 소스 코드는 일시적으로 비공개로 유지됩니다. GitHub Stars가 2k에 도달하면 모든 코드와 라이선스를 전면 오픈 소스로 공개할 예정입니다.
 
 ## 🚀 설치
 
@@ -52,15 +52,7 @@
 LiorUI는 Homebrew Cask로 배포됩니다. 터미널에서 다음 명령어를 실행하여 설치하거나 업데이트하세요:
 
 ```bash
-brew update
-brew install --cask blue-idea/tap/liorui
-```
-
-기존 설치 버전 업데이트:
-
-```bash
-brew update
-brew upgrade --cask liorui
+brew update && brew install --cask blue-idea/tap/liorui
 ```
 
 제거:
@@ -230,7 +222,7 @@ OpenAI, DeepSeek, 로컬 Ollama 및 모든 OpenAI 호환 게이트웨이 엔드�
 ## 📄 라이선스
 
 > [!NOTE]
-> LiorUI는 오픈 소스 소프트웨어입니다. 그러나 처음부터 시작된 프로젝트의 권익을 보호하기 위해 일시적으로 오픈 소스로 공개하지 않는 방식을 선택했습니다. GitHub Star 수가 2k를 초과하면 모든 소스코드를 공개할 예정입니다. 여러분의 너른 양해를 부탁드립니다. 현재는 무료 크로스 플랫폼 데스크톱 소프트웨어입니다. 공식 사전 컴파일 릴리스의 구체적인 사용 허가 및 제한 조건은 [LICENSE](https://github.com/blue-idea/liorui/blob/main/LICENSE)를 참조하십시오.
+> LiorUI는 무료 크로스 플랫폼 데스크톱 소프트웨어이며 아직 소스 코드가 공개되지 않았습니다. 처음부터 구축한 프로젝트를 초기 단계에서 보호하기 위해 소스 코드는 일시적으로 비공개로 유지됩니다. GitHub Stars가 2k에 도달하면 모든 코드와 라이선스를 전면 오픈 소스로 공개할 예정입니다. 공식 사전 컴파일 릴리스의 구체적인 사용 허가 및 제한 조건은 [LICENSE](https://github.com/blue-idea/liorui/blob/main/LICENSE)를 참조하십시오.
 
 <p align="center"><img src="assets/readme/divider.svg" width="100%" alt="" /></p>
 

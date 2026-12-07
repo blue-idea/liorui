@@ -43,24 +43,16 @@
 <p align="center"><img src="assets/readme/divider.svg" width="100%" alt="" /></p>
 
 > [!IMPORTANT]
-> 🌟 **オープンソース計画**: LiorUI はオープンソースソフトウェアです。ゼロから立ち上げたプロジェクトの権利を保護するため、現在は一時的にソースコードを非公開としています。GitHub Star 数が **2k** を超えた時点で、すべてのソースコードとオープンソースライセンスを公開します。現在は無料のクロスプラットフォーム・デスクトップソフトウェアとして提供されています。
+> 🌟 **オープンソース計画**: LiorUI は無料のクロスプラットフォーム・デスクトップソフトウェアであり、現在ソースコードは公開されていません。ゼロから構築したプロジェクトを初期段階で保護するため、ソースコードは一時的に非公開としています。GitHub Stars が 2k に達した時点で、すべてのコードとライセンスを全面的にオープンソース化します。
 
 ## 🚀 インストール
 
 ### 🍎 macOS — Homebrew（推奨）
 
-LiorUI は Homebrew Cask として配布されています。ターミナルからインストールまたは更新できます。
+LiorUI は Homebrew Cask として配布されています。ターミナルで以下のコマンドを実行してインストールまたは更新できます。
 
 ```bash
-brew update
-brew install --cask blue-idea/tap/liorui
-```
-
-既存のインストールを更新する場合：
-
-```bash
-brew update
-brew upgrade --cask liorui
+brew update && brew install --cask blue-idea/tap/liorui
 ```
 
 アンインストール：
@@ -215,7 +207,7 @@ LiorUI はモデルキーを同梱していません。自分の認証情報を�
 ## 📄 ライセンス
 
 > [!NOTE]
-> LiorUI はオープンソースソフトウェアです。しかし、ゼロから立ち上げたプロジェクトの権利を保護するため、現時点では一時的にソースコードを非公開としています。GitHub Star 数が 2k を超えた時点で、すべてのソースコードを公開いたします。ご理解のほどよろしくお願いいたします。現在は無料のクロスプラットフォーム・デスクトップソフトウェアとして提供されています。公式ビルドの具体的な利用許諾条件および制限事項については、[LICENSE](https://github.com/blue-idea/liorui/blob/main/LICENSE) をご覧ください。
+> LiorUI は無料のクロスプラットフォーム・デスクトップソフトウェアであり、現在ソースコードは公開されていません。ゼロから構築したプロジェクトを初期段階で保護するため、ソースコードは一時的に非公開としています。GitHub Stars が 2k に達した時点で、すべてのコードとライセンスを全面的にオープンソース化します。公式ビルドの具体的な利用許諾条件および制限事項については、[LICENSE](https://github.com/blue-idea/liorui/blob/main/LICENSE) をご覧ください。
 
 <p align="center"><img src="assets/readme/divider.svg" width="100%" alt="" /></p>
 

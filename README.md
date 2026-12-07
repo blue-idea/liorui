@@ -43,24 +43,16 @@
 <p align="center"><img src="assets/readme/divider.svg" width="100%" alt="" /></p>
 
 > [!IMPORTANT]
-> 🌟 **Open Source Plan**: LiorUI is open-source software. To protect this from-scratch project in its early stages, source code is temporarily withheld. When GitHub stars reach **2k**, we will fully open-source all code and licensing. Currently available as free cross-platform desktop software.
+> 🌟 **Open Source Plan**: LiorUI is free cross-platform desktop software and is not currently open-source. To protect this project built from scratch in its early stages, the source code is temporarily closed. When GitHub Stars reach 2k, we will fully open-source all code and licensing.
 
 ## 🚀 Install
 
 ### 🍎 macOS — Homebrew (Recommended)
 
-LiorUI is distributed via Homebrew Cask. Open Terminal and run:
+LiorUI is distributed via Homebrew Cask. Open Terminal and run the following command to install or update:
 
 ```bash
-brew update
-brew install --cask blue-idea/tap/liorui
-```
-
-To upgrade an existing installation:
-
-```bash
-brew update
-brew upgrade --cask liorui
+brew update && brew install --cask blue-idea/tap/liorui
 ```
 
 To uninstall:
@@ -236,7 +228,7 @@ Have a bug report or feature request? Please open an issue on [GitHub Issues](ht
 ## 📄 License
 
 > [!NOTE]
-> LiorUI is open-source software. However, to protect the rights of a project built from scratch, we have chosen not to open-source the code temporarily. When GitHub stars exceed **2k**, we will open all source code. Thank you for your understanding. It is currently available as free cross-platform desktop software. For specific terms and restrictions of official pre-compiled releases, please refer to [LICENSE](https://github.com/blue-idea/liorui/blob/main/LICENSE).
+> LiorUI is free cross-platform desktop software and is not currently open-source. To protect this project built from scratch in its early stages, the source code is temporarily closed. When GitHub Stars reach 2k, we will fully open-source all code and licensing. For specific terms and restrictions of official pre-compiled releases, please refer to [LICENSE](https://github.com/blue-idea/liorui/blob/main/LICENSE).
 
 <p align="center"><img src="assets/readme/divider.svg" width="100%" alt="" /></p>
 

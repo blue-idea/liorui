@@ -43,24 +43,16 @@
 <p align="center"><img src="assets/readme/divider.svg" width="100%" alt="" /></p>
 
 > [!IMPORTANT]
-> 🌟 **Plano de código aberto**: LiorUI é um software de código aberto. Para proteger os direitos deste projeto criado do zero, o código-fonte foi temporariamente mantido fechado. Quando as estrelas do GitHub atingirem **2k**, abriremos todo o código-fonte e a licença de código aberto. Atualmente disponível como software desktop multiplataforma gratuito.
+> 🌟 **Plano de código aberto**: LiorUI é um software desktop multiplataforma gratuito e seu código-fonte ainda não foi aberto. Para proteger este projeto construído do zero em seus estágios iniciais, o código-fonte permanece fechado temporariamente. Quando as estrelas do GitHub atingirem 2k, abriremos completamente todo o código-fonte e o licenciamento.
 
 ## 🚀 Instalação
 
 ### 🍎 macOS — Homebrew (recomendado)
 
-O LiorUI é distribuído como um Homebrew Cask. Instale ou atualize pelo Terminal:
+O LiorUI é distribuído como um Homebrew Cask. Instale ou atualize pelo Terminal executando o comando abaixo:
 
 ```bash
-brew update
-brew install --cask blue-idea/tap/liorui
-```
-
-Para atualizar uma instalação existente:
-
-```bash
-brew update
-brew upgrade --cask liorui
+brew update && brew install --cask blue-idea/tap/liorui
 ```
 
 Para desinstalar:
@@ -215,7 +207,7 @@ A documentação padrão está em inglês. Use os links no topo para alternar:
 ## 📄 Licença
 
 > [!NOTE]
-> LiorUI é um software de código aberto. No entanto, para proteger os direitos de um projeto criado do zero, optamos por não abrir o código-fonte temporariamente. Quando as estrelas do GitHub ultrapassarem 2k, abriremos todo o código-fonte. Obrigado pela sua compreensão. Atualmente, é um software desktop multiplataforma gratuito. Para termos de uso e restrições específicas das versões oficiais pré-compiladas, consulte [LICENSE](https://github.com/blue-idea/liorui/blob/main/LICENSE).
+> LiorUI é um software desktop multiplataforma gratuito e seu código-fonte ainda não foi aberto. Para proteger este projeto construído do zero em seus estágios iniciais, o código-fonte permanece fechado temporariamente. Quando as estrelas do GitHub atingirem 2k, abriremos completamente todo o código-fonte e o licenciamento. Para termos de uso e restrições específicas das versões oficiais pré-compiladas, consulte [LICENSE](https://github.com/blue-idea/liorui/blob/main/LICENSE).
 
 <p align="center"><img src="assets/readme/divider.svg" width="100%" alt="" /></p>
 

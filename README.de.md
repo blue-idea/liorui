@@ -43,24 +43,16 @@
 <p align="center"><img src="assets/readme/divider.svg" width="100%" alt="" /></p>
 
 > [!IMPORTANT]
-> 🌟 **Open-Source-Plan**: LiorUI ist eine Open-Source-Software. Um die Rechte dieses von Grund auf neu entwickelten Projekts zu schützen, haben wir den Quellcode vorübergehend nicht offengelegt. Sobald das Repository **2k** GitHub Stars erreicht, werden wir den gesamten Quellcode und die Lizenz vollständig öffnen. Derzeit als kostenlose plattformübergreifende Desktop-Software verfügbar.
+> 🌟 **Open-Source-Plan**: LiorUI ist eine kostenlose, plattformübergreifende Desktop-Software und derzeit noch nicht Open Source. Um dieses von Grund auf neu entwickelte Projekt in der Frühphase zu schützen, bleibt der Quellcode vorerst geschlossen. Sobald die GitHub Stars 2k erreichen, werden wir den gesamten Code und die Lizenz vollständig als Open Source veröffentlichen.
 
 ## 🚀 Installation
 
 ### 🍎 macOS — Homebrew (empfohlen)
 
-LiorUI wird als Homebrew Cask bereitgestellt. Über das Terminal installieren oder aktualisieren:
+LiorUI wird als Homebrew Cask bereitgestellt. Über das Terminal mit folgendem Befehl installieren oder aktualisieren:
 
 ```bash
-brew update
-brew install --cask blue-idea/tap/liorui
-```
-
-Bestehende Installation aktualisieren:
-
-```bash
-brew update
-brew upgrade --cask liorui
+brew update && brew install --cask blue-idea/tap/liorui
 ```
 
 Deinstallieren:
@@ -230,7 +222,7 @@ Die Standarddokumentation ist in englischer Sprache verfügbar. Über die Sprach
 ## 📄 Lizenz
 
 > [!NOTE]
-> LiorUI ist eine Open-Source-Software. Um jedoch die Rechte eines von Grund auf neu erstellten Projekts zu schützen, haben wir uns entschieden, den Quellcode vorübergehend nicht offengelegt zu lassen. Sobald die GitHub Stars 2k überschreiten, werden wir den gesamten Quellcode öffnen. Vielen Dank für Ihr Verständnis. Derzeit ist es eine kostenlose plattformübergreifende Desktop-Software. Die spezifischen Lizenz- und Nutzungsbedingungen für offizielle vorkompilierte Releases finden Sie unter [LICENSE](https://github.com/blue-idea/liorui/blob/main/LICENSE).
+> LiorUI ist eine kostenlose, plattformübergreifende Desktop-Software und derzeit noch nicht Open Source. Um dieses von Grund auf neu entwickelte Projekt in der Frühphase zu schützen, bleibt der Quellcode vorerst geschlossen. Sobald die GitHub Stars 2k erreichen, werden wir den gesamten Code und die Lizenz vollständig als Open Source veröffentlichen. Die spezifischen Lizenz- und Nutzungsbedingungen für offizielle vorkompilierte Releases finden Sie unter [LICENSE](https://github.com/blue-idea/liorui/blob/main/LICENSE).
 
 <p align="center"><img src="assets/readme/divider.svg" width="100%" alt="" /></p>
 

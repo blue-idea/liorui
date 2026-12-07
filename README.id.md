@@ -43,24 +43,16 @@
 <p align="center"><img src="assets/readme/divider.svg" width="100%" alt="" /></p>
 
 > [!IMPORTANT]
-> 🌟 **Rencana Sumber Terbuka**: LiorUI adalah perangkat lunak sumber terbuka (open source). Namun untuk melindungi hak proyek yang dibangun dari nol, kami memilih untuk sementara belum membuka kode sumbernya. Ketika bintang GitHub mencapai **2k**, kami akan merilis seluruh kode sumber dan lisensi terbuka. Saat ini tersedia sebagai perangkat lunak desktop lintas platform gratis.
+> 🌟 **Rencana Sumber Terbuka**: LiorUI adalah perangkat lunak desktop lintas platform gratis dan kode sumbernya belum dibuka. Untuk melindungi proyek yang dibangun dari nol ini pada tahap awal, kode sumber sementara tidak dibuka. Ketika GitHub Stars mencapai 2k, kami akan membuka seluruh kode sumber dan lisensinya secara penuh.
 
 ## 🚀 Instalasi
 
 ### 🍎 macOS — Homebrew (direkomendasikan)
 
-LiorUI didistribusikan sebagai Homebrew Cask. Instal atau perbarui melalui Terminal:
+LiorUI didistribusikan sebagai Homebrew Cask. Instal atau perbarui melalui Terminal dengan menjalankan perintah berikut:
 
 ```bash
-brew update
-brew install --cask blue-idea/tap/liorui
-```
-
-Memperbarui instalasi yang sudah ada:
-
-```bash
-brew update
-brew upgrade --cask liorui
+brew update && brew install --cask blue-idea/tap/liorui
 ```
 
 Menghapus instalasi:
@@ -230,7 +222,7 @@ Dokumentasi default tersedia dalam bahasa Inggris. Gunakan tautan bahasa di bagi
 ## 📄 Lisensi
 
 > [!NOTE]
-> LiorUI adalah perangkat lunak open source. Namun, untuk melindungi hak cipta dan jerih payah proyek yang dibangun dari nol, kami memilih untuk sementara belum membuka kode sumbernya. Ketika bintang GitHub melampaui 2k, kami akan membuka seluruh kode sumbernya, terima kasih atas pengertian Anda. Saat ini tersedia sebagai perangkat lunak desktop lintas platform gratis. Untuk syarat penggunaan dan pembatasan khusus pada rilis resmi yang dikompilasi, silakan lihat [LICENSE](https://github.com/blue-idea/liorui/blob/main/LICENSE).
+> LiorUI adalah perangkat lunak desktop lintas platform gratis dan kode sumbernya belum dibuka. Untuk melindungi proyek yang dibangun dari nol ini pada tahap awal, kode sumber sementara tidak dibuka. Ketika GitHub Stars mencapai 2k, kami akan membuka seluruh kode sumber dan lisensinya secara penuh. Untuk syarat penggunaan dan pembatasan khusus pada rilis resmi yang dikompilasi, silakan lihat [LICENSE](https://github.com/blue-idea/liorui/blob/main/LICENSE).
 
 <p align="center"><img src="assets/readme/divider.svg" width="100%" alt="" /></p>
 

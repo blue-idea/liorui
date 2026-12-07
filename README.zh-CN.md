@@ -49,18 +49,10 @@
 
 ### 🍎 macOS — 使用 Homebrew（推荐）
 
-LiorUI 以 Homebrew Cask 形式发布。打开终端执行：
+LiorUI 以 Homebrew Cask 形式发布。打开终端执行以下命令即可安装或更新：
 
 ```bash
-brew update
-brew install --cask blue-idea/tap/liorui
-```
-
-更新已有安装：
-
-```bash
-brew update
-brew upgrade --cask liorui
+brew update && brew install --cask blue-idea/tap/liorui
 ```
 
 卸载：
