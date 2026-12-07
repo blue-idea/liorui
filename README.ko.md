@@ -12,6 +12,7 @@
 <p>
   <a href="https://github.com/blue-idea/liorui/stargazers"><img src="https://img.shields.io/github/stars/blue-idea/liorui?style=for-the-badge&logo=github&color=FF6B4A&labelColor=1E293B" alt="GitHub Stars" /></a>
   <a href="https://github.com/blue-idea/liorui/releases"><img src="https://img.shields.io/github/v/release/blue-idea/liorui?style=for-the-badge&logo=rocket&color=EE2E7C&labelColor=1E293B" alt="Latest Release" /></a>
+  <a href="https://blueecho-six.vercel.app/products/liorui"><img src="https://img.shields.io/badge/Website-blueecho-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=1E293B" alt="Website" /></a>
   <img src="https://img.shields.io/badge/Platform-macOS%20%7C%20Windows%20%7C%20Linux-3B82F6?style=for-the-badge&logo=apple&logoColor=white&labelColor=1E293B" alt="Platforms" />
   <img src="https://img.shields.io/badge/Local--First-Privacy%20Safe-10B981?style=for-the-badge&logo=shield&logoColor=white&labelColor=1E293B" alt="Local-First" />
 </p>
@@ -47,7 +48,9 @@
 
 ## 🚀 설치
 
-### 🍎 macOS — Homebrew (권장)
+> **모든 플랫폼 다운로드** — [GitHub Releases](https://github.com/blue-idea/liorui/releases): macOS `.dmg` · Windows `.exe` · Linux `.deb` / `.rpm` / 바이너리
+
+### 🍎 macOS — Homebrew
 
 LiorUI는 Homebrew Cask로 배포됩니다. 터미널에서 다음 명령어를 실행하여 설치하거나 업데이트하세요:
 

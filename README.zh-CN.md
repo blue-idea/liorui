@@ -12,6 +12,7 @@
 <p>
   <a href="https://github.com/blue-idea/liorui/stargazers"><img src="https://img.shields.io/github/stars/blue-idea/liorui?style=for-the-badge&logo=github&color=FF6B4A&labelColor=1E293B" alt="GitHub Stars" /></a>
   <a href="https://github.com/blue-idea/liorui/releases"><img src="https://img.shields.io/github/v/release/blue-idea/liorui?style=for-the-badge&logo=rocket&color=EE2E7C&labelColor=1E293B" alt="Latest Release" /></a>
+  <a href="https://blueecho-six.vercel.app/products/liorui"><img src="https://img.shields.io/badge/Website-blueecho-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=1E293B" alt="Website" /></a>
   <img src="https://img.shields.io/badge/Platform-macOS%20%7C%20Windows%20%7C%20Linux-3B82F6?style=for-the-badge&logo=apple&logoColor=white&labelColor=1E293B" alt="支持平台" />
   <img src="https://img.shields.io/badge/Local--First-本地优先-10B981?style=for-the-badge&logo=shield&logoColor=white&labelColor=1E293B" alt="本地优先" />
 </p>
@@ -47,7 +48,9 @@
 
 ## 🚀 安装
 
-### 🍎 macOS — 使用 Homebrew（推荐）
+> **所有平台下载** — [GitHub Releases](https://github.com/blue-idea/liorui/releases)：macOS `.dmg` · Windows `.exe` · Linux `.deb` / `.rpm` / 二进制
+
+### 🍎 macOS — 使用 Homebrew
 
 LiorUI 以 Homebrew Cask 形式发布。打开终端执行以下命令即可安装或更新：
 
