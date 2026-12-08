@@ -12,7 +12,6 @@
 <p>
   <a href="https://github.com/blue-idea/liorui/stargazers"><img src="https://img.shields.io/github/stars/blue-idea/liorui?style=for-the-badge&logo=github&color=FF6B4A&labelColor=1E293B" alt="GitHub Stars" /></a>
   <a href="https://github.com/blue-idea/liorui/releases"><img src="https://img.shields.io/github/v/release/blue-idea/liorui?style=for-the-badge&logo=rocket&color=EE2E7C&labelColor=1E293B" alt="Latest Release" /></a>
-  <a href="https://blueecho-six.vercel.app/products/liorui"><img src="https://img.shields.io/badge/Website-blueecho-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=1E293B" alt="Website" /></a>
   <img src="https://img.shields.io/badge/Platform-macOS%20%7C%20Windows%20%7C%20Linux-3B82F6?style=for-the-badge&logo=apple&logoColor=white&labelColor=1E293B" alt="Platforms" />
   <img src="https://img.shields.io/badge/Local--First-Privacy%20Safe-10B981?style=for-the-badge&logo=shield&logoColor=white&labelColor=1E293B" alt="Local-First" />
 </p>
@@ -44,13 +43,11 @@
 <p align="center"><img src="assets/readme/divider.svg" width="100%" alt="" /></p>
 
 > [!IMPORTANT]
-> 🌟 **Projet Open Source** : LiorUI est un logiciel de bureau multiplateforme gratuit dont le code source n'est pas encore ouvert. Afin de protéger ce projet conçu de zéro durant ses premières étapes, le code source reste temporairement fermé. Lorsque le dépôt atteindra 2k étoiles sur GitHub, nous ouvrirons intégralement l'ensemble du code source et sa licence.
+> 🌟 **Entièrement gratuit** : LiorUI est un logiciel de bureau multiplateforme entièrement gratuit, sans aucun frais d'utilisation.
 
 ## 🚀 Installation
 
-> **Téléchargement pour toutes les plateformes** — [GitHub Releases](https://github.com/blue-idea/liorui/releases) : macOS `.dmg` · Windows `.exe` · Linux `.deb` / `.rpm` / binaire
-
-### 🍎 macOS — Homebrew
+### 🍎 macOS — Homebrew (recommandé)
 
 LiorUI est distribué comme Homebrew Cask. Installez-le ou mettez-le à jour depuis le Terminal avec la commande suivante :
 
@@ -210,7 +207,7 @@ La documentation par défaut est en anglais. Utilisez les liens en haut de chaqu
 ## 📄 Licence
 
 > [!NOTE]
-> LiorUI est un logiciel de bureau multiplateforme gratuit dont le code source n'est pas encore ouvert. Afin de protéger ce projet conçu de zéro durant ses premières étapes, le code source reste temporairement fermé. Lorsque le dépôt atteindra 2k étoiles sur GitHub, nous ouvrirons intégralement l'ensemble du code source et sa licence. Pour les conditions d'utilisation et restrictions spécifiques des versions précompilées officielles, veuillez consulter [LICENSE](https://github.com/blue-idea/liorui/blob/main/LICENSE).
+> LiorUI est un logiciel de bureau multiplateforme entièrement gratuit, sans aucun frais d'utilisation. Pour consulter les détails de la licence et les conditions applicables aux versions précompilées officielles, veuillez consulter [LICENSE](https://github.com/blue-idea/liorui/blob/main/LICENSE).
 
 <p align="center"><img src="assets/readme/divider.svg" width="100%" alt="" /></p>
 

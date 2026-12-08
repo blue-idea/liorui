@@ -12,7 +12,6 @@
 <p>
   <a href="https://github.com/blue-idea/liorui/stargazers"><img src="https://img.shields.io/github/stars/blue-idea/liorui?style=for-the-badge&logo=github&color=FF6B4A&labelColor=1E293B" alt="GitHub Stars" /></a>
   <a href="https://github.com/blue-idea/liorui/releases"><img src="https://img.shields.io/github/v/release/blue-idea/liorui?style=for-the-badge&logo=rocket&color=EE2E7C&labelColor=1E293B" alt="Latest Release" /></a>
-  <a href="https://blueecho-six.vercel.app/products/liorui"><img src="https://img.shields.io/badge/Website-blueecho-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=1E293B" alt="Website" /></a>
   <img src="https://img.shields.io/badge/Platform-macOS%20%7C%20Windows%20%7C%20Linux-3B82F6?style=for-the-badge&logo=apple&logoColor=white&labelColor=1E293B" alt="Platforms" />
   <img src="https://img.shields.io/badge/Local--First-Privacy%20Safe-10B981?style=for-the-badge&logo=shield&logoColor=white&labelColor=1E293B" alt="Local-First" />
 </p>
@@ -44,13 +43,11 @@
 <p align="center"><img src="assets/readme/divider.svg" width="100%" alt="" /></p>
 
 > [!IMPORTANT]
-> 🌟 **Rencana Sumber Terbuka**: LiorUI adalah perangkat lunak desktop lintas platform gratis dan kode sumbernya belum dibuka. Untuk melindungi proyek yang dibangun dari nol ini pada tahap awal, kode sumber sementara tidak dibuka. Ketika GitHub Stars mencapai 2k, kami akan membuka seluruh kode sumber dan lisensinya secara penuh.
+> 🌟 **Sepenuhnya Gratis**: LiorUI adalah perangkat lunak desktop lintas platform yang sepenuhnya gratis tanpa biaya penggunaan.
 
 ## 🚀 Instalasi
 
-> **Unduh untuk semua platform** — [GitHub Releases](https://github.com/blue-idea/liorui/releases): macOS `.dmg` · Windows `.exe` · Linux `.deb` / `.rpm` / binary
-
-### 🍎 macOS — Homebrew
+### 🍎 macOS — Homebrew (direkomendasikan)
 
 LiorUI didistribusikan sebagai Homebrew Cask. Instal atau perbarui melalui Terminal dengan menjalankan perintah berikut:
 
@@ -225,7 +222,7 @@ Dokumentasi default tersedia dalam bahasa Inggris. Gunakan tautan bahasa di bagi
 ## 📄 Lisensi
 
 > [!NOTE]
-> LiorUI adalah perangkat lunak desktop lintas platform gratis dan kode sumbernya belum dibuka. Untuk melindungi proyek yang dibangun dari nol ini pada tahap awal, kode sumber sementara tidak dibuka. Ketika GitHub Stars mencapai 2k, kami akan membuka seluruh kode sumber dan lisensinya secara penuh. Untuk syarat penggunaan dan pembatasan khusus pada rilis resmi yang dikompilasi, silakan lihat [LICENSE](https://github.com/blue-idea/liorui/blob/main/LICENSE).
+> LiorUI adalah perangkat lunak desktop lintas platform yang sepenuhnya gratis tanpa biaya penggunaan. Untuk mengetahui detail lisensi dan ketentuan penggunaan rilis resmi yang telah dikompilasi, silakan lihat [LICENSE](https://github.com/blue-idea/liorui/blob/main/LICENSE).
 
 <p align="center"><img src="assets/readme/divider.svg" width="100%" alt="" /></p>
 

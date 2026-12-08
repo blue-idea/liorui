@@ -12,7 +12,6 @@
 <p>
   <a href="https://github.com/blue-idea/liorui/stargazers"><img src="https://img.shields.io/github/stars/blue-idea/liorui?style=for-the-badge&logo=github&color=FF6B4A&labelColor=1E293B" alt="GitHub Stars" /></a>
   <a href="https://github.com/blue-idea/liorui/releases"><img src="https://img.shields.io/github/v/release/blue-idea/liorui?style=for-the-badge&logo=rocket&color=EE2E7C&labelColor=1E293B" alt="Latest Release" /></a>
-  <a href="https://blueecho-six.vercel.app/products/liorui"><img src="https://img.shields.io/badge/Website-blueecho-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=1E293B" alt="Website" /></a>
   <img src="https://img.shields.io/badge/Platform-macOS%20%7C%20Windows%20%7C%20Linux-3B82F6?style=for-the-badge&logo=apple&logoColor=white&labelColor=1E293B" alt="Platforms" />
   <img src="https://img.shields.io/badge/Local--First-Privacy%20Safe-10B981?style=for-the-badge&logo=shield&logoColor=white&labelColor=1E293B" alt="Local-First" />
 </p>
@@ -44,13 +43,11 @@
 <p align="center"><img src="assets/readme/divider.svg" width="100%" alt="" /></p>
 
 > [!IMPORTANT]
-> 🌟 **오픈 소스 계획**: LiorUI는 무료 크로스 플랫폼 데스크톱 소프트웨어이며 아직 소스 코드가 공개되지 않았습니다. 처음부터 구축한 프로젝트를 초기 단계에서 보호하기 위해 소스 코드는 일시적으로 비공개로 유지됩니다. GitHub Stars가 2k에 도달하면 모든 코드와 라이선스를 전면 오픈 소스로 공개할 예정입니다.
+> 🌟 **완전 무료**: LiorUI는 사용료가 전혀 없는 완전 무료 크로스 플랫폼 데스크톱 소프트웨어입니다.
 
 ## 🚀 설치
 
-> **모든 플랫폼 다운로드** — [GitHub Releases](https://github.com/blue-idea/liorui/releases): macOS `.dmg` · Windows `.exe` · Linux `.deb` / `.rpm` / 바이너리
-
-### 🍎 macOS — Homebrew
+### 🍎 macOS — Homebrew (권장)
 
 LiorUI는 Homebrew Cask로 배포됩니다. 터미널에서 다음 명령어를 실행하여 설치하거나 업데이트하세요:
 
@@ -225,7 +222,7 @@ OpenAI, DeepSeek, 로컬 Ollama 및 모든 OpenAI 호환 게이트웨이 엔드�
 ## 📄 라이선스
 
 > [!NOTE]
-> LiorUI는 무료 크로스 플랫폼 데스크톱 소프트웨어이며 아직 소스 코드가 공개되지 않았습니다. 처음부터 구축한 프로젝트를 초기 단계에서 보호하기 위해 소스 코드는 일시적으로 비공개로 유지됩니다. GitHub Stars가 2k에 도달하면 모든 코드와 라이선스를 전면 오픈 소스로 공개할 예정입니다. 공식 사전 컴파일 릴리스의 구체적인 사용 허가 및 제한 조건은 [LICENSE](https://github.com/blue-idea/liorui/blob/main/LICENSE)를 참조하십시오.
+> LiorUI는 사용료가 전혀 없는 완전 무료 크로스 플랫폼 데스크톱 소프트웨어입니다. 공식 사전 컴파일 릴리스의 구체적인 라이선스 정보와 이용 약관은 [LICENSE](https://github.com/blue-idea/liorui/blob/main/LICENSE)를 참조하십시오.
 
 <p align="center"><img src="assets/readme/divider.svg" width="100%" alt="" /></p>
 
