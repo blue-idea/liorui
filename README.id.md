@@ -5,15 +5,16 @@
 <h1>✨ LiorUI</h1>
 
 <p>
-  <strong>Kode membangun segalanya.</strong><br />
-  LiorUI adalah ruang kerja desktop lokal-pertama untuk mengubah ide, referensi, dan percakapan interaktif menjadi prototipe proyek yang berfungsi.
+  <strong>Alternatif gratis yang mengutamakan lokal untuk v0, Google Stitch, Figma Make, Lovable, dan Bolt.</strong><br />
+  Ubah satu prompt atau tangkapan layar menjadi proyek React / Next.js / Expo yang bisa dijalankan dan Anda edit elemen demi elemen — di mesin Anda sendiri, dengan kunci model Anda sendiri.
 </p>
 
 <p>
   <a href="https://github.com/blue-idea/liorui/stargazers"><img src="https://img.shields.io/github/stars/blue-idea/liorui?style=for-the-badge&logo=github&color=FF6B4A&labelColor=1E293B" alt="GitHub Stars" /></a>
   <a href="https://github.com/blue-idea/liorui/releases"><img src="https://img.shields.io/github/v/release/blue-idea/liorui?style=for-the-badge&logo=rocket&color=EE2E7C&labelColor=1E293B" alt="Latest Release" /></a>
+  <a href="https://github.com/blue-idea/liorui/releases"><img src="https://img.shields.io/github/downloads/blue-idea/liorui/total?style=for-the-badge&logo=github&color=6C5CE7&labelColor=1E293B" alt="Downloads" /></a>
   <img src="https://img.shields.io/badge/Platform-macOS%20%7C%20Windows%20%7C%20Linux-3B82F6?style=for-the-badge&logo=apple&logoColor=white&labelColor=1E293B" alt="Platforms" />
-  <img src="https://img.shields.io/badge/Local--First-Privacy%20Safe-10B981?style=for-the-badge&logo=shield&logoColor=white&labelColor=1E293B" alt="Local-First" />
+  <img src="https://img.shields.io/badge/Price-Free%20forever-10B981?style=for-the-badge&logo=heart&logoColor=white&labelColor=1E293B" alt="Free" />
 </p>
 
 <p>
@@ -22,7 +23,7 @@
   <img src="https://img.shields.io/badge/React_Native_&_Expo-4630EB?style=flat-square&logo=expo&logoColor=white" alt="React Native & Expo" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/MCP-Ecosystem-8B5CF6?style=flat-square&logo=sparkles&logoColor=white" alt="MCP Ecosystem" />
+  <img src="https://img.shields.io/badge/BYOK-OpenAI%20%C2%B7%20DeepSeek%20%C2%B7%20Ollama-8B5CF6?style=flat-square&logo=openai&logoColor=white" alt="BYOK" />
 </p>
 
 <p>
@@ -43,186 +44,296 @@
 <p align="center"><img src="assets/readme/divider.svg" width="100%" alt="" /></p>
 
 > [!IMPORTANT]
-> 🌟 **Sepenuhnya Gratis**: LiorUI adalah perangkat lunak desktop lintas platform yang sepenuhnya gratis tanpa biaya penggunaan.
+> 🌟 **Sepenuhnya gratis, tanpa akun, tanpa langganan.** LiorUI adalah aplikasi desktop gratis. Anda hanya membayar penyedia model Anda sendiri — atau tidak membayar apa pun jika Anda menjalankan Ollama secara lokal.
 
-## 🚀 Instalasi
+## 🚀 Instalasi dalam sekitar 90 detik
 
-### 🍎 macOS — Homebrew (direkomendasikan)
+| Platform | Perintah / file | Catatan |
+| --- | --- | --- |
+| 🍎 **macOS** (Apple Silicon) | `brew install --cask blue-idea/tap/liorui` | Direkomendasikan — tap akan menghapus flag karantina untuk Anda |
+| 🪟 **Windows** (x64) | `LiorUI-*-win-x64.exe` dari [Releases](https://github.com/blue-idea/liorui/releases/latest) | SmartScreen → *More info* → *Run anyway* |
+| 🐧 **Linux** (x64) | `.deb` / `.rpm` / binary mandiri dari [Releases](https://github.com/blue-idea/liorui/releases/latest) | Binary memerlukan `chmod +x` |
 
-LiorUI didistribusikan sebagai Homebrew Cask. Instal atau perbarui melalui Terminal dengan menjalankan perintah berikut:
+<details>
+<summary><b>🍎 macOS tanpa Homebrew (DMG + perbaikan satu baris)</b></summary>
+
+Build kami belum dinotarisasi oleh Apple, jadi Gatekeeper bisa melaporkan *"LiorUI is damaged and can't be opened"*. Seret `LiorUI.app` ke `/Applications`, lalu jalankan:
 
 ```bash
-brew update && brew install --cask blue-idea/tap/liorui
+xattr -cr /Applications/LiorUI.app
 ```
 
-Menghapus instalasi:
+Lebih suka otomatisasi? Gunakan skrip installer:
 
 ```bash
-brew uninstall --cask liorui
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/blue-idea/liorui/main/scripts/install-mac.sh)"
 ```
 
-### 🪟 Windows & 🐧 Linux
+</details>
 
-Unduh installer resmi Windows dan paket Linux langsung dari [GitHub Releases](https://github.com/blue-idea/liorui/releases), serta laporkan kendala melalui [GitHub Issues](https://github.com/blue-idea/liorui/issues).
+<details>
+<summary><b>✅ Verifikasi unduhan Anda</b></summary>
+
+Setiap rilis menerbitkan `SHA256SUMS.txt` di samping installer. Bandingkan sebelum membuka:
+
+```bash
+shasum -a 256 -c SHA256SUMS.txt --ignore-missing
+```
+
+</details>
+
+**Jalan pertama:** pilih platform Anda (Web / Desktop / Mobile) → pilih penyedia model → deskripsikan produk yang Anda inginkan. Tanpa layar pendaftaran, tanpa workspace yang harus dibuat.
 
 <p align="center"><img src="assets/readme/divider.svg" width="100%" alt="" /></p>
 
-## 💡 Mengapa LiorUI
+## 🆚 Mengapa bukan v0 / Stitch / Figma Make / Lovable / Bolt?
 
-LiorUI dirancang untuk bagian pembuatan perangkat lunak yang paling membutuhkan umpan balik visual secara cepat: mendeskripsikan ide, menentukan arah produk, membuat prototipe yang berfungsi, dan terus menyempurnakannya melalui kode serta pratinjau langsung. LiorUI berada di ranah yang sama dengan Google Stitch, Bolt.new, dan v0, tetapi tetap menjaga ruang kerja dan data proyek sepenuhnya di mesin lokal Anda.
+Produk-produk itu adalah produk cloud yang hebat, dan LiorUI tidak berusaha mengalahkan mereka dalam kolaborasi terkelola. LiorUI unggul di titik ketika langganan dan workspace cloud justru menghalangi: **kunci Anda, mesin Anda, file Anda, tanpa biaya bulanan.**
 
-LiorUI **bukan pengganti Claude Code, Cursor, atau agen pengodean lainnya**. Ini adalah lapisan pembuatan prototipe pelengkap bagi tim dan individu yang menginginkan proyek lokal, pratinjau langsung, dan jalur singkat dari niat visual ke kode yang dapat diedit.
+| | **LiorUI** | v0 (Vercel) | Google Stitch | Figma Make | Lovable | Bolt.new |
+| --- | :---: | :---: | :---: | :---: | :---: | :---: |
+| Harga alat | ✅ Gratis | 💳 Langganan / kredit | ⚠️ Tier gratis, terbatas | 💳 Paket Figma | 💳 Langganan / kredit | 💳 Langganan / kredit |
+| Membawa kunci model sendiri | ✅ OpenAI, DeepSeek, Ollama, apa pun yang kompatibel dengan OpenAI | ❌ | ❌ | ❌ | ⚠️ Terbatas | ⚠️ Terbatas |
+| Berjalan sebagai aplikasi desktop | ✅ macOS / Windows / Linux | ❌ Web | ❌ Web | ❌ Web | ❌ Web | ❌ Web |
+| File proyek di disk Anda | ✅ Workspace nyata, buka di editor Anda | ⚠️ Proyek cloud | ⚠️ Proyek cloud | ⚠️ Proyek cloud | ⚠️ Proyek cloud | ⚠️ Proyek cloud |
+| Bekerja dengan model lokal | ✅ Ollama | ❌ | ❌ | ❌ | ❌ | ❌ |
+| Output yang tetap bisa Anda edit | ✅ React / Next.js / Expo + ekspor ZIP | ✅ Next.js | ⚠️ HTML / Figma | ⚠️ Terikat Figma | ✅ React | ✅ |
+| Mengedit satu elemen tanpa regenerasi | ✅ Inspektor elemen + redraw terbatas | ⚠️ Terbatas | ⚠️ Terbatas | ✅ (tingkat desain) | ⚠️ Terbatas | ⚠️ Terbatas |
+| Snapshot versi lokal | ✅ Mesin waktu berbasis Git | ⚠️ Riwayat cloud | ❌ | ⚠️ Riwayat Figma | ⚠️ Riwayat cloud | ⚠️ Riwayat cloud |
 
-### 🧩 Framework yang Didukung
+<sub>Perbandingan kualitatif berdasarkan dokumentasi publik produk per Desember 2026; produk terkelola berubah dengan cepat. Menemukan kesalahan? <a href="https://github.com/blue-idea/liorui/issues/new/choose">Buka issue</a> — kami lebih suka memperbaiki tabel daripada memenangkan perdebatan.</sub>
 
-LiorUI secara bawaan mendukung pembuatan, pratinjau langsung, dan iterasi proyek dengan:
+<p align="center"><img src="assets/readme/divider.svg" width="100%" alt="" /></p>
 
-- ⚛️ **React** — Prototipe Web dan Desktop modern berbasis Vite, React, TypeScript, dan Tailwind CSS.
-- ▲ **Next.js** — Aplikasi Web lengkap menggunakan Next.js App Router, React, TypeScript, dan Tailwind CSS.
-- 📱 **React Native** — Prototipe aplikasi seluler lintas platform berbasis Expo, React Native, NativeWind, dan Expo Router.
+## 💡 Apa itu LiorUI (dan apa yang bukan)
 
-### 🎬 Video Demo
+LiorUI menyasar tahap penciptaan perangkat lunak ketika umpan balik cepat paling menentukan: mendeskripsikan ide, menyelaraskan arah produk, menghasilkan prototipe yang bisa dijalankan, lalu melakukan iterasi terus-menerus dengan kode dan pratinjau langsung.
+
+> [!TIP]
+> LiorUI **bukan pengganti Claude Code, Cursor, atau agen pengodean lainnya**. Ini adalah workspace prototipe pelengkap: sampai ke prototipe yang bisa dijalankan dan diedit dengan cepat, lalu lanjutkan pembangunan di editor biasa Anda.
+
+### 🧩 Framework yang didukung
+
+- ⚛️ **React** — prototipe web dan desktop bertenaga Vite, React, TypeScript, Tailwind CSS
+- ▲ **Next.js** — aplikasi web lengkap menggunakan App Router
+- 📱 **React Native** — prototipe seluler bertenaga Expo, NativeWind, Expo Router
+
+### 🎬 Demo
 
 ![LiorUI demo animation](assets/readme/LiorUI.gif)
 
-![Halaman Beranda LiorUI: Pemilihan Platform, Preset Gaya, dan Model](assets/readme/LiorUI1.gif)
+![Beranda LiorUI: pemilih platform, preset gaya, dan pemilih model](assets/readme/LiorUI1.gif)
 
-*Mulai prototipe Web, Desktop, atau App dari satu ruang kerja terfokus dengan masukan prompt, preset gaya, dan pilihan model.*
+*Mulai prototipe Web, Desktop, atau Mobile dalam satu workspace terfokus — prompt bahasa alami, preset gaya, dan penyedia model Anda sendiri.*
 
 <p align="center"><img src="assets/readme/divider.svg" width="100%" alt="" /></p>
 
-## ✨ Tangkapan Layar & Tur Fitur
+## ✨ Fitur & tur visual
 
-### 📐 1. Cetak Biru Sebelum Kode & Pratinjau Interaktif (Blueprint before Code)
+### 📐 1. Cetak biru sebelum kode & pratinjau interaktif langsung
 
-Sebelum menulis kode apa pun, LiorUI memperjelas fitur inti, tata letak, dan arah visual melalui serangkaian pertanyaan terstruktur, lalu menghasilkan cetak biru desain yang komprehensif. Setelah Anda menyetujui cetak biru, implementasi dimulai di lingkungan sandbox lokal dengan pratinjau Web dan inspeksi kode secara berdampingan.
+Sebelum menulis kode aplikasi, LiorUI memperjelas fokus produk, prioritas layar pertama, nada visual, dan preferensi interaksi melalui pertanyaan terstruktur, lalu menyusun cetak biru arsitektural. Setelah Anda menyetujuinya, LiorUI membangun prototipe di workspace lokal Anda dengan pratinjau langsung dan inspeksi sumber secara berdampingan.
 
-![Ruang Kerja Interaktif LiorUI](assets/readme/build.png)
+![Workspace interaktif dan pratinjau langsung](assets/readme/build.png)
 
-*Klarifikasi persyaratan dan persetujuan cetak biru di panel kiri, dengan pratinjau Web dan kode yang sinkron di panel kanan.*
+*Klarifikasi multi-putaran dan persetujuan cetak biru di kiri; pratinjau hot-reload langsung dan inspeksi kode di kanan.*
 
-### 🎯 2. Mode Pengeditan Lokal & Inspektor Elemen (Local Edit Mode)
+### 🎯 2. Mode edit lokal & inspektor elemen
 
-Tidak perlu membuat ulang seluruh halaman untuk perubahan kecil. Aktifkan **Local Edit** pada pratinjau langsung dan klik elemen mana pun untuk masuk ke mode inspektor. LiorUI secara akurat menentukan jalur file komponen dan rentang baris kode (misal `src/app/page.tsx Lines 86-121`), menyediakan tombol gaya cepat dan instruksi AI terarah.
+Tidak perlu meregenerasi seluruh halaman hanya untuk perubahan kecil. Aktifkan **Local Edit** di pratinjau langsung dan klik elemen mana pun untuk memeriksanya. LiorUI menemukan file komponen dan rentang baris yang tepat (misalnya `src/app/page.tsx Lines 86-121`) serta menyediakan kontrol gaya cepat di samping edit bahasa alami yang terarah.
 
-![Mode Pengeditan Lokal dan Inspektor LiorUI](assets/readme/edit.png)
+![Mode Edit Lokal dan Inspektor Elemen](assets/readme/edit.png)
 
-*Menentukan rentang baris kode sumber elemen secara presisi untuk menyesuaikan warna, spasi, teks, atau meminta perubahan terarah dengan bahasa alami.*
+*Tentukan rentang sumber komponen secara presisi untuk menyesuaikan spasi, warna, radius, atau kirim edit AI yang terbatas cakupannya.*
 
-### 🎨 3. Pusat Desain & Ekstraksi Gaya (Design & Style Center)
+### 🎨 3. Pusat desain & gaya, pengekstrak referensi
 
-#### 🖌️ Templat Sistem Desain Tingkat Industri
-Pilih dari berbagai preset sistem desain yang telah teruji (seperti Midnight Slate, Linear, Stripe, Supabase, Vercel, Airbnb, Notion, dll.), dikelompokkan berdasarkan Web, Mobile App, dan Desktop dengan penerapan sekali klik.
+#### 🖌️ Preset desain industri terkurasi
+Preset sistem desain bawaan (Midnight Slate, Linear, Stripe, Supabase, Vercel, Airbnb, Notion, dan lainnya), dikategorikan untuk Web, Mobile, dan Desktop, diterapkan secara global dalam satu klik.
 
-![Templat Gaya Desain LiorUI](assets/readme/style.png)
+![Preset Pusat Desain & Gaya](assets/readme/style.png)
 
-*Jelajahi dan terapkan templat sistem desain terkurasi untuk platform Web, Seluler, dan Desktop.*
+*Jelajahi dan terapkan preset sistem desain terkurasi di seluruh platform.*
 
-#### 🔍 Ekstraktor Referensi Gaya (Reference Extractor)
-Masukkan kata kunci merek populer (seperti Linear, Stripe, Apple, Raycast) atau unggah tangkapan layar referensi desain untuk mengekstrak palet warna, tipografi, radius, dan prompt gaya yang dapat digunakan kembali secara otomatis.
+#### 🔍 Pengekstrak referensi gaya
+Masukkan referensi merek terkenal atau unggah tangkapan layar desain untuk mengekstrak palet warna, tipografi, radius sudut, dan prompt gaya yang dapat digunakan kembali.
 
-![Ekstraktor Referensi Gaya LiorUI](assets/readme/style2.png)
+![Pengekstrak Referensi Gaya](assets/readme/style2.png)
 
-*Ekstrak token desain dan prompt gaya secara otomatis dari kata kunci merek atau gambar referensi.*
+*Ekstrak token desain dan prompt gaya yang dapat digunakan kembali dari kata kunci merek atau tangkapan layar referensi.*
 
-### 🔌 4. Katalog Komponen & Ekosistem MCP
+### 🔌 4. Katalog komponen & alat
 
-Hubungkan alat yang dapat digunakan kembali dan registri komponen eksternal melalui Pusat Komponen (didukung oleh protokol MCP), termasuk Google Stitch, Mobbin, Awwwards, Expo, shadcn/ui, Playwright, Magic UI, Remotion, Figma, dan Lucide Icons.
+Hubungkan komponen UI, alat, dan integrasi MCP yang dapat digunakan kembali, mencakup Google Stitch, Mobbin, Awwwards, Expo, shadcn/ui, Playwright, Magic UI, Remotion, Figma, dan Lucide Icons.
 
-![Katalog Komponen dan Alat LiorUI](assets/readme/plugin.png)
+![Katalog Komponen & Alat LiorUI](assets/readme/plugin.png)
 
-*Hubungkan alat MCP, sistem desain, dan katalog komponen eksternal langsung dari pusat komponen.*
+*Hubungkan alat yang dapat digunakan kembali, server MCP, dan ekosistem komponen eksternal.*
 
-### ⏳ 5. Mesin Waktu Versi & Snapshot Aman (Version Time Machine)
+### ⏳ 5. Mesin waktu versi & snapshot aman
 
-Setiap pembaruan AI secara otomatis membuat titik pemeriksaan Git lokal. Gunakan panel Mesin Waktu untuk meninjau riwayat perubahan, membandingkan perbedaan kode (Diff), dan kembali ke snapshot sebelumnya secara aman kapan saja.
+Setiap iterasi AI otomatis membuat titik pemeriksaan Git lokal. Gunakan panel Mesin Waktu Versi untuk memeriksa titik pemeriksaan historis, meninjau diff file, dan melakukan rollback dengan aman.
 
-![Mesin Waktu Versi LiorUI](assets/readme/version.png)
+![Mesin Waktu Versi](assets/readme/version.png)
 
-*Titik pemeriksaan versi otomatis dengan inspeksi perbedaan visual dan pemulihan instan.*
+*Snapshot lokal otomatis memungkinkan Anda melacak setiap perubahan dan melakukan rollback dengan aman.*
 
-### 🤖 6. Pengaturan Model & Preferensi Bahasa (Models & Preferences)
+### 🤖 6. Penyedia model & preferensi
 
-#### ⚙️ Konfigurasi Penyedia LLM Fleksibel
-Mendukung OpenAI, DeepSeek, Ollama lokal, serta gateway apa pun yang kompatibel dengan OpenAI. Setiap penyedia mendukung Base URL, API Key, dan nama model mandiri dengan uji koneksi sebelum disimpan.
+#### ⚙️ Konfigurasi penyedia yang fleksibel
+Konfigurasikan OpenAI, DeepSeek, Ollama lokal, atau endpoint apa pun yang kompatibel dengan OpenAI. Setiap penyedia mendukung Base URL, kunci API, dan nama model secara independen dengan pengujian konektivitas bawaan.
 
-![Pengaturan Penyedia Model LiorUI](assets/readme/llm.png)
+![Pengaturan Penyedia Model](assets/readme/llm.png)
 
-*Konfigurasikan titik akhir yang kompatibel dengan OpenAI, Ollama lokal, dan lakukan uji koneksi.*
+*Konfigurasikan penyedia LLM cloud dan lokal dengan pemeriksaan koneksi satu klik.*
 
-#### 🌐 Preferensi Antarmuka Multibahasa
-Beralih antarmuka pengguna antara Bahasa Indonesia, Inggris, Mandarin, Spanyol, Prancis, dan bahasa lainnya secara mulus.
+#### 🌐 Antarmuka multibahasa
+Beralih antara English, 简体中文, Español, Français, dan lainnya langsung di Preferensi.
 
-![Pengaturan Bahasa LiorUI](assets/readme/language.png)
+![Preferensi Umum dan Pengaturan Bahasa](assets/readme/language.png)
 
-*Pengaturan lokalisasi antarmuka untuk alur kerja global.*
+*Ganti bahasa antarmuka aplikasi dan preferensi workspace.*
 
-### 🏆 7. Contoh Prototipe Nyata (Prototype Showcase)
+### 🏆 7. Galeri prototipe
 
-Prototipe interaktif fidelitas tinggi yang dihasilkan dari prompt bahasa alami, menampilkan tata letak responsif, tipografi rapi, dan komponen dinamis:
+Output prototipe nyata yang dihasilkan dengan LiorUI — tipografi yang kohesif, aset nyata, alur kartu interaktif:
 
-![Prototipe yang Dihasilkan LiorUI](assets/readme/project1.png)
+![Galeri prototipe yang dihasilkan](assets/readme/project1.png)
 
-*Contoh prototipe fidelitas tinggi: platform perawatan dan adopsi hewan peliharaan PawHeart.*
+*Contoh prototipe high-fidelity yang dihasilkan: platform perawatan hewan peliharaan PawHeart.*
 
 <details>
-<summary><b>🖼️ Buka untuk melihat tangkapan layar halaman lengkap</b></summary>
+<summary><b>🖼️ Buka tangkapan layar halaman penuh</b></summary>
 
-![Prototipe Halaman Penuh](assets/readme/project.png)
+![Tangkapan layar prototipe halaman penuh yang dihasilkan](assets/readme/project.png)
 
 </details>
 
 <p align="center"><img src="assets/readme/divider.svg" width="100%" alt="" /></p>
 
-## ⚡ Kemampuan Inti
+## ⚡ Kemampuan inti
 
-| Kemampuan | Fungsi |
+| Kemampuan | Deskripsi |
 | --- | --- |
-| 🧩 **Alur Kerja Lokal-Pertama** | Menyimpan file proyek, data SQLite, riwayat percakapan, pratinjau, dan snapshot secara lokal. Lalu lintas model jarak jauh hanya dikirim ke penyedia yang Anda pilih. |
-| 🔒 **Lokalisasi** | Menyediakan antarmuka dan instruksi multibahasa; dokumentasi tersedia dalam 10 bahasa. |
-| 🌐 **Model & Penyedia Kustom** | Menghubungkan OpenAI, DeepSeek, Ollama lokal, atau endpoint apa pun yang kompatibel dengan protokol OpenAI. |
-| 🤖 **Cetak Biru Sebelum Kode** | Menjelaskan fitur, tata letak, dan arah visual sebelum pembuatan kode, lalu menunggu persetujuan cetak biru Anda. |
-| 📐 **Sandbox & Isolasi Lokal** | Menjalankan proyek di lingkungan sandbox lokal dan memvalidasi build produksi di dalam Git Worktree sementara yang terisolasi. |
-| 🧪 **Perbaikan Kode Otomatis** | Menjalankan diagnostik TypeScript serta pemeriksaan build, lalu memasukkan masalah kembali ke loop perbaikan mandiri. |
-| 🛠️ **Pengeditan Parsial Lokal** | Memungkinkan pemilihan elemen pada pratinjau langsung untuk memeriksa kode komponen dan melakukan perubahan terarah. |
-| 🎯 **Percakapan Multi-Putaran** | Melanjutkan pengembangan melalui instruksi inkremental dan jawaban klarifikasi sambil menjaga konteks proyek tetap utuh. |
-| 💬 **Ekstraksi Gaya & Preset** | Mengekstrak token desain dari merek atau tangkapan layar untuk disimpan sebagai preset gaya yang dapat digunakan kembali. |
-| 🎨 **Proyek Berbasis Komponen** | Dibangun di atas komponen UI modern dan dapat diperluas dengan mudah melalui pusat komponen dan alat MCP. |
-| 🧱 **Pratinjau Langsung & Snapshot** | Pratinjau langsung untuk Web, Desktop, dan App dengan tangkapan sampul, peninjauan kode, ekspor ZIP, dan rollback snapshot. |
+| 🧩 **Dukungan multi-framework** | Secara bawaan membangun dan mempratinjau **React**, **Next.js** (App Router), dan **React Native** (Expo) di Web, Desktop, dan Mobile. |
+| 🔒 **Workspace yang mengutamakan lokal** | File proyek, status aplikasi SQLite, riwayat percakapan, pratinjau, dan snapshot tetap di mesin Anda. Permintaan hanya dikirim ke penyedia model yang Anda konfigurasikan. |
+| 🌐 **Lokalisasi** | UI multibahasa dan respons terlokalisasi, plus dokumentasi README dalam 10 bahasa. |
+| 🤖 **Model & penyedia kustom** | OpenAI, DeepSeek, Ollama lokal, atau endpoint apa pun yang kompatibel dengan OpenAI — Base URL, kunci, dan model independen per penyedia. |
+| 📐 **Cetak biru sebelum kode** | Memperjelas cakupan, tata letak, dan arah visual, lalu memperoleh persetujuan cetak biru sebelum menghasilkan file. |
+| 🧪 **Verifikasi build terisolasi** | Menjalankan proyek yang dihasilkan secara lokal dan memvalidasi build produksi di worktree sementara yang terisolasi tanpa mengotori workspace Anda. |
+| 🛠️ **Perbaikan diri otomatis** | Menjalankan diagnostik TypeScript dan pemeriksaan build, lalu mengembalikan error yang dapat ditindaklanjuti ke loop perbaikan sebelum selesai. |
+| 🎯 **Edit lokal & redraw terbatas** | Klik elemen mana pun di pratinjau untuk menemukan komponen sumbernya dan menerapkan edit terarah. |
+| 💬 **Iterasi multi-putaran** | Kembangkan proyek secara bertahap dengan pertanyaan lanjutan, klarifikasi, dan lampiran referensi. |
+| 🎨 **Ekstraksi gaya & preset** | Ekstrak palet, tipografi, dan radius dari merek atau tangkapan layar, lalu simpan sebagai preset. |
+| 🧱 **Proyek berbasis komponen** | Mulai dari template dan primitif UI terkurasi, periksa komponen yang dirender, perluas dengan alat katalog. |
+| 📦 **Pratinjau langsung & ekspor** | Pratinjau Web/Desktop/Mobile, ambil thumbnail, periksa sumber, ekspor ZIP mandiri, jelajahi snapshot. |
 
 <p align="center"><img src="assets/readme/divider.svg" width="100%" alt="" /></p>
 
-## 🔄 Alur Kerja
+## 🔄 Alur kerja umum
 
-1. 📝 **Deskripsikan Produk.** Pilih Web, Desktop, atau App dan deskripsikan ide Anda dalam bahasa alami.
-2. 💬 **Perjelas Maksud.** Jawab pertanyaan opsional seputar fitur, tata letak, dan suasana visual.
-3. 📐 **Setujui Cetak Biru.** Tinjau arah desain yang dihasilkan sebelum implementasi dimulai.
-4. 🏗️ **Bangun di Sandbox Lokal.** LiorUI menulis proyek, memasang dependensi yang diperlukan, memulai pratinjau, dan memverifikasi kode.
-5. 🔁 **Sempurnakan Lewat Percakapan.** Minta halaman baru, interaksi berbeda, atau modifikasi elemen tertentu.
-6. 🎨 **Ekstrak & Gunakan Kembali Gaya.** Simpan bahasa desain sebagai preset dan terapkan pada proyek berikutnya.
-7. 📦 **Tinjau & Ekspor.** Periksa pratinjau dan kode sumber, tangkap sampul, kelola snapshot, atau ekspor proyek sebagai ZIP.
+1. 📝 **Deskripsikan produk Anda** — pilih Web, Desktop, atau App, lalu deskripsikan prototipe dalam bahasa alami.
+2. 💬 **Perjelas maksud** — secara opsional jawab pertanyaan terarah tentang fitur, tata letak, warna, dan suasana.
+3. 📐 **Setujui cetak biru** — tinjau arah desain sebelum implementasi dimulai.
+4. 🏗️ **Bangun di sandbox lokal** — LiorUI menulis file, memasang dependensi, memulai pratinjau langsung, dan memverifikasi build.
+5. 🔁 **Iterasi melalui percakapan** — tambahkan halaman, sempurnakan interaksi, ganti arah visual, atau edit satu elemen terpilih.
+6. 🎨 **Ekstrak dan gunakan ulang gaya** — simpan bahasa desain sebagai preset untuk prototipe berikutnya.
+7. 📦 **Periksa dan ekspor** — tinjau sumber, ambil thumbnail, pulihkan snapshot, ekspor proyek.
 
 <p align="center"><img src="assets/readme/divider.svg" width="100%" alt="" /></p>
 
-## 🌍 Bahasa Dokumentasi
+## 🔐 Privasi: apa yang keluar dari mesin Anda
 
-Dokumentasi default tersedia dalam bahasa Inggris. Gunakan tautan bahasa di bagian atas untuk beralih:
+- File proyek, riwayat percakapan, pratinjau, dan snapshot disimpan **secara lokal**.
+- Aplikasi tidak memerlukan akun.
+- Permintaan jaringan hanya menuju **penyedia model yang Anda konfigurasikan** (dan ke sumber katalog/skill hanya saat Anda membukanya).
+- Dengan **Ollama**, generasi dapat berjalan sepenuhnya offline di perangkat keras Anda sendiri.
 
-- 🇺🇸 [English](README.md)
-- 🇨🇳 [中文](README.zh-CN.md)
-- 🇪🇸 [Español](README.es.md)
-- 🇧🇷 [Português](README.pt-BR.md)
-- 🇫🇷 [Français](README.fr.md)
-- 🇯🇵 [日本語](README.ja.md)
-- 🇩🇪 [Deutsch](README.de.md)
-- 🇰🇷 [한국어](README.ko.md)
-- 🇸🇦 [العربية](README.ar.md)
-- 🇮🇩 [Bahasa Indonesia](README.id.md)
+## 💰 Berapa biayanya
+
+Aplikasi ini gratis. Anda membayar penyedia model Anda langsung, sesuai tarif mereka:
+
+| Pengaturan | Biaya |
+| --- | --- |
+| LiorUI (semua platform, semua fitur) | **$0** |
+| DeepSeek / OpenAI / API kompatibel | berbasis penggunaan, ditagih oleh penyedia Anda |
+| Ollama di mesin Anda sendiri | **$0** |
+
+## ❓ FAQ
+
+<details>
+<summary><b>Apakah LiorUI open source?</b></summary>
+
+Tidak. LiorUI adalah **perangkat lunak gratis tertutup (closed-source)** yang didistribusikan sebagai binary siap pakai di bawah [EULA](LICENSE). Issue, laporan bug, dan permintaan fitur sangat kami terima di sini; kode sumber tidak dipublikasikan.
+</details>
+
+<details>
+<summary><b>Apakah saya perlu kunci API?</b></summary>
+
+Ya untuk model cloud — bawa kunci OpenAI, DeepSeek, atau apa pun yang kompatibel dengan OpenAI. Atau pasang [Ollama](https://ollama.com) dan gunakan model lokal tanpa kunci sama sekali.
+</details>
+
+<details>
+<summary><b>macOS bilang "LiorUI is damaged and can't be opened"</b></summary>
+
+Build ini belum dinotarisasi. Pasang melalui Homebrew (direkomendasikan), atau jalankan `xattr -cr /Applications/LiorUI.app` setelah menyalin aplikasi ke `/Applications`. Notarisasi Apple ada di roadmap — lihat [RELEASING.md](docs/RELEASING.md).
+</details>
+
+<details>
+<summary><b>Windows menampilkan peringatan SmartScreen</b></summary>
+
+Klik **More info → Run anyway**. Binary belum ditandatangani dengan Authenticode; verifikasi SHA-256 terhadap `SHA256SUMS.txt` di halaman rilis jika Anda ingin kepastian.
+</details>
+
+<details>
+<summary><b>Bisakah saya menggunakan kode yang dihasilkan secara komersial?</b></summary>
+
+Bisa. Prototipe dan kode sumbernya milik Anda — itu adalah proyek React / Next.js / Expo biasa di folder Anda sendiri.
+</details>
+
+<details>
+<summary><b>Apakah bisa bekerja offline?</b></summary>
+
+Dengan model Ollama lokal, generasi berjalan tanpa akses internet. Ekspor, pratinjau, dan verifikasi build juga lokal.
+</details>
+
+<details>
+<summary><b>Ada yang rusak / saya punya permintaan fitur</b></summary>
+
+Buka issue dengan templat [laporan bug](https://github.com/blue-idea/liorui/issues/new?template=bug_report.yml) atau [permintaan fitur](https://github.com/blue-idea/liorui/issues/new?template=feature_request.yml). Sertakan OS, versi LiorUI, dan jika memungkinkan log proyek.
+</details>
+
+<p align="center"><img src="assets/readme/divider.svg" width="100%" alt="" /></p>
+
+## 🗺 Roadmap
+
+- ✅ **v0.2** — mode edit lokal, pusat gaya, mesin waktu, katalog alat MCP
+- 🔜 **v0.3** — notarisasi Apple + penandatanganan kode Windows, pemeriksaan pembaruan dalam aplikasi
+- 🔜 **v0.3** — preset model yang lebih luas (Kimi, GLM, Qwen, OpenRouter) dan preset penyedia satu klik
+- 🔜 **v0.4** — galeri template proyek, alur tangkapan layar ke multi-halaman
+- 💭 **Nanti** — berbagi tim tanpa workspace cloud, impor Figma, API plugin
+
+Prioritas ditentukan oleh issue dan reaksi 👍 — [buka satu](https://github.com/blue-idea/liorui/issues/new/choose) jika ada yang penting bagi Anda.
+
+## 💬 Komunitas
+
+- **[GitHub Discussions](https://github.com/blue-idea/liorui/discussions)** — pamerkan prototipe Anda, ajukan pertanyaan, beri suara pada ide
+- **[Issues](https://github.com/blue-idea/liorui/issues)** — bug yang dapat direproduksi dan permintaan fitur
+- **Grup WeChat / 微信群** — untuk pengguna berbahasa Mandarin; kode QR diperbarui di README bahasa Mandarin: [README.zh-CN.md#社群](README.zh-CN.md)
+
+## ⭐ Jika LiorUI menghemat satu langganan Anda
+
+Beri bintang pada repo — itulah satu-satunya saluran distribusi yang dimiliki aplikasi gratis. Setiap bintang menempatkannya di hadapan orang berikutnya yang mencari alternatif v0 / Stitch / Figma Make.
+
+<p align="center">
+
+<a href="https://github.com/blue-idea/liorui/stargazers"><img src="https://img.shields.io/github/stars/blue-idea/liorui?style=social" alt="Star LiorUI" /></a>
+
+</p>
 
 ## 📄 Lisensi
 
-> [!NOTE]
-> LiorUI adalah perangkat lunak desktop lintas platform yang sepenuhnya gratis tanpa biaya penggunaan. Untuk mengetahui detail lisensi dan ketentuan penggunaan rilis resmi yang telah dikompilasi, silakan lihat [LICENSE](https://github.com/blue-idea/liorui/blob/main/LICENSE).
+LiorUI gratis. Binary resmi siap pakai dilisensikan di bawah [Perjanjian Lisensi Pengguna Akhir LiorUI](LICENSE) — gratis untuk penggunaan pribadi dan bisnis internal; tanpa redistribusi, rekayasa balik, atau penjualan kembali.
 
 <p align="center"><img src="assets/readme/divider.svg" width="100%" alt="" /></p>
 

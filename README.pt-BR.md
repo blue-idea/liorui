@@ -1,19 +1,20 @@
 <div align="center">
 
-<img src="assets/appicon.png" width="96" height="96" alt="LiorUI Logo" />
+<img src="assets/appicon.png" width="96" height="96" alt="Logo do LiorUI" />
 
 <h1>✨ LiorUI</h1>
 
 <p>
-  <strong>Código constrói tudo.</strong><br />
-  LiorUI é um espaço de trabalho desktop local-first para transformar ideias, referências e conversas em protótipos de projetos funcionais.
+  <strong>Uma alternativa gratuita e local-first ao v0, Google Stitch, Figma Make, Lovable e Bolt.</strong><br />
+  Transforme um prompt ou uma captura de tela em um projeto React / Next.js / Expo executável que você pode editar elemento por elemento — na sua própria máquina e com a sua própria chave de modelo.
 </p>
 
 <p>
-  <a href="https://github.com/blue-idea/liorui/stargazers"><img src="https://img.shields.io/github/stars/blue-idea/liorui?style=for-the-badge&logo=github&color=FF6B4A&labelColor=1E293B" alt="GitHub Stars" /></a>
-  <a href="https://github.com/blue-idea/liorui/releases"><img src="https://img.shields.io/github/v/release/blue-idea/liorui?style=for-the-badge&logo=rocket&color=EE2E7C&labelColor=1E293B" alt="Latest Release" /></a>
-  <img src="https://img.shields.io/badge/Platform-macOS%20%7C%20Windows%20%7C%20Linux-3B82F6?style=for-the-badge&logo=apple&logoColor=white&labelColor=1E293B" alt="Platforms" />
-  <img src="https://img.shields.io/badge/Local--First-Privacy%20Safe-10B981?style=for-the-badge&logo=shield&logoColor=white&labelColor=1E293B" alt="Local-First" />
+  <a href="https://github.com/blue-idea/liorui/stargazers"><img src="https://img.shields.io/github/stars/blue-idea/liorui?style=for-the-badge&logo=github&color=FF6B4A&labelColor=1E293B" alt="Estrelas no GitHub" /></a>
+  <a href="https://github.com/blue-idea/liorui/releases"><img src="https://img.shields.io/github/v/release/blue-idea/liorui?style=for-the-badge&logo=rocket&color=EE2E7C&labelColor=1E293B" alt="Última versão" /></a>
+  <a href="https://github.com/blue-idea/liorui/releases"><img src="https://img.shields.io/github/downloads/blue-idea/liorui/total?style=for-the-badge&logo=github&color=6C5CE7&labelColor=1E293B" alt="Downloads" /></a>
+  <img src="https://img.shields.io/badge/Platform-macOS%20%7C%20Windows%20%7C%20Linux-3B82F6?style=for-the-badge&logo=apple&logoColor=white&labelColor=1E293B" alt="Plataformas" />
+  <img src="https://img.shields.io/badge/Price-Free%20forever-10B981?style=for-the-badge&logo=heart&logoColor=white&labelColor=1E293B" alt="Grátis" />
 </p>
 
 <p>
@@ -22,7 +23,7 @@
   <img src="https://img.shields.io/badge/React_Native_&_Expo-4630EB?style=flat-square&logo=expo&logoColor=white" alt="React Native & Expo" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/MCP-Ecosystem-8B5CF6?style=flat-square&logo=sparkles&logoColor=white" alt="MCP Ecosystem" />
+  <img src="https://img.shields.io/badge/BYOK-OpenAI%20%C2%B7%20DeepSeek%20%C2%B7%20Ollama-8B5CF6?style=flat-square&logo=openai&logoColor=white" alt="BYOK" />
 </p>
 
 <p>
@@ -43,104 +44,168 @@
 <p align="center"><img src="assets/readme/divider.svg" width="100%" alt="" /></p>
 
 > [!IMPORTANT]
-> 🌟 **Totalmente gratuito**: LiorUI é um software desktop multiplataforma totalmente gratuito, sem qualquer custo de uso.
+> 🌟 **Totalmente gratuito, sem conta e sem assinatura.** O LiorUI é um aplicativo de desktop gratuito. Você paga só o seu próprio provedor de modelos — ou nada, se rodar o Ollama localmente.
 
-## 🚀 Instalação
+## 🚀 Instale em cerca de 90 segundos
 
-### 🍎 macOS — Homebrew (recomendado)
+| Plataforma | Comando / arquivo | Observações |
+| --- | --- | --- |
+| 🍎 **macOS** (Apple Silicon) | `brew install --cask blue-idea/tap/liorui` | Recomendado — o tap remove a flag de quarentena por você |
+| 🪟 **Windows** (x64) | `LiorUI-*-win-x64.exe` em [Releases](https://github.com/blue-idea/liorui/releases/latest) | SmartScreen → *Mais informações* → *Executar mesmo assim* |
+| 🐧 **Linux** (x64) | `.deb` / `.rpm` ou binário autônomo em [Releases](https://github.com/blue-idea/liorui/releases/latest) | O binário precisa de `chmod +x` |
 
-O LiorUI é distribuído como um Homebrew Cask. Instale ou atualize pelo Terminal executando o comando abaixo:
+<details>
+<summary><b>🍎 macOS sem Homebrew (DMG + correção de uma linha)</b></summary>
+
+As builds ainda não são notarizadas pela Apple, então o Gatekeeper pode avisar que *"LiorUI is damaged and can't be opened"*. Arraste o `LiorUI.app` para `/Applications` e rode:
 
 ```bash
-brew update && brew install --cask blue-idea/tap/liorui
+xattr -cr /Applications/LiorUI.app
 ```
 
-Para desinstalar:
+Prefere automatizar? Use o script de instalação:
 
 ```bash
-brew uninstall --cask liorui
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/blue-idea/liorui/main/scripts/install-mac.sh)"
 ```
 
-### 🪟 Windows e 🐧 Linux
+</details>
 
-Baixe os instaladores oficiais para Windows e Linux diretamente em [GitHub Releases](https://github.com/blue-idea/liorui/releases) e envie sugestões ou relatos de bugs pelo [GitHub Issues](https://github.com/blue-idea/liorui/issues).
+<details>
+<summary><b>✅ Verifique o seu download</b></summary>
+
+Cada versão publica um `SHA256SUMS.txt` junto aos instaladores. Compare antes de abrir:
+
+```bash
+shasum -a 256 -c SHA256SUMS.txt --ignore-missing
+```
+
+</details>
+
+**Primeira execução:** escolha a sua plataforma (Web / Desktop / Mobile) → selecione um provedor de modelos → descreva o produto que você quer. Sem tela de cadastro e sem workspace para criar.
 
 <p align="center"><img src="assets/readme/divider.svg" width="100%" alt="" /></p>
 
-## 💡 Por que LiorUI
+## 🆚 Por que não v0 / Stitch / Figma Make / Lovable / Bolt?
 
-O LiorUI foi criado para a parte visual e rápida da criação de software: descrever uma ideia, definir a direção do produto, gerar um protótipo funcional e refiná-lo com código e preview. Ele ocupa o mesmo espaço de Google Stitch, Bolt.new e v0, mantendo o projeto e o fluxo de trabalho na sua máquina.
+São ótimos produtos na nuvem, e o LiorUI não tenta vencê-los em colaboração hospedada. Ele ganha onde uma assinatura e um workspace na nuvem atrapalham: **sua chave, sua máquina, seus arquivos, sem mensalidade.**
 
-O LiorUI **não substitui Claude Code, Cursor nem outros agentes de programação**. Ele é uma camada complementar de prototipagem para quem precisa de um projeto local, preview ao vivo e um caminho curto da intenção visual até o código editável.
+| | **LiorUI** | v0 (Vercel) | Google Stitch | Figma Make | Lovable | Bolt.new |
+| --- | :---: | :---: | :---: | :---: | :---: | :---: |
+| Preço da ferramenta | ✅ Grátis | 💳 Assinatura / créditos | ⚠️ Plano gratuito, limitado | 💳 Plano do Figma | 💳 Assinatura / créditos | 💳 Assinatura / créditos |
+| Use a sua própria chave de modelo | ✅ OpenAI, DeepSeek, Ollama, qualquer serviço compatível com OpenAI | ❌ | ❌ | ❌ | ⚠️ Limitado | ⚠️ Limitado |
+| Roda como app de desktop | ✅ macOS / Windows / Linux | ❌ Web | ❌ Web | ❌ Web | ❌ Web | ❌ Web |
+| Arquivos do projeto no seu disco | ✅ Workspace real, abra no seu editor | ⚠️ Projeto na nuvem | ⚠️ Projeto na nuvem | ⚠️ Projeto na nuvem | ⚠️ Projeto na nuvem | ⚠️ Projeto na nuvem |
+| Funciona com modelos locais | ✅ Ollama | ❌ | ❌ | ❌ | ❌ | ❌ |
+| Resultado que você continua editando | ✅ React / Next.js / Expo + exportação ZIP | ✅ Next.js | ⚠️ HTML / Figma | ⚠️ Preso ao Figma | ✅ React | ✅ |
+| Editar um elemento sem regenerar tudo | ✅ Inspetor de elementos + redesenho pontual | ⚠️ Limitado | ⚠️ Limitado | ✅ (no nível do design) | ⚠️ Limitado | ⚠️ Limitado |
+| Snapshots locais de versão | ✅ Máquina do tempo baseada em Git | ⚠️ Histórico na nuvem | ❌ | ⚠️ Histórico do Figma | ⚠️ Histórico na nuvem | ⚠️ Histórico na nuvem |
+
+<sub>Comparação qualitativa da documentação pública dos produtos em dezembro de 2026; produtos hospedados mudam muito rápido. Achou um erro? <a href="https://github.com/blue-idea/liorui/issues/new/choose">Abra uma issue</a> — preferimos corrigir a tabela a ganhar uma discussão.</sub>
+
+<p align="center"><img src="assets/readme/divider.svg" width="100%" alt="" /></p>
+
+## 💡 O que o LiorUI é (e o que não é)
+
+O LiorUI mira a etapa da criação de software em que o retorno rápido mais importa: descrever uma ideia, alinhar a direção do produto, gerar um protótipo executável e iterar sem parar com código e preview ao vivo.
+
+> [!TIP]
+> O LiorUI **não substitui o Claude Code, o Cursor nem outros agentes de programação**. É um workspace de prototipagem complementar: chegue rápido a um protótipo executável e editável, e depois continue construindo no seu editor de sempre.
 
 ### 🧩 Frameworks suportados
 
-O LiorUI oferece suporte nativo para gerar, visualizar ao vivo e iterar projetos com:
+- ⚛️ **React** — protótipos web e de desktop movidos por Vite, React, TypeScript e Tailwind CSS
+- ▲ **Next.js** — aplicações web completas com o App Router
+- 📱 **React Native** — protótipos mobile movidos por Expo, NativeWind e Expo Router
 
-- ⚛️ **React** — Protótipos modernos Web e Desktop com Vite, React, TypeScript e Tailwind CSS.
-- ▲ **Next.js** — Aplicações Web completas usando Next.js App Router, React, TypeScript e Tailwind CSS.
-- 📱 **React Native** — Protótipos de aplicativos móveis multiplataforma com Expo, React Native, NativeWind e Expo Router.
+### 🎬 Demo
 
-### 🧩 Vídeo de demonstração
+![Animação de demonstração do LiorUI](assets/readme/LiorUI.gif)
 
-![LiorUI demo animation](assets/readme/LiorUI.gif)
+![Início do LiorUI: seletor de plataforma, presets de estilo e seletor de modelo](assets/readme/LiorUI1.gif)
+
+*Comece um protótipo Web, Desktop ou Mobile em um único workspace: prompts em linguagem natural, presets de estilo e os seus próprios provedores de modelos.*
 
 <p align="center"><img src="assets/readme/divider.svg" width="100%" alt="" /></p>
 
-## ✨ Capturas de tela e visão geral
+## ✨ Recursos e tour visual
 
-### 🏠 1. Espaço de trabalho inicial
-![Página inicial do LiorUI com plataforma, estilos e modelo](assets/readme/LiorUI1.gif)
+### 📐 1. Blueprint antes do código e preview interativo ao vivo
 
-*Comece um protótipo Web, Desktop ou App em um único espaço de trabalho com entrada de prompts e seleção de modelos.*
+Antes de escrever código de aplicação, o LiorUI esclarece o foco do seu produto, as prioridades da primeira tela, o tom visual e as suas preferências de interação por meio de perguntas estruturadas, e então redige um blueprint de arquitetura. Quando você aprova, o LiorUI constrói o protótipo no seu workspace local com o preview ao vivo e a inspeção do código lado a lado.
 
-### 📐 2. Blueprint antes do código e visualização ao vivo
-![Espaço de trabalho interativo do LiorUI](assets/readme/build.png)
+![Workspace interativo e preview ao vivo](assets/readme/build.png)
 
-*Esclareça requisitos e aprove blueprints à esquerda com visualização Web e código em tempo real à direita.*
+*Clarificação em várias rodadas e aprovação do blueprint à esquerda; preview com hot reload e inspeção de código à direita.*
 
-### 🎯 3. Edição local e inspetor de elementos
-![Edição local e modo inspetor do LiorUI](assets/readme/edit.png)
+### 🎯 2. Modo de edição local e inspetor de elementos
 
-*Inspecione intervalos de código-fonte dos elementos e faça ajustes rápidos com IA.*
+Não precisa regenerar a página inteira por causa de um ajuste pequeno. Ative a **Edição local** no preview ao vivo e clique em qualquer elemento para inspecioná-lo. O LiorUI localiza o arquivo exato do componente e o intervalo de linhas (por exemplo, `src/app/page.tsx Lines 86-121`) e oferece controles rápidos de estilo ao lado de edições pontuais em linguagem natural.
 
-### 🎨 4. Centro de design e modelos de estilo
-![Modelos de estilo do LiorUI](assets/readme/style.png)
+![Modo de edição local e inspetor de elementos](assets/readme/edit.png)
 
-*Navegue e aplique modelos prontos baseados em sistemas de design conhecidos (Midnight Slate, Linear, Stripe, Supabase, Vercel, etc.).*
+*Aponte os intervalos exatos do código de um componente para ajustar espaçamento, cores, raio ou enviar edições pontuais com IA.*
 
-![Extrator de referência de estilo](assets/readme/style2.png)
+### 🎨 3. Central de design e estilos, extrator de referências
 
-*Extraia tokens de design e prompts a partir de nomes de marcas ou capturas de tela de referência.*
+#### 🖌️ Presets de design industrial selecionados
+Presets de sistemas de design já incluídos (Midnight Slate, Linear, Stripe, Supabase, Vercel, Airbnb, Notion e outros), organizados para Web, Mobile e Desktop, aplicados ao projeto inteiro com um clique.
 
-### 🔌 5. Catálogo de componentes e ecossistema MCP
+![Presets da central de design e estilos](assets/readme/style.png)
+
+*Navegue e aplique presets de sistemas de design selecionados em todas as plataformas.*
+
+#### 🔍 Extrator de referências de estilo
+Digite a referência de uma marca conhecida ou envie uma captura de tela de design para extrair paletas de cores, tipografia, raios de borda e prompts de estilo reutilizáveis.
+
+![Extrator de referências de estilo](assets/readme/style2.png)
+
+*Extraia tokens de design e prompts de estilo reutilizáveis a partir de marcas ou capturas de tela de referência.*
+
+### 🔌 4. Catálogo de componentes e ferramentas
+
+Conecte componentes de UI reutilizáveis, ferramentas e integrações MCP que cobrem Google Stitch, Mobbin, Awwwards, Expo, shadcn/ui, Playwright, Magic UI, Remotion, Figma e Lucide Icons.
+
 ![Catálogo de componentes e ferramentas do LiorUI](assets/readme/plugin.png)
 
-*Conecte ferramentas reutilizáveis e recursos de componentes (Figma, shadcn/ui, Google Stitch, Mobbin, etc.).*
+*Conecte ferramentas reutilizáveis, servidores MCP e ecossistemas de componentes externos.*
 
-### ⏳ 6. Máquina do tempo de versões
-![Máquina do tempo de versões do LiorUI](assets/readme/version.png)
+### ⏳ 5. Máquina do tempo de versões e snapshots seguros
 
-*Pontos de controle Git automáticos com inspeção visual de diff e restauração segura.*
+Cada iteração da IA cria automaticamente um checkpoint Git local. Use o painel da máquina do tempo de versões para inspecionar checkpoints anteriores, revisar os diffs dos arquivos e voltar atrás com segurança.
 
-### 🤖 7. Configuração de modelos e preferências
-![Configurações de provedores LLM](assets/readme/llm.png)
+![Máquina do tempo de versões](assets/readme/version.png)
 
-*Configure provedores OpenAI, DeepSeek, Ollama local e endpoints compatíveis com testes de conexão.*
+*Snapshots locais automáticos permitem acompanhar cada mudança e voltar atrás com segurança.*
 
-![Preferências de idioma](assets/readme/language.png)
+### 🤖 6. Provedores de modelos e preferências
 
-*Configurações de localização e troca de idioma da interface.*
+#### ⚙️ Configuração flexível de provedores
+Configure OpenAI, DeepSeek, Ollama local ou qualquer endpoint compatível com OpenAI. Cada provedor tem Base URL, API key e nome de modelo próprios, com testes de conectividade já incluídos.
 
-### 🏆 8. Exemplo de protótipo gerado
-![Protótipo gerado no LiorUI](assets/readme/project1.png)
+![Configuração de provedores de modelos](assets/readme/llm.png)
 
-*Exemplo de protótipo interativo de alta fidelidade: plataforma PawHeart.*
+*Configure provedores de LLM na nuvem e locais com verificação de conexão em um clique.*
+
+#### 🌐 Interface multilíngue
+Troque entre inglês, 简体中文, Español, Français e mais direto nas Preferências.
+
+![Preferências gerais e configurações de idioma](assets/readme/language.png)
+
+*Troque o idioma da interface do aplicativo e as preferências do workspace.*
+
+### 🏆 7. Vitrine de protótipos
+
+Resultados reais de protótipos gerados com o LiorUI — tipografia coerente, assets reais e fluxos de cards interativos:
+
+![Vitrine de protótipos gerados](assets/readme/project1.png)
+
+*Exemplo de protótipo gerado em alta fidelidade: a plataforma de cuidados com pets PawHeart.*
 
 <details>
-<summary><b>🖼️ Ver captura de tela da página inteira</b></summary>
+<summary><b>🖼️ Expandir a captura de tela da página inteira</b></summary>
 
-![Protótipo gerado página inteira](assets/readme/project.png)
+![Captura de tela do protótipo gerado em página inteira](assets/readme/project.png)
 
 </details>
 
@@ -148,66 +213,127 @@ O LiorUI oferece suporte nativo para gerar, visualizar ao vivo e iterar projetos
 
 ## ⚡ Principais capacidades
 
-| Capacidade | O que faz |
+| Capacidade | Descrição |
 | --- | --- |
-| 🧩 **Fluxo local-first** | Mantém arquivos do projeto, dados SQLite, histórico de conversa, previews e snapshots de versão no espaço local. O tráfego remoto vai somente para o provedor configurado. |
-| 🔒 **Localização** | Oferece interface e instruções de resposta do modelo em inglês e chinês simplificado. A documentação está disponível em inglês, chinês, espanhol, português, francês e japonês. |
-| 🌐 **Modelos e provedores personalizados** | Inclui OpenAI, DeepSeek e Ollama local, além de qualquer endpoint compatível com OpenAI, com Base URL, API key e modelo configuráveis. |
-| 🤖 **Blueprint antes do código** | Esclarece funcionalidades, layout e direção visual, aguardando a aprovação do blueprint antes da implementação. |
-| 📐 **Sandbox local e isolamento** | Executa o projeto em um preview local e valida builds de produção dentro de um Git Worktree temporário separado. |
-| 🧪 **Reparo automático de código** | Executa diagnósticos de TypeScript e builds, devolve os problemas ao ciclo de reparo e verifica o resultado novamente. |
-| 🛠️ **Redesenho parcial e edição local** | Selecione um elemento no preview, localize o componente e a região do código, consulte o box model e envie uma alteração direcionada. |
-| 🎯 **Conversa em múltiplas rodadas** | Continue com instruções incrementais, respostas de esclarecimento, anexos e alterações posteriores preservando o contexto do projeto. |
-| 💬 **Extração e definição de estilo** | Use nome de marca, referência ou captura para extrair paleta, tipografia, raios, tags e um prompt de estilo reutilizável. |
-| 🎨 **Projetos baseados em componentes** | Comece com templates e primitivas reutilizáveis, inspecione o componente por trás do preview e conecte recursos pelo centro de componentes. |
-| 🧱 **Preview ao vivo e snapshots** | Execute previews Web, Desktop e App, capture capas, inspecione código, exporte um ZIP e revise versões anteriores. |
+| 🧩 **Suporte a vários frameworks** | Constrói e pré-visualiza nativamente **React**, **Next.js** (App Router) e **React Native** (Expo) em Web, Desktop e Mobile. |
+| 🔒 **Workspace local-first** | Os arquivos do projeto, o estado do app em SQLite, o histórico de chat, os previews e os snapshots ficam na sua máquina. As requisições vão apenas para o provedor de modelos que você configurou. |
+| 🌐 **Localização** | Interface multilíngue e respostas localizadas, além da documentação README em 10 idiomas. |
+| 🤖 **Modelos e provedores personalizados** | OpenAI, DeepSeek, Ollama local ou qualquer endpoint compatível com OpenAI — Base URL, chave e modelo independentes por provedor. |
+| 📐 **Blueprint antes do código** | Esclarece escopo, layout e direção visual, e obtém a aprovação do blueprint antes de gerar arquivos. |
+| 🧪 **Verificação de build isolada** | Roda os projetos gerados localmente e valida builds de produção em worktrees temporários isolados, sem sujar o seu workspace. |
+| 🛠️ **Autorreparo automatizado** | Roda diagnósticos de TypeScript e checagens de build, devolvendo erros acionáveis para o ciclo de reparo antes de concluir. |
+| 🎯 **Edição local e redesenho pontual** | Clique em qualquer elemento do preview para localizar o componente de origem e aplicar edições direcionadas. |
+| 💬 **Iteração em várias rodadas** | Avance nos projetos de forma incremental com acompanhamentos, esclarecimentos e anexos de referência. |
+| 🎨 **Extração de estilos e presets** | Extraia paletas, tipografia e raios de marcas ou capturas de tela, e salve tudo como preset. |
+| 🧱 **Projetos orientados a componentes** | Comece com templates e primitivas de UI selecionados, inspecione componentes já renderizados e amplie com as ferramentas do catálogo. |
+| 📦 **Preview ao vivo e exportação** | Pré-visualize Web/Desktop/Mobile, capture thumbnails, inspecione o código, exporte ZIPs independentes e navegue pelos snapshots. |
 
 <p align="center"><img src="assets/readme/divider.svg" width="100%" alt="" /></p>
 
-## 🔄 Fluxo de trabalho
+## 🔄 Fluxo de trabalho típico
 
-1. 📝 **Descreva o produto.** Escolha Web, Desktop ou App e descreva o protótipo em linguagem natural.
-2. 💬 **Esclareça a intenção.** Responda perguntas opcionais sobre funcionalidades, layout, cores e clima visual.
-3. 📐 **Aprove o blueprint.** Revise a direção de design antes de iniciar a implementação.
-4. 🏗️ **Construa no sandbox local.** O LiorUI grava o projeto, instala dependências ausentes, inicia o preview e verifica o código.
-5. 🔁 **Refine pela conversa.** Peça outra página, uma interação, uma nova direção visual ou uma alteração em um componente selecionado.
-6. 🎨 **Extraia e reutilize o estilo.** Salve a linguagem visual como preset para futuros protótipos.
-7. 📦 **Revise e exporte.** Confira preview e código, capture uma capa, volte a um snapshot ou exporte o projeto.
-
-<p align="center"><img src="assets/readme/divider.svg" width="100%" alt="" /></p>
-
-## ⚙️ Configuração do modelo
-
-Abra **Settings → Models** para configurar um provedor:
-
-- **OpenAI** e **DeepSeek** para modelos hospedados.
-- **Ollama (Local)** para um endpoint local sem API key.
-- **Custom (OpenAI-compatible)** para gateways próprios e proxies compatíveis.
-- **Base URL**, **API key** e **model name** por provedor, com teste de conexão antes de salvar.
-
-O LiorUI não inclui uma chave de modelo. Use suas próprias credenciais e consulte a política de privacidade do provedor escolhido.
+1. 📝 **Descreva o seu produto** — escolha Web, Desktop ou App e descreva o protótipo em linguagem natural.
+2. 💬 **Esclareça a intenção** — responda, se quiser, a perguntas específicas sobre funcionalidades, layout, cor e clima.
+3. 📐 **Aprove o blueprint** — revise a direção de design antes de a implementação começar.
+4. 🏗️ **Construa no sandbox local** — o LiorUI escreve os arquivos, instala as dependências, inicia o preview ao vivo e verifica o build.
+5. 🔁 **Itere pela conversa** — adicione páginas, refine interações, troque a direção visual ou edite um elemento selecionado.
+6. 🎨 **Extraia e reutilize estilos** — salve linguagens de design como presets para protótipos futuros.
+7. 📦 **Inspecione e exporte** — revise o código, capture thumbnails, restaure snapshots e exporte o projeto.
 
 <p align="center"><img src="assets/readme/divider.svg" width="100%" alt="" /></p>
 
-## 🌍 Idiomas da documentação
+## 🔐 Privacidade: o que sai da sua máquina
 
-A documentação padrão está em inglês. Use os links no topo para alternar:
+- Os arquivos do projeto, o histórico de chat, os previews e os snapshots ficam guardados **localmente**.
+- O app não exige conta.
+- As requisições de rede vão apenas para o **provedor de modelos que você configurar** (e para as fontes de catálogo e de skills só quando você as abre).
+- Com o **Ollama**, a geração pode rodar totalmente offline no seu próprio hardware.
 
-- 🇺🇸 [English](README.md)
-- 🇨🇳 [中文](README.zh-CN.md)
-- 🇪🇸 [Español](README.es.md)
-- 🇧🇷 [Português](README.pt-BR.md)
-- 🇫🇷 [Français](README.fr.md)
-- 🇯🇵 [日本語](README.ja.md)
-- 🇩🇪 [Deutsch](README.de.md)
-- 🇰🇷 [한국어](README.ko.md)
-- 🇸🇦 [العربية](README.ar.md)
-- 🇮🇩 [Bahasa Indonesia](README.id.md)
+## 💰 Quanto custa
+
+O app é gratuito. Você paga diretamente ao seu provedor de modelos, pelas tarifas dele:
+
+| Configuração | Custo |
+| --- | --- |
+| LiorUI (todas as plataformas, todos os recursos) | **$0** |
+| API do DeepSeek / OpenAI / compatível | por uso, cobrado pelo seu provedor |
+| Ollama na sua própria máquina | **$0** |
+
+## ❓ FAQ
+
+<details>
+<summary><b>O LiorUI é open source?</b></summary>
+
+Não. O LiorUI é um **software fechado e gratuito**, distribuído como binários pré-compilados sob a sua [EULA](LICENSE). Issues, relatos de bugs e pedidos de recursos são bem-vindos aqui; o código-fonte não é publicado.
+</details>
+
+<details>
+<summary><b>Preciso de uma API key?</b></summary>
+
+Sim, para modelos na nuvem — traga uma chave da OpenAI, da DeepSeek ou de qualquer serviço compatível com OpenAI. Ou instale o [Ollama](https://ollama.com) e use um modelo local sem chave nenhuma.
+</details>
+
+<details>
+<summary><b>O macOS diz "LiorUI is damaged and can't be opened"</b></summary>
+
+A build ainda não está notarizada. Instale pelo Homebrew (recomendado) ou rode `xattr -cr /Applications/LiorUI.app` depois de copiar o app para `/Applications`. A notarização da Apple está no roadmap — veja [RELEASING.md](docs/RELEASING.md).
+</details>
+
+<details>
+<summary><b>O Windows mostra um aviso do SmartScreen</b></summary>
+
+Clique em **Mais informações → Executar mesmo assim**. Os binários ainda não são assinados com Authenticode; se quiser certeza, verifique o SHA-256 com o `SHA256SUMS.txt` na página da versão.
+</details>
+
+<details>
+<summary><b>Posso usar o código gerado comercialmente?</b></summary>
+
+Sim. O protótipo e o seu código são seus — é um projeto React / Next.js / Expo normal, na sua própria pasta.
+</details>
+
+<details>
+<summary><b>Funciona offline?</b></summary>
+
+Com um modelo local do Ollama, a geração roda sem acesso à internet. A exportação, os previews e a verificação de build também são locais.
+</details>
+
+<details>
+<summary><b>Algo está quebrado / tenho um pedido de recurso</b></summary>
+
+Abra uma issue com o template de [relato de bug](https://github.com/blue-idea/liorui/issues/new?template=bug_report.yml) ou de [pedido de recurso](https://github.com/blue-idea/liorui/issues/new?template=feature_request.yml). Inclua o seu sistema operacional, a versão do LiorUI e, se possível, o log do projeto.
+</details>
+
+<p align="center"><img src="assets/readme/divider.svg" width="100%" alt="" /></p>
+
+## 🗺 Roadmap
+
+- ✅ **v0.2** — modo de edição local, central de estilos, máquina do tempo, catálogo de ferramentas MCP
+- 🔜 **v0.3** — notarização da Apple + assinatura de código no Windows, verificação de atualizações no app
+- 🔜 **v0.3** — mais presets de modelos (Kimi, GLM, Qwen, OpenRouter) e presets de provedor em um clique
+- 🔜 **v0.4** — galeria de templates de projeto, fluxos de captura de tela para várias páginas
+- 💭 **Mais adiante** — compartilhamento em equipe sem workspace na nuvem, importação do Figma, API de plugins
+
+As prioridades vêm das issues e dos 👍 — [abra uma](https://github.com/blue-idea/liorui/issues/new/choose) se algo importa para você.
+
+## 💬 Comunidade
+
+- **[GitHub Discussions](https://github.com/blue-idea/liorui/discussions)** — mostre os seus protótipos, tire dúvidas, vote em ideias
+- **[Issues](https://github.com/blue-idea/liorui/issues)** — bugs reproduzíveis e pedidos de recursos
+- **Grupo de WeChat / 微信群** — para usuários que falam chinês; o QR code é atualizado no README em chinês: [README.zh-CN.md#社群](README.zh-CN.md)
+
+## ⭐ Se o LiorUI economiza uma assinatura sua
+
+Dê uma estrela no repo — é o único canal de distribuição que um app gratuito tem. Cada estrela coloca o projeto na frente da próxima pessoa que procura uma alternativa ao v0 / Stitch / Figma Make.
+
+<p align="center">
+
+<a href="https://github.com/blue-idea/liorui/stargazers"><img src="https://img.shields.io/github/stars/blue-idea/liorui?style=social" alt="Star LiorUI" /></a>
+
+</p>
 
 ## 📄 Licença
 
-> [!NOTE]
-> LiorUI é um software desktop multiplataforma totalmente gratuito, sem qualquer custo de uso. Para consultar os detalhes da licença e os termos das versões oficiais pré-compiladas, consulte [LICENSE](https://github.com/blue-idea/liorui/blob/main/LICENSE).
+O LiorUI é gratuito. Os binários oficiais pré-compilados são licenciados sob o [LiorUI End User License Agreement](LICENSE) — livre para uso pessoal e empresarial interno; sem redistribuição, engenharia reversa ou revenda.
 
 <p align="center"><img src="assets/readme/divider.svg" width="100%" alt="" /></p>
 
