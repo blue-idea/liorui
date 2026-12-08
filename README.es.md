@@ -83,14 +83,14 @@ LiorUI admite de forma nativa la generación, vista previa en vivo e iteración 
 
 ### 🎬 Video de demostración
 
-https://github.com/user-attachments/assets/4066043f-35e4-4ec4-8117-682908a25bfd
+![LiorUI demo animation](assets/readme/LiorUI.gif)
 
 <p align="center"><img src="assets/readme/divider.svg" width="100%" alt="" /></p>
 
 ## ✨ Capturas y recorrido visual
 
 ### 🏠 1. Espacio de trabajo e inicio
-![Inicio de LiorUI con plataforma, estilos y modelo](assets/readme/main.png)
+![Inicio de LiorUI con plataforma, estilos y modelo](assets/readme/LiorUI1.gif)
 
 *Comienza un prototipo Web, Desktop o App desde un único espacio de trabajo con entrada de prompts y selección de modelos.*
 

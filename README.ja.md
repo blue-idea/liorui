@@ -83,14 +83,14 @@ LiorUI は以下のフレームワークでの生成、ライブプレビュー�
 
 ### 🎬 デモ動画
 
-https://github.com/user-attachments/assets/4066043f-35e4-4ec4-8117-682908a25bfd
+![LiorUI demo animation](assets/readme/LiorUI.gif)
 
 <p align="center"><img src="assets/readme/divider.svg" width="100%" alt="" /></p>
 
 ## ✨ スクリーンショットと機能ツアー
 
 ### 🏠 1. 初期ワークスペース
-![プラットフォーム、スタイル、モデルを選択できる LiorUI ホーム](assets/readme/main.png)
+![プラットフォーム、スタイル、モデルを選択できる LiorUI ホーム](assets/readme/LiorUI1.gif)
 
 *Web、Desktop、App のプロトタイプを一つのワークスペースから開始し、プロンプト入力やモデル選択を行えます。*
 

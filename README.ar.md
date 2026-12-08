@@ -85,9 +85,9 @@ LiorUI **ليس بديلاً عن Claude Code أو Cursor أو وكلاء الب
 
 ### 🎬 فيديو توضيحي
 
-https://github.com/user-attachments/assets/4066043f-35e4-4ec4-8117-682908a25bfd
+![LiorUI demo animation](assets/readme/LiorUI.gif)
 
-![شاشة LiorUI الرئيسية: اختيار المنصة وقوالب الأنماط والنماذج](assets/readme/main.png)
+![شاشة LiorUI الرئيسية: اختيار المنصة وقوالب الأنماط والنماذج](assets/readme/LiorUI1.gif)
 
 *ابدأ نموذجًا أوليًا للويب أو سطح المكتب أو التطبيقات من مساحة عمل واحدة تدعم إدخال الأوامر واختيار الأنماط والنماذج.*
 

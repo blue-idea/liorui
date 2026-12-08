@@ -83,9 +83,9 @@ LiorUI unterstützt nativ das Generieren, die Live-Vorschau und das Iterieren vo
 
 ### 🎬 Demo-Video
 
-https://github.com/user-attachments/assets/4066043f-35e4-4ec4-8117-682908a25bfd
+![LiorUI demo animation](assets/readme/LiorUI.gif)
 
-![LiorUI Startbildschirm mit Plattform-, Stil- und Modellauswahl](assets/readme/main.png)
+![LiorUI Startbildschirm mit Plattform-, Stil- und Modellauswahl](assets/readme/LiorUI1.gif)
 
 *Starten Sie einen Web-, Desktop- oder App-Prototyp aus einem fokussierten Arbeitsbereich mit Prompteingabe, Stilvorlagen und Modellauswahl.*
 

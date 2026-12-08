@@ -83,9 +83,9 @@ LiorUI는 다음 프레임워크 기반 프로젝트의 생성, 실시간 미리
 
 ### 🎬 데모 영상
 
-https://github.com/user-attachments/assets/4066043f-35e4-4ec4-8117-682908a25bfd
+![LiorUI demo animation](assets/readme/LiorUI.gif)
 
-![LiorUI 홈 화면: 플랫폼 선택, 스타일 프리셋 및 모델 선택](assets/readme/main.png)
+![LiorUI 홈 화면: 플랫폼 선택, 스타일 프리셋 및 모델 선택](assets/readme/LiorUI1.gif)
 
 *프롬프트 입력, 스타일 프리셋, 모델 선택을 지원하는 집중된 단일 작업 공간에서 Web, Desktop, App 프로토타입 생성을 시작하세요.*
 

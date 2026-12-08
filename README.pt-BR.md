@@ -83,14 +83,14 @@ O LiorUI oferece suporte nativo para gerar, visualizar ao vivo e iterar projetos
 
 ### 🧩 Vídeo de demonstração
 
-https://github.com/user-attachments/assets/4066043f-35e4-4ec4-8117-682908a25bfd
+![LiorUI demo animation](assets/readme/LiorUI.gif)
 
 <p align="center"><img src="assets/readme/divider.svg" width="100%" alt="" /></p>
 
 ## ✨ Capturas de tela e visão geral
 
 ### 🏠 1. Espaço de trabalho inicial
-![Página inicial do LiorUI com plataforma, estilos e modelo](assets/readme/main.png)
+![Página inicial do LiorUI com plataforma, estilos e modelo](assets/readme/LiorUI1.gif)
 
 *Comece um protótipo Web, Desktop ou App em um único espaço de trabalho com entrada de prompts e seleção de modelos.*
 

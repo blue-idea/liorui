@@ -83,9 +83,9 @@ LiorUI secara bawaan mendukung pembuatan, pratinjau langsung, dan iterasi proyek
 
 ### 🎬 Video Demo
 
-https://github.com/user-attachments/assets/4066043f-35e4-4ec4-8117-682908a25bfd
+![LiorUI demo animation](assets/readme/LiorUI.gif)
 
-![Halaman Beranda LiorUI: Pemilihan Platform, Preset Gaya, dan Model](assets/readme/main.png)
+![Halaman Beranda LiorUI: Pemilihan Platform, Preset Gaya, dan Model](assets/readme/LiorUI1.gif)
 
 *Mulai prototipe Web, Desktop, atau App dari satu ruang kerja terfokus dengan masukan prompt, preset gaya, dan pilihan model.*
 

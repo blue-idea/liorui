@@ -84,9 +84,9 @@ LiorUI 原生支持生成、实时预览与持续迭代以下主流框架项目�
 
 ### 🎬 演示视频
 
-https://github.com/user-attachments/assets/4066043f-35e4-4ec4-8117-682908a25bfd
+![LiorUI demo animation](assets/readme/LiorUI.gif)
 
-![LiorUI 首页：平台选择、风格预设与模型选择](assets/readme/main.png)
+![LiorUI 首页：平台选择、风格预设与模型选择](assets/readme/LiorUI1.gif)
 
 *在一个聚焦的工作区中开始 Web、Desktop 或 App 原型，支持输入自然语言需求、选择风格预设与模型服务商。*
 
