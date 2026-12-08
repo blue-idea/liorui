@@ -1,0 +1,5 @@
+# release script staging
+.release/
+
+# macOS
+.DS_Store
