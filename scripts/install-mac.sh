@@ -21,7 +21,24 @@ trap cleanup EXIT
 
 echo "🔍 Fetching latest LiorUI release from GitHub..."
 RELEASE_JSON=$(curl -s https://api.github.com/repos/blue-idea/liorui/releases/latest)
-DMG_URL=$(echo "$RELEASE_JSON" | grep -o 'https://[^"]*LiorUI\.dmg' | head -n 1)
+# Assets are named LiorUI-<version>-mac-<arch>.dmg (older releases used LiorUI.dmg).
+# Pick the one matching this Mac instead of whatever happens to come first.
+case "$(uname -m)" in
+  arm64) WANT_ARCH="arm64" ;;
+  x86_64) WANT_ARCH="x64" ;;
+  *) WANT_ARCH="" ;;
+esac
+
+pick_dmg() {
+  printf '%s' "$RELEASE_JSON" | grep -oE 'https://[^"]*LiorUI-[^"]*\.dmg' | grep -E "$1" | head -n 1
+}
+
+DMG_URL=""
+for pattern in "mac-$WANT_ARCH\\.dmg" "mac-universal\\.dmg" "\\.dmg"; do
+  [ -n "$WANT_ARCH" ] || [ "$pattern" = "\\.dmg" ] || continue
+  DMG_URL=$(pick_dmg "$pattern")
+  [ -n "$DMG_URL" ] && break
+done
 
 if [ -z "$DMG_URL" ]; then
   echo "❌ Failed to locate the LiorUI release artifact from GitHub Releases."
