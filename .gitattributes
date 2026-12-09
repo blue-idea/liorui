@@ -1,0 +1,5 @@
+# 本仓库是发布仓库：只放安装包说明、截图与安装脚本，源码不在公开仓。
+# 把脚本排除出 GitHub 的语言统计，否则语言条会误显示为「Shell 100%」。
+# 技术栈（Go 1.22 + Wails v2 + React 18 + TypeScript）见 README 徽章。
+scripts/** linguist-detectable=false
+*.sh linguist-detectable=false
