@@ -323,7 +323,6 @@ Priorities are driven by issues and 👍 reactions — [open one](https://github
 - **[GitHub Discussions](https://github.com/blue-idea/liorui/discussions)** — show your prototypes, ask questions, vote on ideas
 - **[Issues](https://github.com/blue-idea/liorui/issues)** — reproducible bugs and feature requests
 - **[Linux.do](https://linux.do/)**
-- **WeChat group / 微信群** — for Chinese-speaking users; QR code is refreshed in the Chinese README: [README.zh-CN.md#社群](README.zh-CN.md)
 
 ## ⭐ If LiorUI saves you a subscription
 
