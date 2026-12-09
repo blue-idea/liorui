@@ -54,6 +54,9 @@
 | 🪟 **Windows** (x64) | `LiorUI-*-win-x64.exe` em [Releases](https://github.com/blue-idea/liorui/releases/latest) | SmartScreen → *Mais informações* → *Executar mesmo assim* |
 | 🐧 **Linux** (x64) | `.deb` / `.rpm` ou binário autônomo em [Releases](https://github.com/blue-idea/liorui/releases/latest) | O binário precisa de `chmod +x` |
 
+> **Pré-requisitos para o build local:** O build de projetos React, Next.js e React Native exige que o `pnpm` esteja instalado e disponível corretamente no seu ambiente local.
+> Se você precisar gerar um app, o LiorUI usa Expo atualmente; certifique-se de que o ambiente local do Expo esteja configurado corretamente. Recomendamos o Expo SDK 54.
+
 <details>
 <summary><b>🍎 macOS sem Homebrew (DMG + correção de uma linha)</b></summary>
 

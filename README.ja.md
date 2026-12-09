@@ -54,6 +54,9 @@
 | 🪟 **Windows**（x64） | [Releases](https://github.com/blue-idea/liorui/releases/latest) から `LiorUI-*-win-x64.exe` | SmartScreen → *詳細情報* → *実行* |
 | 🐧 **Linux**（x64） | [Releases](https://github.com/blue-idea/liorui/releases/latest) から `.deb` / `.rpm` / スタンドアロンバイナリ | バイナリは `chmod +x` が必要です |
 
+> **ローカルビルドの前提条件：** React、Next.js、React Native プロジェクトのビルドには、`pnpm` がローカル環境に正しくインストールされ、利用できる必要があります。
+> アプリをビルドする場合、現在のプロジェクトでは Expo を使用しています。ローカルの Expo 環境を正しく設定してください。Expo SDK 54 を推奨します。
+
 <details>
 <summary><b>🍎 Homebrew を使わない macOS（DMG + 1行のおまじない）</b></summary>
 
