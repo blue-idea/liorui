@@ -1,8 +1,0 @@
-# 本仓库是发布仓库：只放安装包说明、截图、安装脚本与构建元数据，源码不在公开仓。
-# 只排除 shell 脚本，否则语言条会误显示为「Shell 100%」。
-# 注意：不要排除整个 scripts/ 目录，里面的 .mjs 是发布脚本，属于真实 JavaScript。
-*.sh linguist-detectable=false
-
-# go.mod 在 Linguist 里属于 data 类型（Go Module），默认不参与语言统计。
-# 这里显式指定为 Go 并允许检测，让语言条反映真实技术栈（Go + Wails + JavaScript）。
-go.mod linguist-language=Go linguist-detectable=true
