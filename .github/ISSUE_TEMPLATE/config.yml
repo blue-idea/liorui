@@ -3,9 +3,3 @@ contact_links:
   - name: Releases & Downloads
     url: https://github.com/blue-idea/liorui/releases
     about: Download the latest official installers for macOS, Windows, and Linux.
-  - name: Usage questions & show your prototypes
-    url: https://github.com/blue-idea/liorui/discussions
-    about: Ask how to do something or share what you built — Discussions is better than an issue for this.
-  - name: macOS "LiorUI is damaged and can't be opened"
-    url: https://github.com/blue-idea/liorui#-install-in-about-90-seconds
-    about: The build is not notarized yet. Install with Homebrew, or run xattr -cr on the app.
