@@ -5,8 +5,8 @@
 <h1>✨ LiorUI</h1>
 
 <p>
-  <strong>Alternatif gratis yang mengutamakan lokal untuk v0, Google Stitch, Figma Make, Lovable, dan Bolt.</strong><br />
-  Ubah satu prompt atau tangkapan layar menjadi proyek React / Next.js / Expo yang bisa dijalankan dan Anda edit elemen demi elemen — di mesin Anda sendiri, dengan kunci model Anda sendiri.
+  <strong>Alat Code Design AI gratis yang mengutamakan lokal untuk Web, Desktop, dan App.</strong><br />
+  LiorUI membangun prototipe UI Web, desktop, dan mobile dengan AI serta menghasilkan proyek React / Next.js / React Native yang siap dikirim — di mesin Anda sendiri, dengan kunci model Anda sendiri.
 </p>
 
 <p>
@@ -110,10 +110,25 @@ Produk-produk itu adalah produk cloud yang hebat, dan LiorUI tidak berusaha meng
 
 ## 💡 Apa itu LiorUI (dan apa yang bukan)
 
+**Mengapa kami membuatnya:** sebagian besar alat di kategori ini adalah layanan cloud berlangganan yang menyimpan file proyek Anda di server mereka. Kami menginginkan solusi nyata yang berjalan lokal, tanpa biaya bulanan, bisa dikustomisasi, mengirim kode yang bisa diserahkan, dan tampil rapi. Semuanya dibangun di atas kode: kami tidak tertarik pada desain seret-lepas, dan bukan pengganti Codex atau Claude. LiorUI memakai arsitektur Local-First: data tersimpan di basis data SQLite lokal, respons dalam hitungan milidetik, dan privasi tetap terjaga. Hasilnya adalah proyek yang siap dikirim — bukan HTML, gambar, atau format proprietary.
+
 LiorUI menyasar tahap penciptaan perangkat lunak ketika umpan balik cepat paling menentukan: mendeskripsikan ide, menyelaraskan arah produk, menghasilkan prototipe yang bisa dijalankan, lalu melakukan iterasi terus-menerus dengan kode dan pratinjau langsung.
 
 > [!TIP]
-> LiorUI **bukan pengganti Claude Code, Cursor, atau agen pengodean lainnya**. Ini adalah workspace prototipe pelengkap: sampai ke prototipe yang bisa dijalankan dan diedit dengan cepat, lalu lanjutkan pembangunan di editor biasa Anda.
+> LiorUI **bukan pengganti Claude Code, Cursor, atau agen pengodean lainnya**. Ini adalah workspace Code Design pelengkap: sampai ke prototipe yang bisa dijalankan dan diedit dengan cepat, lalu lanjutkan pembangunan di editor biasa Anda.
+
+### ✨ Fitur utama
+
+1. **Gratis & mengutamakan lokal** — sepenuhnya gratis, seluruh alur kerja di mesin Anda; mencakup Code Design untuk Web, Desktop, dan App.
+2. **Edit lokal** — klik elemen mana pun untuk menemukan file komponen dan nomor barisnya, lalu lakukan penyesuaian gaya atau edit AI dalam cakupan tanpa membuat ulang halaman; edit manual dengan penentuan posisi juga didukung.
+3. **Sandbox lokal + perbaikan mandiri** — pembuatan proyek, pemasangan dependensi, dan pratinjau langsung berjalan di sandbox lokal; verifikasi build dan perbaikan otomatis menjaga prototipe tetap berjalan.
+4. **Ekosistem komponen** — hubungkan shadcn/ui, Expo, Figma, Playwright, Magic UI, Remotion, Lucide, dan ekosistem komponen/MCP lainnya.
+5. **Gaya desain** — preset bawaan Linear, Stripe, Supabase, Vercel, dan Notion; ekstrak gaya dari URL atau gambar dengan satu klik dan simpan ke Style Center.
+6. **Mesin waktu versi** — setiap iterasi AI otomatis membuat snapshot Git lokal; tinjau diff dan rollback dengan aman kapan saja.
+7. **Model apa pun** — OpenAI, DeepSeek, dan Ollama lokal, masing-masing dikonfigurasi terpisah dengan uji konektivitas bawaan. LiorUI tidak menyediakan kredit model gratis; bawa kunci Anda sendiri.
+8. **Sistem skill** — mendukung skill bawaan dan impor skill eksternal.
+9. **Lokalisasi & tema bawaan** — setiap proyek Web, Desktop, dan App yang dihasilkan sudah dilengkapi multibahasa dan pergantian terang/gelap.
+10. **Semua platform** — macOS (Homebrew Tap), Windows, dan Linux.
 
 ### 🧩 Framework yang didukung
 
@@ -122,8 +137,6 @@ LiorUI menyasar tahap penciptaan perangkat lunak ketika umpan balik cepat paling
 - 📱 **React Native** — prototipe seluler bertenaga Expo, NativeWind, Expo Router
 
 ### 🎬 Demo
-
-![LiorUI demo animation](assets/readme/LiorUI.gif)
 
 ![Beranda LiorUI: pemilih platform, preset gaya, dan pemilih model](assets/readme/LiorUI1.gif)
 

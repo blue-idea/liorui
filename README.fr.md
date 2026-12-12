@@ -5,8 +5,8 @@
 <h1>✨ LiorUI</h1>
 
 <p>
-  <strong>Une alternative gratuite et local-first à v0, Google Stitch, Figma Make, Lovable et Bolt.</strong><br />
-  Transformez un prompt ou une capture d'écran en un projet React / Next.js / Expo exécutable que vous pouvez modifier élément par élément — sur votre machine, avec votre propre clé de modèle.
+  <strong>Un outil gratuit et local-first de Code Design avec IA pour le Web, le bureau et le mobile.</strong><br />
+  LiorUI construit des prototypes d'interface Web, bureau et mobile avec l'IA et produit des projets React / Next.js / React Native livrables — sur votre machine, avec votre propre clé de modèle.
 </p>
 
 <p>
@@ -110,10 +110,25 @@ Ce sont d'excellents produits cloud, et LiorUI ne cherche pas à les battre sur 
 
 ## 💡 Ce que LiorUI est (et n'est pas)
 
+**Pourquoi nous l'avons créé :** la plupart des outils de cette catégorie sont des services cloud, facturés par abonnement, qui conservent les fichiers de votre projet sur leurs serveurs. Nous voulions une vraie solution qui tourne en local, sans abonnement mensuel, personnalisable, qui livre du code et qui soit visuellement soignée. Tout est construit sur du code : le design par glisser-déposer ne nous intéresse pas, et nous ne remplaçons ni Codex ni Claude. LiorUI repose sur une architecture Local-First : les données vivent dans une base SQLite locale, les réponses sont immédiates et votre vie privée est préservée. Vous obtenez un projet livrable, pas du HTML, des images ou un format propriétaire.
+
 LiorUI vise l'étape de la création logicielle où le retour rapide compte le plus : décrire une idée, aligner la direction produit, générer un prototype exécutable et itérer en continu avec le code et l'aperçu en direct.
 
 > [!TIP]
-> LiorUI **ne remplace pas Claude Code, Cursor ni les autres agents de programmation**. C'est un espace de prototypage complémentaire : arrivez vite à un prototype exécutable et modifiable, puis continuez à construire dans votre éditeur habituel.
+> LiorUI **ne remplace pas Claude Code, Cursor ni les autres agents de programmation**. C'est un espace de travail Code Design complémentaire : arrivez vite à un prototype exécutable et modifiable, puis continuez à construire dans votre éditeur habituel.
+
+### ✨ Fonctionnalités principales
+
+1. **Gratuit et local-first** — entièrement gratuit, tout le flux reste sur votre machine ; couvre le Code Design pour le Web, le bureau et l'app.
+2. **Édition locale** — cliquez sur n'importe quel élément pour localiser son fichier de composant et son numéro de ligne, puis appliquez des ajustements de style ou des éditions IA ciblées sans régénérer la page ; l'édition manuelle positionnée est aussi prise en charge.
+3. **Sandbox locale + auto-réparation** — création du projet, installation des dépendances et aperçu en direct se font dans une sandbox locale ; la vérification du build et la réparation automatique maintiennent le prototype opérationnel.
+4. **Écosystème de composants** — connectez shadcn/ui, Expo, Figma, Playwright, Magic UI, Remotion, Lucide et d'autres écosystèmes de composants/MCP.
+5. **Styles de design** — presets intégrés Linear, Stripe, Supabase, Vercel et Notion ; extrayez un style depuis une URL ou une image en un clic et enregistrez-le dans le centre de styles.
+6. **Machine à remonter le temps** — chaque itération IA crée automatiquement un instantané Git local ; consultez le diff et revenez en arrière en toute sécurité.
+7. **N'importe quel modèle** — OpenAI, DeepSeek et Ollama local, configurés indépendamment avec un test de connectivité intégré. LiorUI ne fournit pas de crédits de modèle gratuits ; apportez le vôtre.
+8. **Système de skills** — prend en charge les skills intégrées et l'import de skills externes.
+9. **Localisation et thèmes intégrés** — chaque projet Web, bureau et app généré inclut le multilinguisme et le basculement clair/sombre.
+10. **Toutes les plateformes** — macOS (Homebrew Tap), Windows et Linux.
 
 ### 🧩 Frameworks pris en charge
 
@@ -122,8 +137,6 @@ LiorUI vise l'étape de la création logicielle où le retour rapide compte le p
 - 📱 **React Native** — prototypes mobiles propulsés par Expo, NativeWind et Expo Router
 
 ### 🎬 Démo
-
-![Animation de démonstration LiorUI](assets/readme/LiorUI.gif)
 
 ![Accueil LiorUI : sélecteur de plateforme, presets de style et sélecteur de modèle](assets/readme/LiorUI1.gif)
 

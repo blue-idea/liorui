@@ -5,8 +5,8 @@
 <h1>✨ LiorUI</h1>
 
 <p>
-  <strong>Eine kostenlose, lokal-first Alternative zu v0, Google Stitch, Figma Make, Lovable und Bolt.</strong><br />
-  Mach aus einem Prompt oder einem Screenshot ein lauffähiges React / Next.js / Expo-Projekt, das du Element für Element bearbeiten kannst — auf deiner eigenen Maschine, mit deinem eigenen Modell-Key.
+  <strong>Ein kostenloses, lokal-first KI-Code-Design-Tool für Web, Desktop und App.</strong><br />
+  LiorUI baut mit KI UI-Prototypen für Web, Desktop und Mobile und liefert fertige React / Next.js / React Native-Projekte — auf deiner eigenen Maschine, mit deinem eigenen Modell-Key.
 </p>
 
 <p>
@@ -110,10 +110,25 @@ Das sind hervorragende Cloud-Produkte, und LiorUI versucht nicht, sie bei gehost
 
 ## 💡 Was LiorUI ist (und was nicht)
 
+**Warum wir es gebaut haben:** Die meisten Tools dieser Kategorie sind Cloud-Dienste mit Abo und behalten deine Projektdateien auf ihren Servern. Wir wollten eine echte Lösung, die lokal läuft, keine Monatsgebühr hat, sich frei anpassen lässt, lieferbaren Code ausgibt und optisch überzeugt. Alles basiert auf Code: Drag-and-drop-Design interessiert uns nicht, und wir ersetzen weder Codex noch Claude. LiorUI setzt auf eine Local-First-Architektur: Daten liegen in einer lokalen SQLite-Datenbank, Antworten kommen in Millisekunden, deine Privatsphäre bleibt geschützt. Du bekommst ein lieferbares Projekt — kein HTML, keine Bilder, kein proprietäres Format.
+
 LiorUI zielt auf die Phase der Softwareentwicklung, in der schnelles Feedback am meisten zählt: eine Idee beschreiben, die Produktrichtung abstimmen, einen lauffähigen Prototyp generieren und ihn mit Code und Live-Vorschau kontinuierlich weiterentwickeln.
 
 > [!TIP]
-> LiorUI ist **kein Ersatz für Claude Code, Cursor oder andere Coding-Agents**. Es ist ein ergänzender Prototyping-Workspace: schnell zu einem lauffähigen, bearbeitbaren Prototyp kommen und dann in deinem gewohnten Editor weiterbauen.
+> LiorUI ist **kein Ersatz für Claude Code, Cursor oder andere Coding-Agents**. Es ist ein ergänzender Code-Design-Workspace: schnell zu einem lauffähigen, bearbeitbaren Prototyp kommen und dann in deinem gewohnten Editor weiterbauen.
+
+### ✨ Kernfunktionen
+
+1. **Kostenlos & lokal-first** — völlig kostenlos, der gesamte Workflow bleibt auf deiner Maschine; deckt Code Design für Web, Desktop und App ab.
+2. **Lokales Bearbeiten** — klicke ein beliebiges Element an, um Komponentendatei und Zeilennummer zu finden, und passe Styles oder KI-Edits im Scope an, ohne die Seite neu zu generieren; manuelles Positionieren wird ebenfalls unterstützt.
+3. **Lokale Sandbox + Selbstheilung** — Projekterstellung, Dependency-Installation und Live-Vorschau laufen in einer lokalen Sandbox; Build-Verifikation und automatische Reparatur halten den Prototyp am Laufen.
+4. **Komponenten-Ökosystem** — an shadcn/ui, Expo, Figma, Playwright, Magic UI, Remotion, Lucide und weitere Komponenten-/MCP-Ökosysteme anbinden.
+5. **Design-Stile** — integrierte Presets wie Linear, Stripe, Supabase, Vercel und Notion; Stil per Klick aus URL oder Bild extrahieren und im Style Center speichern.
+6. **Versions-Zeitmaschine** — jede KI-Iteration erzeugt automatisch einen lokalen Git-Snapshot; Diff ansehen und jederzeit sicher zurückrollen.
+7. **Jedes Modell** — OpenAI, DeepSeek und lokales Ollama, jeweils unabhängig konfiguriert mit integriertem Verbindungstest. LiorUI enthält keine kostenlosen Modell-Credits; bring deinen eigenen Key mit.
+8. **Skill-System** — unterstützt integrierte Skills und den Import externer Skills.
+9. **Integrierte Lokalisierung & Themes** — jedes generierte Web-, Desktop- und App-Projekt bringt Mehrsprachigkeit und Hell/Dunkel-Umschaltung mit.
+10. **Alle Plattformen** — macOS (Homebrew Tap), Windows und Linux.
 
 ### 🧩 Unterstützte Frameworks
 
@@ -122,8 +137,6 @@ LiorUI zielt auf die Phase der Softwareentwicklung, in der schnelles Feedback am
 - 📱 **React Native** — Mobile-Prototypen auf Basis von Expo, NativeWind und Expo Router
 
 ### 🎬 Demo
-
-![LiorUI Demo-Animation](assets/readme/LiorUI.gif)
 
 ![LiorUI Startseite: Plattformauswahl, Stil-Presets und Modellauswahl](assets/readme/LiorUI1.gif)
 

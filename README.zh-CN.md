@@ -5,8 +5,8 @@
 <h1>✨ LiorUI</h1>
 
 <p>
-  <strong>v0、Google Stitch、Figma Make、Lovable、Bolt 的免费本地替代品。</strong><br />
-  一句描述或一张截图，变成一个可以直接运行、可以逐个元素修改的 React / Next.js / Expo 项目——跑在你自己电脑上，用你自己的模型 Key。
+  <strong>本地优先的免费 AI 跨平台 Code Design 工具。</strong><br />
+  LiorUI 用 AI 构建 Web、桌面与移动端 UI 原型，输出可直接交付的 React / Next.js / React Native 项目——跑在你自己电脑上，用你自己的模型 Key。
 </p>
 
 <p>
@@ -110,10 +110,25 @@ shasum -a 256 -c SHA256SUMS.txt --ignore-missing
 
 ## 💡 LiorUI 是什么，不是什么
 
+**为什么做它：** 这类同类工具大多是云端服务、订阅收费、项目文件托管在云上，而作者想要一个在本地运行、没有月费、随意定制、直接交付、设计精良的实际解决方案。基于代码构建一切的原则，不热衷拖拽式设计，不是 Codex、Claude 的替代品，执着于用专业的工具做专业的事。采用 Local-First 架构，数据保存在本机的 SQLite 数据库中，毫秒级响应，保护隐私；直接给你可交付的项目，而不是 HTML、图片或专用格式。
+
 LiorUI 专注于软件创作中最需要快速反馈的阶段：描述想法、对齐产品方向、生成可运行原型、然后持续迭代代码与实时预览。
 
 > [!TIP]
-> LiorUI **不是 Claude Code、Cursor 这类编码 Agent 的替代品**，而是一个互补的原型工作区：先快速得到一个可运行、可编辑的原型，再回到你常用的编辑器继续开发。
+> LiorUI **不是 Claude Code、Cursor 这类编码 Agent 的替代品**，而是一个互补的 Code Design 工作区：先快速得到一个可运行、可编辑的原型，再回到你常用的编辑器继续开发。
+
+### ✨ 核心功能
+
+1. **免费且本地优先** —— 完全免费，工作流全程留在本地；覆盖 Web、桌面与 App 的 Code Design。
+2. **局部编辑** —— 点击任意元素，精确定位组件文件与行号，做作用域内的样式调整或 AI 编辑，无需整页重生成；也支持手动定位修改。
+3. **本地沙箱 + 自愈修复** —— 本地沙箱完成项目创建、依赖安装、实时预览；构建校验与自动自愈配合，保障原型能正常运行。
+4. **组件生态接入** —— 接入 shadcn/ui、Expo、Figma、Playwright、Magic UI、Remotion、Lucide 等组件 MCP 生态。
+5. **设计风格** —— 内置 Linear、Stripe、Supabase、Vercel、Notion 等预设风格；支持从网址和图片一键提取风格，并保存到风格中心。
+6. **版本时光机** —— 每次 AI 迭代自动创建本地 Git 快照，可查看 diff 并随时安全回滚。
+7. **全模型支持** —— 支持 OpenAI、DeepSeek、本地 Ollama，模型独立配置，内置连通性测试；软件不提供免费模型。
+8. **Skill 系统** —— 支持内置 skill 与外部 skill 导入。
+9. **本地化多语言和主题集成** —— 生成的项目 Web、桌面、App 默认集成本地化多语言与亮色/暗色切换。
+10. **全平台支持** —— macOS（提供 Homebrew Tap）、Windows 及 Linux。
 
 ### 🧩 支持的技术栈
 
@@ -122,8 +137,6 @@ LiorUI 专注于软件创作中最需要快速反馈的阶段：描述想法、�
 - 📱 **React Native** — 基于 Expo、NativeWind、Expo Router 的移动端原型
 
 ### 🎬 演示
-
-![LiorUI 演示动图](assets/readme/LiorUI.gif)
 
 ![LiorUI 首页：平台选择、风格预设与模型选择](assets/readme/LiorUI1.gif)
 

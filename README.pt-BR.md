@@ -5,8 +5,8 @@
 <h1>✨ LiorUI</h1>
 
 <p>
-  <strong>Uma alternativa gratuita e local-first ao v0, Google Stitch, Figma Make, Lovable e Bolt.</strong><br />
-  Transforme um prompt ou uma captura de tela em um projeto React / Next.js / Expo executável que você pode editar elemento por elemento — na sua própria máquina e com a sua própria chave de modelo.
+  <strong>Uma ferramenta gratuita e local-first de Code Design com IA para Web, Desktop e App.</strong><br />
+  O LiorUI constrói protótipos de UI para Web, desktop e mobile com IA e gera projetos React / Next.js / React Native entregáveis — na sua própria máquina e com a sua própria chave de modelo.
 </p>
 
 <p>
@@ -110,10 +110,25 @@ São ótimos produtos na nuvem, e o LiorUI não tenta vencê-los em colaboraçã
 
 ## 💡 O que o LiorUI é (e o que não é)
 
+**Por que o criamos:** a maioria das ferramentas desta categoria são serviços na nuvem, com assinatura e com os arquivos do projeto hospedados nos servidores delas. Queríamos uma solução real que rode localmente, sem mensalidade, personalizável, que entregue código e que seja bem-feita visualmente. Tudo é construído sobre código: não gostamos de design por arrastar e soltar, e não somos um substituto do Codex ou do Claude. O LiorUI usa uma arquitetura Local-First: os dados ficam num banco SQLite local, a resposta é imediata e a sua privacidade é preservada. O que você recebe é um projeto entregável, não HTML, imagens ou um formato proprietário.
+
 O LiorUI mira a etapa da criação de software em que o retorno rápido mais importa: descrever uma ideia, alinhar a direção do produto, gerar um protótipo executável e iterar sem parar com código e preview ao vivo.
 
 > [!TIP]
-> O LiorUI **não substitui o Claude Code, o Cursor nem outros agentes de programação**. É um workspace de prototipagem complementar: chegue rápido a um protótipo executável e editável, e depois continue construindo no seu editor de sempre.
+> O LiorUI **não substitui o Claude Code, o Cursor nem outros agentes de programação**. É um workspace complementar de Code Design: chegue rápido a um protótipo executável e editável, e depois continue construindo no seu editor de sempre.
+
+### ✨ Recursos principais
+
+1. **Grátis e local-first** — totalmente gratuito, com todo o fluxo na sua máquina; cobre Code Design para Web, Desktop e App.
+2. **Edição local** — clique em qualquer elemento para localizar seu arquivo de componente e a linha, e aplique ajustes de estilo ou edições de IA pontuais sem regenerar a página; também aceita edição manual posicionada.
+3. **Sandbox local + autorreparo** — criação do projeto, instalação de dependências e preview ao vivo acontecem num sandbox local; verificação de build e reparo automático mantêm o protótipo rodando.
+4. **Ecossistema de componentes** — conecte shadcn/ui, Expo, Figma, Playwright, Magic UI, Remotion, Lucide e outros ecossistemas de componentes/MCP.
+5. **Estilos de design** — presets integrados de Linear, Stripe, Supabase, Vercel e Notion; extraia um estilo de uma URL ou imagem em um clique e salve no Centro de Estilos.
+6. **Máquina do tempo de versões** — cada iteração de IA cria automaticamente um snapshot local do Git; veja o diff e volte atrás com segurança.
+7. **Qualquer modelo** — OpenAI, DeepSeek e Ollama local, configurados de forma independente com teste de conectividade integrado. O LiorUI não inclui créditos de modelo gratuitos; traga a sua chave.
+8. **Sistema de skills** — suporta skills integradas e importação de skills externas.
+9. **Localização e temas integrados** — todo projeto Web, Desktop e App gerado já inclui suporte multilíngue e alternância claro/escuro.
+10. **Todas as plataformas** — macOS (Homebrew Tap), Windows e Linux.
 
 ### 🧩 Frameworks suportados
 
@@ -122,8 +137,6 @@ O LiorUI mira a etapa da criação de software em que o retorno rápido mais imp
 - 📱 **React Native** — protótipos mobile movidos por Expo, NativeWind e Expo Router
 
 ### 🎬 Demo
-
-![Animação de demonstração do LiorUI](assets/readme/LiorUI.gif)
 
 ![Início do LiorUI: seletor de plataforma, presets de estilo e seletor de modelo](assets/readme/LiorUI1.gif)
 
