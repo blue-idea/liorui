@@ -50,9 +50,11 @@
 
 | Plateforme | Commande / fichier | Remarques |
 | --- | --- | --- |
-| 🍎 **macOS** (Apple Silicon) | `brew install --cask blue-idea/tap/liorui` | Recommandé — le tap retire l'attribut de quarantaine à votre place |
+| 🍎 **macOS** (Apple Silicon) | `brew update && brew install --cask blue-idea/tap/liorui` | Recommandé — le tap retire l'attribut de quarantaine à votre place |
 | 🪟 **Windows** (x64) | `LiorUI-*-win-x64.exe` depuis [Releases](https://github.com/blue-idea/liorui/releases/latest) | SmartScreen → *Informations complémentaires* → *Exécuter quand même* |
 | 🐧 **Linux** (x64) | `.deb` / `.rpm` ou binaire autonome depuis [Releases](https://github.com/blue-idea/liorui/releases/latest) | Le binaire nécessite `chmod +x` |
+
+**macOS update:** `brew update && brew upgrade --cask liorui`
 
 > **Prérequis pour le build local :** Le build des projets React, Next.js et React Native nécessite que `pnpm` soit correctement installé et disponible dans votre environnement local.
 > Si vous souhaitez créer une application, LiorUI utilise actuellement Expo ; vérifiez que votre environnement Expo local est correctement configuré. Expo SDK 54 est recommandé.

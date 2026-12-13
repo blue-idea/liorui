@@ -50,9 +50,11 @@
 
 | Platform | Perintah / file | Catatan |
 | --- | --- | --- |
-| 🍎 **macOS** (Apple Silicon) | `brew install --cask blue-idea/tap/liorui` | Direkomendasikan — tap akan menghapus flag karantina untuk Anda |
+| 🍎 **macOS** (Apple Silicon) | `brew update && brew install --cask blue-idea/tap/liorui` | Direkomendasikan — tap akan menghapus flag karantina untuk Anda |
 | 🪟 **Windows** (x64) | `LiorUI-*-win-x64.exe` dari [Releases](https://github.com/blue-idea/liorui/releases/latest) | SmartScreen → *More info* → *Run anyway* |
 | 🐧 **Linux** (x64) | `.deb` / `.rpm` / binary mandiri dari [Releases](https://github.com/blue-idea/liorui/releases/latest) | Binary memerlukan `chmod +x` |
+
+**macOS update:** `brew update && brew upgrade --cask liorui`
 
 > **Prasyarat build lokal:** Build proyek React, Next.js, dan React Native memerlukan `pnpm` yang terpasang dengan benar dan tersedia di lingkungan lokal Anda.
 > Jika ingin membangun aplikasi, LiorUI saat ini menggunakan Expo; pastikan lingkungan Expo lokal Anda dikonfigurasi dengan benar. Expo SDK 54 direkomendasikan.

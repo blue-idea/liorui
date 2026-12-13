@@ -50,9 +50,11 @@
 
 | 平台 | 命令 / 文件 | 说明 |
 | --- | --- | --- |
-| 🍎 **macOS**（Apple Silicon） | `brew install --cask blue-idea/tap/liorui` | 推荐，tap 会自动清理隔离属性 |
+| 🍎 **macOS**（Apple Silicon） | `brew update && brew install --cask blue-idea/tap/liorui` | 推荐，tap 会自动清理隔离属性 |
 | 🪟 **Windows**（x64） | 从 [Releases](https://github.com/blue-idea/liorui/releases/latest) 下载 `LiorUI-*-win-x64.exe` | SmartScreen → 更多信息 → 仍要运行 |
 | 🐧 **Linux**（x64） | `Releases` 里的 `.deb` / `.rpm` / 独立二进制 | 二进制需先 `chmod +x` |
+
+**macOS update:** `brew update && brew upgrade --cask liorui`
 
 > **本地构建前置条件：** React、Next.js 和 React Native 项目的构建需要本地正确安装并可用的 `pnpm`。
 > 如果需要构建 App，当前项目使用 Expo，请确保本地 Expo 环境配置正确，建议使用 Expo SDK 54。

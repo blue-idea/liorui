@@ -50,9 +50,11 @@
 
 | 플랫폼 | 명령어 / 파일 | 비고 |
 | --- | --- | --- |
-| 🍎 **macOS** (Apple Silicon) | `brew install --cask blue-idea/tap/liorui` | 권장 — tap이 격리 속성을 대신 해제해 줍니다 |
+| 🍎 **macOS** (Apple Silicon) | `brew update && brew install --cask blue-idea/tap/liorui` | 권장 — tap이 격리 속성을 대신 해제해 줍니다 |
 | 🪟 **Windows** (x64) | [Releases](https://github.com/blue-idea/liorui/releases/latest)에서 `LiorUI-*-win-x64.exe` | SmartScreen → *추가 정보* → *실행* |
 | 🐧 **Linux** (x64) | [Releases](https://github.com/blue-idea/liorui/releases/latest)의 `.deb` / `.rpm` / 단독 바이너리 | 바이너리는 `chmod +x`가 필요합니다 |
+
+**macOS update:** `brew update && brew upgrade --cask liorui`
 
 > **로컬 빌드 사전 요구 사항:** React, Next.js, React Native 프로젝트를 빌드하려면 로컬 환경에 `pnpm`이 올바르게 설치되어 있어야 합니다.
 > 앱을 빌드하려는 경우 현재 프로젝트는 Expo를 사용하므로, 로컬 Expo 환경을 올바르게 구성하세요. Expo SDK 54를 권장합니다.
