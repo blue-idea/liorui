@@ -57,7 +57,7 @@
 **macOS update:** `brew update && brew upgrade --cask liorui`
 
 > **本地构建前置条件：** React、Next.js 和 React Native 项目的构建需要本地正确安装并可用的 `pnpm`。
-> 如果需要构建 App，当前项目使用 Expo，请确保本地 Expo 环境配置正确，建议使用 Expo SDK 54。
+> 如果需要构建 App，当前项目使用 Expo，请确保本地 Expo 环境配置正确，建议使用 Expo SDK 58。
 
 <details>
 <summary><b>🍎 不用 Homebrew（DMG + 一行命令解决"已损坏"）</b></summary>

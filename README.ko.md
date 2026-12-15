@@ -57,7 +57,7 @@
 **macOS update:** `brew update && brew upgrade --cask liorui`
 
 > **로컬 빌드 사전 요구 사항:** React, Next.js, React Native 프로젝트를 빌드하려면 로컬 환경에 `pnpm`이 올바르게 설치되어 있어야 합니다.
-> 앱을 빌드하려는 경우 현재 프로젝트는 Expo를 사용하므로, 로컬 Expo 환경을 올바르게 구성하세요. Expo SDK 54를 권장합니다.
+> 앱을 빌드하려는 경우 현재 프로젝트는 Expo를 사용하므로, 로컬 Expo 환경을 올바르게 구성하세요. Expo SDK 58을 권장합니다.
 
 <details>
 <summary><b>🍎 Homebrew 없이 macOS에 설치하기 (DMG + 한 줄 해결)</b></summary>

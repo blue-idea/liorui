@@ -57,7 +57,7 @@
 **macOS update:** `brew update && brew upgrade --cask liorui`
 
 > **Pré-requisitos para o build local:** O build de projetos React, Next.js e React Native exige que o `pnpm` esteja instalado e disponível corretamente no seu ambiente local.
-> Se você precisar gerar um app, o LiorUI usa Expo atualmente; certifique-se de que o ambiente local do Expo esteja configurado corretamente. Recomendamos o Expo SDK 54.
+> Se você precisar gerar um app, o LiorUI usa Expo atualmente; certifique-se de que o ambiente local do Expo esteja configurado corretamente. Recomendamos o Expo SDK 58.
 
 <details>
 <summary><b>🍎 macOS sem Homebrew (DMG + correção de uma linha)</b></summary>
